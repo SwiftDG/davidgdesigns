@@ -62,7 +62,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 40px;margin-bottom:clamp(24px,4vw,44px)}
 
 /* ---------- buttons ---------- */
-.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 24px;border-radius:999px;
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 clamp(18px,5vw,24px);border-radius:999px;
   font:700 17px/1 var(--ui);text-decoration:none;border:2px solid var(--ink);
   transition:transform var(--t1) var(--ease),background-color var(--t1) var(--ease)}
 .btn:hover{transform:translateY(-2px)}
@@ -103,7 +103,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .kicker{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--muted)}
 .htext{container-type:inline-size;min-width:0}
 /* sized to its column: "Thumbnails," is 5.36em wide, "social graphics" 6.53em */
-.mega{font:800 17vw/.92 var(--display);font-size:18cqi;letter-spacing:var(--track);
+.mega{font:800 17vw/.95 var(--display);font-size:18cqi;letter-spacing:var(--track);
   margin:18px 0 22px;font-kerning:normal}
 @media (min-width:700px){.mega{font-size:min(7.4vw,16vh);font-size:min(15cqi,17vh)}}
 .mega .w{white-space:nowrap;display:inline-block;overflow:hidden;vertical-align:top;padding:.04em .03em .2em;margin:-.04em -.03em -.2em}
@@ -115,7 +115,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   font:800 clamp(26px,5vw,44px)/1 var(--display);letter-spacing:-.03em;
   padding:.18em .32em .14em;border-radius:6px;box-shadow:5px 5px 0 var(--ink)}
 .stk b{font-weight:900;font-size:1.18em}
-.ctas{display:flex;flex-wrap:wrap;gap:12px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
 .count{margin-top:18px;font-size:15px;color:var(--muted)}
 .count a{font-weight:600}
 /* hidden until JS splits the headline; the animation is a failsafe if JS never runs */
