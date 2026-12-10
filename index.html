@@ -3,542 +3,808 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>David Gilbert, Graphic Design Floor</title>
-<meta name="description" content="The studio floor of David Gilbert, graphic designer in Lagos. Drag across 45 pieces of brand, thumbnail, social and print design.">
-<meta name="theme-color" content="#0e0d0f">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&family=Space+Grotesk:wght@400;500;700&display=swap" rel="stylesheet">
+<title>David Gilbert · Thumbnails, social graphics and brand kits from $15</title>
+<meta name="description" content="David Gilbert, graphic designer in Lagos. Thumbnails, social graphics and brand kits from $15 a design. Message on WhatsApp or email for a price.">
+<meta name="theme-color" content="#F2EEE4">
+<meta property="og:title" content="David Gilbert · Thumbnails, social graphics and brand kits">
+<meta property="og:description" content="Graphic design in Lagos, from $15 a design. 46 pieces of concept work.">
+<meta property="og:image" content="https://davidgdesigns.vercel.app/img/signaldesk/SignalDesk_Thumb_Authority.jpg">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.fontshare.com/wf/HJHZ26OECMTXRH7JXPFC7EVIHDSLT2RA/LJRNLR7WCPF3PY3SZ7B2LHNUTQMFNCHL/4MCJYGQDIOOXHWSIIB2OYNDBEALJSOGN.woff2">
+<script>
+/* Set before first paint: .js lets the CSS hide things JS will animate in;
+   .calm means the visitor asked for reduced motion, so nothing moves. */
+document.documentElement.className = 'js ' +
+  (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'calm' : 'moving');
+</script>
 <style>
+/* Font: Switzer (Indian Type Foundry, free under the ITF Free Font License, via
+   Fontshare). One variable file, all weights, about 43 KB. To self-host it later,
+   download Switzer from fontshare.com, put the .woff2 in /fonts and change the url. */
+@font-face{font-family:"Switzer";font-style:normal;font-weight:100 900;font-display:swap;
+  src:url(https://cdn.fontshare.com/wf/HJHZ26OECMTXRH7JXPFC7EVIHDSLT2RA/LJRNLR7WCPF3PY3SZ7B2LHNUTQMFNCHL/4MCJYGQDIOOXHWSIIB2OYNDBEALJSOGN.woff2) format("woff2")}
+/* Fallback while Switzer loads: Arial/Roboto bold are within 1% of its width,
+   so the headline keeps its line breaks when the font arrives. */
+@font-face{font-family:"SwitzerFB";font-weight:100 900;size-adjust:100%;
+  src:local("Arial"),local("ArialMT"),local("Roboto"),local("Helvetica")}
+
 :root{
-  --bg:#0e0d0f; --paper:#f3f0ea; --ink:#141317; --accent:#f2a900;
-  --soft:rgba(243,240,234,.6); --hair:rgba(243,240,234,.16);
-  --ui:"Space Grotesk",ui-monospace,Menlo,monospace;
-  --dis:"Archivo","Helvetica Neue",Arial,sans-serif;
-  --ease:cubic-bezier(.22,1,.36,1);
+  --paper:#F2EEE4; --paper2:#E7E1D3; --ink:#111013; --ink2:#1D1B20;
+  --muted:#5A5650;           /* 6.3:1 on paper */
+  --muted-d:#ABA69D;         /* 7.8:1 on ink   */
+  --orange:#FF4D1A;          /* fills only, ink text on it is 5.7:1 */
+  --volt:#D6FF3D;            /* fills only, ink text on it is 16.5:1 */
+  --line:rgba(17,16,19,.14); --line-d:rgba(242,238,228,.16);
+  --display:"Switzer","SwitzerFB",system-ui,sans-serif;
+  --ui:"Switzer","SwitzerFB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --track:-.045em;
+  /* one easing family, three durations */
+  --ease:cubic-bezier(.22,1,.36,1); --t1:200ms; --t2:400ms; --t3:700ms;
+  --pad:clamp(18px,4vw,56px); --max:1480px; --nav:60px;
 }
 *,*::before,*::after{box-sizing:border-box}
-html,body{margin:0;padding:0}
-html{background:var(--bg);-webkit-text-size-adjust:100%}
-body{background:var(--bg);color:var(--paper);font:400 16px/1.5 var(--ui);overflow-x:hidden}
-img{display:block;max-width:100%}
-ul{list-style:none;margin:0;padding:0}
-h1,h2,p,figure,figcaption{margin:0}
+html{-webkit-text-size-adjust:100%;scroll-padding-top:calc(var(--nav) + 64px)}
+body{margin:0;background:var(--paper);color:var(--ink);font:400 17px/1.5 var(--ui);overflow-x:clip}
+img{display:block;max-width:100%;height:auto}
+h1,h2,h3,p,ul,figure{margin:0}
+ul{padding:0;list-style:none}
+a{color:inherit}
 button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:pointer}
-a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
-:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
-.sr{position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
-.skip{position:fixed;left:12px;top:-60px;z-index:120;background:var(--accent);color:#1a1200;padding:10px 16px;font-weight:700;border-radius:2px}
+:focus-visible{outline:3px solid var(--orange);outline-offset:3px;border-radius:4px}
+.sr{position:absolute;width:1px;height:1px;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+.skip{position:fixed;left:12px;top:-80px;z-index:200;background:var(--ink);color:var(--paper);padding:12px 18px;font-weight:600;border-radius:8px}
 .skip:focus{top:12px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.eyebrow{font:600 13px/1.2 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.h2{font:800 clamp(40px,6.2vw,96px)/.95 var(--display);letter-spacing:var(--track);margin-top:12px;max-width:16ch}
+.lede{color:var(--muted);max-width:38ch;margin-top:14px}
+.shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 40px;margin-bottom:clamp(24px,4vw,44px)}
 
-/* ---------- chrome ---------- */
-.bar{position:fixed;z-index:60;display:flex;gap:8px;align-items:center}
-.bar.tl{top:0;left:0;right:0;padding:14px 16px;justify-content:space-between;flex-wrap:wrap;
-  background:linear-gradient(to bottom,rgba(14,13,15,.92),rgba(14,13,15,0));pointer-events:none}
-.bar.tl>*{pointer-events:auto}
-.sig{display:flex;align-items:baseline;gap:10px;min-width:0}
-.sig b{font:800 17px/1 var(--dis);font-variation-settings:'wdth' 112;letter-spacing:.01em}
-.sig span{font-size:12.5px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.btn{border:1px solid var(--hair);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:500;
-  letter-spacing:.02em;background:rgba(20,19,23,.6);backdrop-filter:blur(8px);transition:.2s var(--ease)}
-.btn:hover{border-color:var(--paper)}
-.btn[aria-pressed="true"],.btn[aria-expanded="true"]{background:var(--accent);border-color:var(--accent);color:#1a1200}
-.tools{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+/* ---------- buttons ---------- */
+.btn{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:0 clamp(18px,5vw,24px);border-radius:999px;
+  font:700 17px/1 var(--ui);text-decoration:none;border:2px solid var(--ink);
+  transition:transform var(--t1) var(--ease),background-color var(--t1) var(--ease)}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:translateY(1px)}
+.b-orange{background:var(--orange);border-color:var(--orange);color:var(--ink)}
+.b-ink{background:var(--ink);color:var(--paper)}
+.b-ink:hover{background:var(--ink2)}
+.btn .ar{display:inline-block;transition:transform var(--t2) var(--ease)}
+.btn:hover .ar{transform:translateX(4px)}
 
-/* ---------- index + about panels ---------- */
-.panel{position:fixed;z-index:70;background:#141317;border:1px solid var(--hair);
-  border-radius:14px;padding:18px;overflow:auto;overscroll-behavior:contain}
-#index{left:16px;top:70px;bottom:92px;width:270px}
-#about{right:16px;top:70px;width:min(400px,calc(100vw - 32px));max-height:72vh}
-#about h2{font:800 20px/1.1 var(--dis);font-variation-settings:'wdth' 110;margin-bottom:12px}
-#about p{font-size:14px;color:var(--soft);margin-bottom:12px}
-#about p strong{color:var(--paper);font-weight:500}
-.jump{display:grid;grid-template-columns:28px 1fr auto;gap:10px;align-items:baseline;width:100%;
-  text-align:left;padding:9px 8px;border-radius:8px;transition:background .18s}
-.jump:hover,.jump.on{background:rgba(242,169,0,.14)}
-.jump.on .jt{color:var(--accent)}
-.jn{font-size:11px;color:var(--soft)}
-.jt{font:700 16px/1.15 var(--dis);font-variation-settings:'wdth' 105;letter-spacing:-.01em}
-.jc{font-size:11px;color:var(--soft)}
-.ptitle{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--soft);margin-bottom:8px}
+/* ---------- nav + progress ---------- */
+.prog{position:fixed;left:0;top:0;right:0;height:3px;z-index:120;background:var(--orange);transform-origin:0 50%;transform:scaleX(0)}
+.no-js .prog{display:none}
+.top{position:fixed;left:0;right:0;top:0;z-index:100;height:var(--nav);
+  transition:transform var(--t2) var(--ease)}
+.top::before{content:"";position:absolute;inset:0;background:rgba(242,238,228,.9);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);opacity:0;transition:opacity var(--t2) var(--ease)}
+.top.solid::before{opacity:1}
+.top.hide{transform:translateY(-100%)}
+.top .wrap{position:relative;height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
+.mark{white-space:nowrap;font:800 19px/1 var(--display);letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.live{width:9px;height:9px;border-radius:50%;background:var(--orange);display:inline-block;flex:none}
+.moving .live{animation:pulse 2.4s var(--ease) infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
+.links{display:flex;align-items:center;gap:4px}
+.links a{text-decoration:none;font-weight:600;font-size:15px;padding:10px 12px;border-radius:999px}
+.links a:not(.btn):hover{background:var(--paper2)}
+.links .btn{min-height:42px;padding:0 18px;font-size:15px;margin-left:6px}
+@media (max-width:700px){.links .opt{display:none}}
 
-/* ---------- floor ---------- */
-#viewport{position:relative}
-#floor{position:relative}
-.cluster{position:relative;margin:0 auto 72px;max-width:1180px;padding:0 20px}
-.chead{margin-bottom:22px}
-.ckind{font-size:11.5px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent)}
-.cname{font:800 clamp(38px,9vw,86px)/.92 var(--dis);font-variation-settings:'wdth' 118;
-  text-transform:uppercase;letter-spacing:-.02em;margin:6px 0 10px}
-.cdesc{font-size:14.5px;color:var(--soft);max-width:60ch}
-.pieces{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:18px}
-.piece{margin:0}
-.paper{display:block;width:100%;background:var(--paper);color:var(--ink);padding:12px 12px 0;
-  border-radius:3px;text-align:left}
-.paper img{width:100%;height:auto;background:#ddd8cf}
-.paper figcaption{font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;padding:9px 1px 10px;color:#55525c}
-
-/* ---------- canvas mode ---------- */
-html.js:not(.list) body{overflow:hidden;height:100%}
-html.js:not(.list) #viewport{position:fixed;inset:0;overflow:hidden;touch-action:none;cursor:grab;
-  background-image:radial-gradient(rgba(243,240,234,.07) 1.2px,transparent 1.2px);background-size:34px 34px}
-html.js:not(.list) #viewport.drag{cursor:grabbing}
-html.js:not(.list) #floor{position:absolute;left:0;top:0;width:10840px;height:13296px;
-  transform-origin:0 0;will-change:transform}
-html.js:not(.list) .cluster{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);
-  max-width:none;margin:0;padding:0}
-html.js:not(.list) .chead{position:absolute;left:0;bottom:calc(100% + 34px);width:var(--w)}
-html.js:not(.list) .ckind{font-size:20px}
-html.js:not(.list) .cname{font-size:150px;line-height:.86;color:transparent;
-  -webkit-text-stroke:2.5px var(--accent);margin:2px 0 12px}
-html.js:not(.list) .cdesc{font-size:22px;line-height:1.4;max-width:1500px}
-html.js:not(.list) .pieces{display:block}
-html.js:not(.list) .piece{position:absolute;left:var(--x);top:var(--y);width:calc(var(--w) + 32px);
-  transform:rotate(var(--rot));transition:transform .35s var(--ease);will-change:transform}
-html.js:not(.list) .paper{padding:16px 16px 0;box-shadow:0 18px 40px rgba(0,0,0,.45);
-  transition:box-shadow .35s var(--ease)}
-html.js:not(.list) .paper img{width:var(--w);height:var(--h)}
-html.js:not(.list) .paper figcaption{font-size:16px;padding:14px 2px 16px}
-html.js:not(.list) .piece:has(.paper:hover),html.js:not(.list) .piece:has(.paper:focus-visible){
-  transform:rotate(0deg) scale(1.035);z-index:3}
-html.js:not(.list) .piece:has(.paper:hover) .paper{box-shadow:0 30px 70px rgba(0,0,0,.6)}
-
-/* ---------- minimap, zoom, hint ---------- */
-#mini,#zoom,#hint{display:none}
-html.js:not(.list) #mini{display:block;position:fixed;right:16px;bottom:16px;z-index:60;width:170px;
-  border:1px solid var(--hair);border-radius:8px;background:rgba(20,19,23,.72);backdrop-filter:blur(8px);
-  padding:7px}
-#map{position:relative;overflow:hidden;width:100%;aspect-ratio:10840 / 13296}
-#map i{position:absolute;background:var(--hair);border-radius:1px;cursor:pointer}
-#map i:hover{background:var(--accent)}
-#rect{position:absolute;border:1.5px solid var(--accent);background:rgba(242,169,0,.12);
-  border-radius:2px;pointer-events:none}
-html.js:not(.list) #zoom{display:flex;position:fixed;left:16px;bottom:16px;z-index:60;gap:6px}
-#zoom .btn{width:40px;height:40px;padding:0;display:grid;place-items:center;font-size:17px}
-#zoom .btn.wide{width:auto;padding:0 14px;font-size:13px}
-html.js:not(.list) #hint{display:block;position:fixed;left:50%;bottom:22px;transform:translateX(-50%);
-  z-index:55;font-size:13px;color:var(--soft);background:rgba(20,19,23,.75);backdrop-filter:blur(8px);
-  border:1px solid var(--hair);border-radius:999px;padding:9px 18px;transition:opacity .5s;pointer-events:none}
-#hint.gone{opacity:0}
-
-/* ---------- case overlay ---------- */
-#case{position:fixed;inset:0;z-index:100;background:#0b0a0c;display:none;
-  grid-template-rows:auto minmax(0,1fr) auto;padding:14px;gap:12px}
-html.case .bar.tl,html.case #zoom,html.case #mini,html.case #hint,html.case .panel{display:none}
-#case.on{display:grid}
-.ctop{display:flex;justify-content:space-between;align-items:flex-start;gap:16px}
-.ctop h2{font:800 clamp(22px,4vw,40px)/1 var(--dis);font-variation-settings:'wdth' 115;text-transform:uppercase}
-.ctop .ckind{margin-bottom:4px}
-.ctop p.d{font-size:13.5px;color:var(--soft);max-width:70ch;margin-top:8px}
-.cstage{position:relative;min-height:0}
-.cstage img{position:absolute;inset:0;width:100%;height:100%;object-fit:contain;border-radius:3px}
-.cnav{position:absolute;inset:0;z-index:2;display:flex;justify-content:space-between;align-items:center;
-  pointer-events:none;padding:0 4px}
-.cnav .btn{pointer-events:auto;width:46px;height:46px;padding:0;display:grid;place-items:center;font-size:20px}
-.cbot{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
-.strip{display:flex;gap:8px;overflow-x:auto;padding-bottom:4px;flex:1;min-width:0}
-.strip button{flex:none;width:62px;height:46px;border:1px solid var(--hair);border-radius:4px;overflow:hidden;opacity:.5}
-.strip button[aria-current="true"]{opacity:1;border-color:var(--accent)}
-.strip img{width:100%;height:100%;object-fit:cover}
-.cmeta{font-size:12px;color:var(--soft)}
-
-/* ---------- list mode ---------- */
-html.list #viewport,html.no-js #viewport{padding:96px 0 0}
-html.list #floor{transform:none!important;width:auto!important;height:auto!important}
-#about.asfoot{position:static;width:auto;max-height:none;border:0;border-top:1px solid var(--hair);
-  border-radius:0;background:none;padding:40px 20px 70px;max-width:1180px;margin:30px auto 0}
-html.js:not(.list) #about.asfoot{position:fixed;max-width:none;border:1px solid var(--hair);
-  border-radius:14px;background:#141317;padding:18px;margin:0}
-
-@media (max-width:860px){
-  #index{left:8px;right:8px;width:auto;top:64px;bottom:auto;max-height:52vh}
-  html.js:not(.list) #mini{display:none}
-  .sig span{display:none}
-  html.js:not(.list) #hint{font-size:12px;padding:8px 14px;bottom:116px;max-width:calc(100vw - 32px)}
-  .btn{padding:7px 10px;font-size:11.5px}
-  .tools{gap:6px;flex-wrap:nowrap;width:100%}
-  .sig{flex-basis:100%;margin-bottom:8px}
-  .bar.tl{padding:12px}
-  #index{top:106px}
-  #about{top:106px}
+/* ---------- hero ---------- */
+.hero{padding-top:calc(var(--nav) + clamp(18px,3vw,36px));overflow:hidden}
+.hgrid{display:grid;gap:28px;padding-bottom:clamp(28px,4vw,48px)}
+@media (min-width:960px){
+  .hgrid{grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);align-items:center;gap:4vw;
+    min-height:calc(100svh - var(--nav) - 150px)}
 }
+.kicker{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--muted)}
+.htext{container-type:inline-size;min-width:0}
+/* sized to its column: "Thumbnails," is 5.36em wide, "social graphics" 6.53em */
+.mega{font:800 17vw/.95 var(--display);font-size:18cqi;letter-spacing:var(--track);
+  margin:18px 0 22px;font-kerning:normal}
+@media (min-width:700px){.mega{font-size:min(7.4vw,16vh);font-size:min(15cqi,17vh)}}
+.mega .w{white-space:nowrap;display:inline-block;overflow:hidden;vertical-align:top;padding:.04em .03em .2em;margin:-.04em -.03em -.2em}
+.mega .ch{display:inline-block}
+.mega .br{display:none}
+@media (min-width:700px){.mega .br{display:block}}
+.price{margin:4px 0 26px}
+.stk{display:inline-block;background:var(--orange);color:var(--ink);transform:rotate(-2.5deg);
+  font:800 clamp(26px,5vw,44px)/1 var(--display);letter-spacing:-.03em;
+  padding:.18em .32em .14em;border-radius:6px;box-shadow:5px 5px 0 var(--ink)}
+.stk b{font-weight:900;font-size:1.18em}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.count{margin-top:18px;font-size:15px;color:var(--muted)}
+.count a{font-weight:600}
+/* hidden until JS splits the headline; the animation is a failsafe if JS never runs */
+.moving .mega:not(.split),.moving .price:not(.split),.moving .ctas:not(.split),.moving .deckwrap:not(.split){opacity:0;animation:failsafe 0s 2.2s forwards}
+@keyframes failsafe{to{opacity:1}}
+
+.deckwrap{position:relative;padding:0 6% 8% 0}
+.deck{position:relative;aspect-ratio:16/9}
+.card{position:absolute;inset:0;display:block;border-radius:14px;overflow:hidden;background:var(--ink);
+  box-shadow:0 22px 40px -18px rgba(17,16,19,.55);--r:0;
+  transform:translate(calc(var(--r) * 3.5%),calc(var(--r) * -6%)) rotate(calc(var(--r) * 2.6deg)) scale(calc(1 - var(--r) * .045));
+  transition:transform var(--t3) var(--ease),opacity var(--t2) var(--ease)}
+.card img{width:100%;height:100%;object-fit:cover}
+.no-js .card:not(:first-child){display:none}
+.card.back{opacity:0}
+.deck .card.out{transform:translate(-118%,8%) rotate(-14deg) scale(.92);opacity:0}
+.now{margin-top:14px;font-size:14px;color:var(--muted);display:flex;flex-wrap:wrap;gap:4px 10px;align-items:baseline;min-height:1.5em}
+.now span{font-weight:700;color:var(--ink);text-transform:uppercase;letter-spacing:.1em;font-size:12px}
+.no-js .now{display:none}
+
+/* ---------- ticker ---------- */
+.ticker{position:relative;padding:22px 0 8px}
+.tkband{background:var(--volt);color:var(--ink);transform:rotate(-1.6deg);margin:0 -3vw;overflow:hidden;
+  border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
+.tktrack{display:flex;width:max-content}
+.tkrun{display:flex;align-items:center;flex:none}
+.tk,.bolt{font:700 clamp(22px,3.4vw,46px)/1 var(--display);text-transform:uppercase;letter-spacing:-.02em;white-space:nowrap;padding:.28em 0 .22em}
+.tk{padding-left:.45em;padding-right:.45em;letter-spacing:.01em}
+.bolt{font-family:system-ui,sans-serif;font-size:clamp(20px,3.2vw,42px)}
+.still{position:absolute;right:var(--pad);bottom:-36px;font-size:13px;font-weight:600;color:var(--muted);
+  padding:8px 4px;text-decoration:underline;text-underline-offset:3px}
+.no-js .still,.calm .still{display:none}
+
+/* ---------- rails ---------- */
+.rails{padding:clamp(72px,9vw,128px) 0 clamp(40px,6vw,80px);overflow:hidden}
+.rail{overflow-x:auto;scrollbar-width:none;padding:6px 0 14px}
+.rail::-webkit-scrollbar{display:none}
+.moving .rail{overflow:hidden}
+.rtrack{display:flex;width:max-content;padding-left:var(--pad)}
+.moving .rtrack{padding-left:0}
+.rtrack li{flex:none;padding-right:clamp(12px,1.6vw,22px)}
+.rtile{display:block;width:clamp(280px,30vw,460px);text-decoration:none}
+.rtile img{width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:12px;background:var(--paper2);
+  transition:transform var(--t2) var(--ease)}
+.rtile:hover img,.rtile:focus-visible img{transform:translateY(-6px) rotate(-1deg)}
+.rcap{display:block;font-size:14px;font-weight:600;margin-top:10px}
+.rail+.rail{margin-top:4px}
+
+/* ---------- work grid ---------- */
+.work{padding:clamp(48px,7vw,96px) 0}
+.chips{position:sticky;top:0;z-index:50;display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;
+  margin:0 calc(var(--pad) * -1) clamp(22px,3vw,34px);padding:10px var(--pad);background:var(--paper);
+  transition:transform var(--t2) var(--ease)}
+.chips::-webkit-scrollbar{display:none}
+.navshown .chips{transform:translateY(var(--nav))}
+.no-js .chips{display:none}
+.chip{position:relative;flex:none;display:inline-flex;align-items:baseline;gap:6px;min-height:46px;padding:12px 18px;border-radius:999px;
+  border:2px solid var(--ink);font-weight:700;font-size:15px;overflow:hidden;isolation:isolate}
+.chip sup{font-size:11px;top:0;opacity:.7}
+.chip::before{content:"";position:absolute;inset:0;background:var(--ink);z-index:-1;transform:scaleX(0);transform-origin:0 50%;
+  transition:transform var(--t2) var(--ease)}
+.chip span,.chip sup{transition:color var(--t1) var(--ease)}
+.chip[aria-pressed="true"]{color:var(--paper)}
+.chip[aria-pressed="true"]::before{transform:scaleX(1)}
+.chip:hover:not([aria-pressed="true"])::before{transform:scaleX(.06)}
+.grid{position:relative;columns:1;column-gap:clamp(16px,2vw,28px)}
+@media (min-width:620px){.grid{columns:2}}
+@media (min-width:1100px){.grid{columns:3}}
+.tile{break-inside:avoid;margin-bottom:clamp(22px,2.6vw,36px)}
+.tile[hidden]{display:none}
+.tlink{display:block;border-radius:12px;overflow:hidden;background:var(--paper2)}
+.tmedia{display:block;overflow:hidden}
+.tmedia img{width:100%;height:100%;object-fit:cover;transition:transform var(--t3) var(--ease)}
+.tlink:hover img,.tlink:focus-visible img{transform:scale(1.035)}
+.cap{font-size:15px;margin-top:10px;color:var(--muted)}
+.cap b{color:var(--ink);font-weight:700}
+
+/* ---------- case studies ---------- */
+.cases{background:var(--ink);color:var(--paper);padding:clamp(72px,9vw,128px) 0 clamp(40px,6vw,80px)}
+.cases .eyebrow{color:var(--muted-d)}
+.case{position:relative}
+.case+.case{margin-top:clamp(56px,8vw,120px)}
+.track{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;scrollbar-width:none;
+  padding:0 var(--pad) 8px;scroll-padding:0 var(--pad)}
+.track::-webkit-scrollbar{display:none}
+.frame{flex:none;width:min(86vw,560px);scroll-snap-align:start;display:flex;flex-direction:column;gap:22px;
+  background:var(--ink2);border:1px solid var(--line-d);border-radius:18px;padding:22px}
+.fno{font:600 12px/1.2 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--volt)}
+.ftxt{container-type:inline-size;min-width:0}
+.cname{font:800 clamp(44px,12vw,96px)/.95 var(--display);font-size:min(19cqi,104px);letter-spacing:var(--track);margin-top:12px}
+.tag{font-size:18px;margin-top:12px}
+.why{color:var(--muted-d);margin-top:12px;max-width:42ch;font-size:17px}
+.fart img,.fan img,.posts img{border-radius:10px;width:100%}
+.f-intro .fart{max-width:320px}
+.swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;min-height:220px;align-items:end}
+.sw{display:flex;flex-direction:column;gap:8px;height:100%}
+.chipc{flex:1;min-height:150px;border-radius:10px;background:var(--c);border:1px solid var(--line-d);transform-origin:50% 100%}
+.sw b{font-size:14px;line-height:1.2}
+.sw code{font:500 13px/1 ui-monospace,Menlo,monospace;color:var(--muted-d)}
+.fan{display:grid;gap:12px}
+.posts{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;align-items:start}
+.swipe{font-size:14px;color:var(--muted-d);margin:16px var(--pad) 0}
+.cprog{display:none}
+
+/* pinned horizontal scroll, large screens with motion only */
+@media (min-width:960px){
+  .moving .case.pinned{height:var(--h,auto)}
+  .moving .pinned .pin{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center}
+  .moving .pinned .track{overflow:visible;scroll-snap-type:none;gap:7vw;padding:0 8vw;will-change:transform}
+  .moving .pinned .frame{width:min(80vw,1180px);height:min(76vh,700px);background:none;border:0;padding:0;
+    display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.6fr);gap:5vw;align-items:center}
+  .moving .pinned .f-intro .fart{max-width:440px;justify-self:end;width:100%}
+  .moving .pinned .swatches{height:62vh;max-height:560px}
+  .moving .pinned .fan{display:block;position:relative;aspect-ratio:16/10}
+  .moving .pinned .fan li{position:absolute;left:18%;top:14%;width:64%;transform-origin:50% 120%}
+  .moving .pinned .f-banner .fart img{box-shadow:0 40px 80px -30px #000}
+  .moving .pinned .posts{max-width:640px;justify-self:end;width:100%}
+  .moving .pinned .cprog{display:block;position:absolute;left:8vw;right:8vw;bottom:5vh;height:2px;background:var(--line-d)}
+  .moving .pinned .cprog i{display:block;height:100%;background:var(--volt);transform-origin:0 50%;transform:scaleX(0)}
+  .moving .pinned~.swipe,.moving .pinned .swipe{display:none}
+}
+@media (min-width:960px){
+  .calm .track,.no-js .track{flex-wrap:wrap}
+  .calm .frame,.no-js .frame{width:calc(50% - 8px)}
+}
+
+/* ---------- prices ---------- */
+.prices{padding:clamp(72px,9vw,128px) 0}
+.pgrid{display:grid;gap:16px}
+@media (min-width:700px){.pgrid{grid-template-columns:repeat(2,1fr)}}
+@media (min-width:1180px){.pgrid{grid-template-columns:repeat(4,1fr)}}
+.pcard{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px 24px 24px;border:2px solid var(--ink);border-radius:18px;
+  background:var(--paper);transition:transform var(--t2) var(--ease)}
+.pcard:hover{transform:translateY(-6px)}
+.pcard h3{font:700 26px/1.1 var(--display);letter-spacing:-.02em}
+.amt b{font:800 clamp(56px,6vw,80px)/.9 var(--display);letter-spacing:var(--track)}
+.amt span{color:var(--muted);font-weight:600}
+.amt.ask b{font-size:34px;line-height:1.05}
+.inc{display:grid;gap:8px;font-size:16px;flex:1}
+.inc li{padding-left:22px;position:relative}
+.inc li::before{content:"";position:absolute;left:2px;top:.62em;width:10px;height:2px;background:var(--orange)}
+.turn{font-weight:600;font-size:15px}
+.pbtn{display:flex;justify-content:space-between;align-items:center;min-height:50px;padding:0 20px;border-radius:999px;
+  background:var(--ink);color:var(--paper);text-decoration:none;font-weight:700;font-size:16px}
+.pbtn span{transition:transform var(--t2) var(--ease)}
+.pbtn:hover span{transform:translateX(5px)}
+.pcard.hot{background:var(--ink);color:var(--paper)}
+.pcard.hot .amt span,.pcard.hot .turn{color:var(--muted-d)}
+.pcard.hot .pbtn{background:var(--orange);color:var(--ink)}
+.flag{position:absolute;top:-15px;left:20px;background:var(--volt);color:var(--ink);font:700 12px/1 var(--ui);letter-spacing:.1em;
+  text-transform:uppercase;padding:8px 12px;border-radius:999px;border:2px solid var(--ink)}
+.pnote{margin-top:26px;color:var(--muted)}
+.pnote a{font-weight:700;color:var(--ink)}
+
+/* ---------- let's work ---------- */
+.go{background:var(--ink);color:var(--paper);padding:clamp(80px,11vw,160px) 0 clamp(56px,7vw,96px);overflow:hidden}
+.go .eyebrow{color:var(--volt)}
+.mega2{font:800 clamp(48px,9vw,156px)/.92 var(--display);letter-spacing:var(--track);margin-top:16px;max-width:13ch}
+.go .lede{color:var(--muted-d);font-size:19px;max-width:46ch}
+.bigs{display:grid;gap:14px;margin-top:clamp(32px,5vw,56px)}
+@media (min-width:860px){.bigs{grid-template-columns:1fr 1fr}}
+.big{display:flex;flex-direction:column;justify-content:space-between;gap:28px;min-height:clamp(170px,18vw,250px);
+  padding:24px 26px;border-radius:22px;text-decoration:none;color:var(--ink);transition:transform var(--t2) var(--ease)}
+.big.b-orange{background:var(--orange)}
+.big.b-volt{background:var(--volt)}
+.bl{font:800 clamp(44px,6vw,96px)/.95 var(--display);letter-spacing:var(--track);display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.bl i{font-style:normal;transition:transform var(--t2) var(--ease)}
+.big:hover .bl i{transform:translate(6px,-6px)}
+.bs{font-weight:600;font-size:clamp(15px,1.5vw,18px);word-break:break-all}
+
+/* ---------- footer ---------- */
+.foot{background:var(--ink);color:var(--muted-d);border-top:1px solid var(--line-d);padding:30px 0 calc(30px + env(safe-area-inset-bottom))}
+.foot .wrap{display:grid;gap:14px}
+@media (min-width:860px){.foot .wrap{grid-template-columns:1.6fr auto auto;align-items:center;gap:40px}}
+.foot b{color:var(--paper);font-weight:600}
+.foot a{color:var(--paper);font-weight:600}
+.floorlink{display:inline-flex;gap:8px;align-items:center;text-decoration:none;border:1px solid var(--line-d);padding:10px 16px;border-radius:999px}
+.floorlink:hover{border-color:var(--paper)}
+
+/* ---------- mobile dock ---------- */
+.dock{position:fixed;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));z-index:90;display:none;gap:8px;
+  padding:8px;border-radius:999px;background:var(--ink);box-shadow:0 14px 30px -10px rgba(17,16,19,.6);
+  transform:translateY(160%);transition:transform var(--t2) var(--ease)}
+.dock a{flex:1;min-height:48px;display:flex;align-items:center;justify-content:center;border-radius:999px;text-decoration:none;font-weight:700}
+.dock .d1{background:var(--orange);color:var(--ink)}
+.dock .d2{color:var(--paper);border:2px solid var(--line-d)}
+.dock.on{transform:none}
+@media (max-width:959px){.js .dock{display:flex}}
+
+/* ---------- lightbox ---------- */
+.lb{border:0;padding:0;margin:0;max-width:none;max-height:none;width:100vw;height:100dvh;background:transparent;color:var(--paper);overflow:hidden}
+.lb::backdrop{background:rgba(17,16,19,.94)}
+.lb[open]{display:grid;grid-template-rows:auto 1fr}
+.lbbar{display:flex;align-items:center;gap:16px;padding:14px var(--pad);position:relative;z-index:2}
+.lbcap{flex:1;font-weight:600;min-width:0}
+.lbcap b{color:var(--volt);font-weight:700}
+.lbn{font-size:14px;color:var(--muted-d)}
+.lbx{min-height:44px;padding:0 18px;border-radius:999px;border:2px solid var(--line-d);font-weight:700}
+.lbx:hover{border-color:var(--paper)}
+.lbstage{position:relative;display:grid;place-items:center;padding:0 var(--pad) var(--pad);min-height:0;touch-action:pan-y}
+.lbimg{max-width:min(100%,1500px);max-height:calc(100dvh - 120px);width:auto;height:auto;border-radius:10px;transform-origin:0 0}
+.lbp,.lbnx{position:absolute;top:50%;margin-top:-28px;width:56px;height:56px;border-radius:50%;background:rgba(17,16,19,.72);
+  border:2px solid var(--line-d);font-size:22px;z-index:2}
+.lbp{left:max(10px,calc(var(--pad) - 28px))}
+.lbnx{right:max(10px,calc(var(--pad) - 28px))}
+.lbp:hover,.lbnx:hover{border-color:var(--paper)}
+
+/* ---------- scroll reveals (only once JS has set up its observers) ---------- */
+.ready.moving [data-r]{opacity:0;transform:translateY(28px);
+  transition:opacity var(--t3) var(--ease),transform var(--t3) var(--ease);transition-delay:calc(var(--d,0) * 70ms)}
+.ready.moving [data-r].in{opacity:1;transform:none}
+.ready.moving .tile:not(.in){opacity:0;transform:translateY(36px)}
+.ready.moving .tile{transition:opacity var(--t3) var(--ease),transform var(--t3) var(--ease);transition-delay:calc(var(--d,0) * 60ms)}
+.ready.moving .frame .ftxt>*{opacity:0;transform:translateY(24px);transition:opacity var(--t3) var(--ease),transform var(--t3) var(--ease)}
+.ready.moving .frame .ftxt>:nth-child(2){transition-delay:70ms}
+.ready.moving .frame .ftxt>:nth-child(3){transition-delay:140ms}
+.ready.moving .frame .ftxt>:nth-child(4){transition-delay:210ms}
+.ready.moving .frame .fart{opacity:0;transform:scale(1.06);transition:opacity var(--t3) var(--ease),transform var(--t3) var(--ease);transition-delay:120ms}
+.ready.moving .frame .chipc{transform:scaleY(0);transition:transform var(--t3) var(--ease);transition-delay:calc(var(--i) * 70ms + 150ms)}
+.ready.moving .frame .posts li{opacity:0;transform:translateY(60px);transition:opacity var(--t3) var(--ease),transform var(--t3) var(--ease);transition-delay:calc(var(--i) * 70ms + 150ms)}
+.ready.moving .frame .fan li{opacity:0;transform:translateY(40px);transition:opacity var(--t3) var(--ease),transform var(--t3) var(--ease);transition-delay:calc(var(--i) * 70ms + 150ms)}
+.ready.moving .frame.in .ftxt>*,.ready.moving .frame.in .fart,.ready.moving .frame.in .posts li,.ready.moving .frame.in .fan li{opacity:1;transform:none}
+.ready.moving .frame.in .chipc{transform:none}
+@media (min-width:960px){
+  .ready.moving .pinned .fan li{opacity:0;transform:translate(0,30px) rotate(0)}
+  .ready.moving .pinned .frame.in .fan li{opacity:1;transform:translate(calc((var(--i) - 1) * 26%),calc((var(--i) - 1) * 7%)) rotate(calc((var(--i) - 1) * 6deg))}
+  .ready.moving .pinned .frame.in .fan li:nth-child(2){z-index:2}
+  .pinned .fan li:hover{z-index:3}
+}
+
 @media (prefers-reduced-motion:reduce){
-  *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
+  *,*::before,*::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
 }
+@media print{.top,.prog,.dock,.ticker,.rails,.chips{display:none}}
 </style>
 </head>
 <body>
-<a class="skip" href="#viewport">Skip to the work</a>
+<a class="skip" href="#work">Skip to the work</a>
+<div class="prog" aria-hidden="true"></div>
 
-<div class="bar tl">
-  <div class="sig"><b>David Gilbert</b><span>Graphic design in Lagos. 53 pieces, 13 brands</span></div>
-  <div class="tools">
-    <button class="btn" id="bIndex" aria-expanded="false" aria-controls="index">Index</button>
-    <button class="btn" id="bAbout" aria-expanded="false" aria-controls="about">About</button>
-    <button class="btn" id="bList" aria-pressed="false">List view</button>
-    <a class="btn" href="https://sarcdg.dev">Developer site</a>
+<header class="top" id="nav">
+  <div class="wrap">
+    <a class="mark" href="#top" aria-label="David Gilbert, back to top"><span class="live" aria-hidden="true"></span>David Gilbert</a>
+    <nav class="links" aria-label="Main">
+      <a class="opt" href="#work">Work</a>
+      <a class="opt" href="#cases">Case studies</a>
+      <a href="#prices">Prices</a>
+      <a class="btn b-ink" href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20design.">WhatsApp</a>
+    </nav>
   </div>
-</div>
+</header>
 
-<nav class="panel" id="index" hidden aria-label="Brands">
-  <p class="ptitle">Jump to</p>
-  <ul><li><button type="button" class="jump" data-to="creatorspec"><span class="jn">01</span><span class="jt">Creator Thumbnails</span><span class="jc">8</span></button></li><li><button type="button" class="jump" data-to="mylegacy"><span class="jn">02</span><span class="jt">MyLegacy</span><span class="jc">3</span></button></li><li><button type="button" class="jump" data-to="signaldesk"><span class="jn">03</span><span class="jt">SignalDesk</span><span class="jc">8</span></button></li><li><button type="button" class="jump" data-to="nullpoint"><span class="jn">04</span><span class="jt">NullPoint</span><span class="jc">5</span></button></li><li><button type="button" class="jump" data-to="lecturenotes"><span class="jn">05</span><span class="jt">Lecture Notes</span><span class="jc">5</span></button></li><li><button type="button" class="jump" data-to="sola"><span class="jn">06</span><span class="jt">Sola &amp; Saffron</span><span class="jc">3</span></button></li><li><button type="button" class="jump" data-to="forme"><span class="jn">07</span><span class="jt">FORME</span><span class="jc">3</span></button></li><li><button type="button" class="jump" data-to="morrow"><span class="jn">08</span><span class="jt">Morrow &amp; Co.</span><span class="jc">3</span></button></li><li><button type="button" class="jump" data-to="pace"><span class="jn">09</span><span class="jt">Pace</span><span class="jc">3</span></button></li><li><button type="button" class="jump" data-to="pulse"><span class="jn">10</span><span class="jt">Pulse 27</span><span class="jc">3</span></button></li><li><button type="button" class="jump" data-to="serein"><span class="jn">11</span><span class="jt">Serein</span><span class="jc">3</span></button></li><li><button type="button" class="jump" data-to="openfield"><span class="jn">12</span><span class="jt">Openfield Learning</span><span class="jc">3</span></button></li><li><button type="button" class="jump" data-to="afterhours"><span class="jn">13</span><span class="jt">After Hours Lagos</span><span class="jc">3</span></button></li></ul>
-</nav>
-
-<div id="viewport">
-  <div id="floor">
-<section class="cluster" id="creatorspec" aria-labelledby="creatorspec-h" style="--x:700px;--y:1040px;--w:2600px;--h:2370px"><header class="chead"><p class="ckind">01 &nbsp; Spec work</p><h2 id="creatorspec-h" class="cname">Creator Thumbnails</h2><p class="cdesc">Unpaid spec work for creators on MyLegacy Management’s roster, researched from their public channels. K.Overlegen makes Minecraft Epic Fight mod showcases, so his kit follows his own “This Mod Adds” titles and his tagline. Chris2003 makes FNAF and Sonic videos, so his pieces live inside a night shift camera feed. Mighty is a high-energy gaming creator known for competitive play and live commentary, so his banner and profile picture are built for a loud, fast stream. The Snackd post is built on the shop’s own lines, “Unbox the unexpected!” and “Snacks of the World”. Every scene is drawn from scratch with no game footage or franchise characters. Not commissioned.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:20px;--w:780px;--h:439px;--rot:0.55deg"><button type="button" class="paper" data-brand="creatorspec" data-i="0" aria-label="Open K.Overlegen thumbnail, Awakened, Creator Thumbnails"><img src="img/creatorspec/KOverlegen_Thumb_Awakened.jpg" width="780" height="439" loading="lazy" decoding="async" alt="K.Overlegen: Minecraft Epic Fight thumbnail, a voxel swordsman with a glowing blue blade in front of the word Awakened"><figcaption>K.Overlegen thumbnail, Awakened</figcaption></button></figure><figure class="piece" style="--x:908px;--y:-10px;--w:780px;--h:439px;--rot:0.0deg"><button type="button" class="paper" data-brand="creatorspec" data-i="1" aria-label="Open Chris2003 thumbnail, Night 5, Creator Thumbnails"><img src="img/creatorspec/Chris2003_Thumb_Night5.jpg" width="780" height="439" loading="lazy" decoding="async" alt="Chris2003: security camera view of a dark corridor with two eyes in the doorway, clock reads 5:59 AM"><figcaption>Chris2003 thumbnail, Night 5</figcaption></button></figure><figure class="piece" style="--x:0px;--y:623px;--w:780px;--h:439px;--rot:-2.2deg"><button type="button" class="paper" data-brand="creatorspec" data-i="2" aria-label="Open K.Overlegen channel banner, Creator Thumbnails"><img src="img/creatorspec/KOverlegen_Channel_Banner.jpg" width="780" height="439" loading="lazy" decoding="async" alt="K.Overlegen: YouTube channel banner reading King Overlegen, Everyone’s Favorite Minecraft Warrior"><figcaption>K.Overlegen channel banner</figcaption></button></figure><figure class="piece" style="--x:908px;--y:603px;--w:780px;--h:439px;--rot:0.0deg"><button type="button" class="paper" data-brand="creatorspec" data-i="3" aria-label="Open Chris2003 stream starting screen, Creator Thumbnails"><img src="img/creatorspec/Chris2003_Stream_StartingSoon.jpg" width="780" height="439" loading="lazy" decoding="async" alt="Chris2003: stream starting soon screen on a night security camera feed"><figcaption>Chris2003 stream starting screen</figcaption></button></figure><figure class="piece" style="--x:1816px;--y:633px;--w:450px;--h:800px;--rot:-0.55deg"><button type="button" class="paper" data-brand="creatorspec" data-i="4" aria-label="Open K.Overlegen Shorts cover, Creator Thumbnails"><img src="img/creatorspec/KOverlegen_Shorts_Cover.jpg" width="450" height="800" loading="lazy" decoding="async" alt="K.Overlegen: vertical Shorts cover reading This Mod Makes Combat Insane"><figcaption>K.Overlegen Shorts cover</figcaption></button></figure><figure class="piece" style="--x:0px;--y:1627px;--w:540px;--h:675px;--rot:1.1deg"><button type="button" class="paper" data-brand="creatorspec" data-i="5" aria-label="Open Snackd post, Unbox the Unexpected, Creator Thumbnails"><img src="img/creatorspec/Snackd_Post_Unbox.jpg" width="540" height="675" loading="lazy" decoding="async" alt="Snackd: yellow sunburst post with a pink mystery box and flying sweets, headline Unbox the Unexpected!"><figcaption>Snackd post, Unbox the Unexpected</figcaption></button></figure><figure class="piece" style="--x:668px;--y:1617px;--w:880px;--h:264px;--rot:-1.1deg"><button type="button" class="paper" data-brand="creatorspec" data-i="6" aria-label="Open Mighty stream banner, Creator Thumbnails"><img src="img/creatorspec/Mighty_Stream_Banner.jpg" width="880" height="264" loading="lazy" decoding="async" alt="Mighty: stream banner with bold wordmark over a gaming arena"><figcaption>Mighty stream banner</figcaption></button></figure><figure class="piece" style="--x:1676px;--y:1587px;--w:440px;--h:440px;--rot:1.65deg"><button type="button" class="paper" data-brand="creatorspec" data-i="7" aria-label="Open Mighty profile picture, Creator Thumbnails"><img src="img/creatorspec/Mighty_Profile_Picture.jpg" width="440" height="440" loading="lazy" decoding="async" alt="Mighty: orange profile picture with a black M monogram"><figcaption>Mighty profile picture</figcaption></button></figure></div></section>
-<section class="cluster" id="mylegacy" aria-labelledby="mylegacy-h" style="--x:4120px;--y:1040px;--w:2600px;--h:763px"><header class="chead"><p class="ckind">02 &nbsp; Creator platform</p><h2 id="mylegacy-h" class="cname">MyLegacy</h2><p class="cdesc">Unofficial concept pack for MyLegacy Management. Logo and colours redrawn from their website; tagline is theirs. Not commissioned.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:30px;--w:780px;--h:439px;--rot:2.2deg"><button type="button" class="paper" data-brand="mylegacy" data-i="0" aria-label="Open Thumb Creator, MyLegacy"><img src="img/mylegacy/MyLegacy_Thumb_Creator.jpg" width="780" height="439" loading="lazy" decoding="async" alt="MyLegacy: Thumb Creator"><figcaption>Thumb Creator</figcaption></button></figure><figure class="piece" style="--x:908px;--y:30px;--w:440px;--h:440px;--rot:-1.1deg"><button type="button" class="paper" data-brand="mylegacy" data-i="1" aria-label="Open Promo BuiltByCreators, MyLegacy"><img src="img/mylegacy/MyLegacy_Promo_BuiltByCreators.jpg" width="440" height="440" loading="lazy" decoding="async" alt="MyLegacy: Promo BuiltByCreators"><figcaption>Promo BuiltByCreators</figcaption></button></figure><figure class="piece" style="--x:1476px;--y:-20px;--w:540px;--h:675px;--rot:-2.2deg"><button type="button" class="paper" data-brand="mylegacy" data-i="2" aria-label="Open Carousel Cover, MyLegacy"><img src="img/mylegacy/MyLegacy_Carousel_Cover.jpg" width="540" height="675" loading="lazy" decoding="async" alt="MyLegacy: Carousel Cover"><figcaption>Carousel Cover</figcaption></button></figure></div></section>
-<section class="cluster" id="signaldesk" aria-labelledby="signaldesk-h" style="--x:7540px;--y:1040px;--w:2600px;--h:2145px"><header class="chead"><p class="ckind">03 &nbsp; Tech creator channel</p><h2 id="signaldesk-h" class="cname">SignalDesk</h2><p class="cdesc">Concept channel. Thumbnails, identity, banner and social set built around one real photo per piece and a black and gold palette.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:30px;--w:780px;--h:439px;--rot:0.0deg"><button type="button" class="paper" data-brand="signaldesk" data-i="0" aria-label="Open Thumb Authority, SignalDesk"><img src="img/signaldesk/SignalDesk_Thumb_Authority.jpg" width="780" height="439" loading="lazy" decoding="async" alt="SignalDesk: Thumb Authority"><figcaption>Thumb Authority</figcaption></button></figure><figure class="piece" style="--x:908px;--y:-30px;--w:780px;--h:439px;--rot:0.0deg"><button type="button" class="paper" data-brand="signaldesk" data-i="1" aria-label="Open Thumb Curiosity, SignalDesk"><img src="img/signaldesk/SignalDesk_Thumb_Curiosity.jpg" width="780" height="439" loading="lazy" decoding="async" alt="SignalDesk: Thumb Curiosity"><figcaption>Thumb Curiosity</figcaption></button></figure><figure class="piece" style="--x:0px;--y:653px;--w:780px;--h:439px;--rot:-1.1deg"><button type="button" class="paper" data-brand="signaldesk" data-i="2" aria-label="Open Thumb Story, SignalDesk"><img src="img/signaldesk/SignalDesk_Thumb_Story.jpg" width="780" height="439" loading="lazy" decoding="async" alt="SignalDesk: Thumb Story"><figcaption>Thumb Story</figcaption></button></figure><figure class="piece" style="--x:908px;--y:633px;--w:780px;--h:439px;--rot:-2.2deg"><button type="button" class="paper" data-brand="signaldesk" data-i="3" aria-label="Open Banner, SignalDesk"><img src="img/signaldesk/SignalDesk_Banner.jpg" width="780" height="439" loading="lazy" decoding="async" alt="SignalDesk: Banner"><figcaption>Banner</figcaption></button></figure><figure class="piece" style="--x:1816px;--y:613px;--w:440px;--h:440px;--rot:1.1deg"><button type="button" class="paper" data-brand="signaldesk" data-i="4" aria-label="Open Logo, SignalDesk"><img src="img/signaldesk/SignalDesk_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="SignalDesk: Logo"><figcaption>Logo</figcaption></button></figure><figure class="piece" style="--x:0px;--y:1257px;--w:540px;--h:675px;--rot:-0.55deg"><button type="button" class="paper" data-brand="signaldesk" data-i="5" aria-label="Open Promo JustDropped, SignalDesk"><img src="img/signaldesk/SignalDesk_Promo_JustDropped.jpg" width="540" height="675" loading="lazy" decoding="async" alt="SignalDesk: Promo JustDropped"><figcaption>Promo JustDropped</figcaption></button></figure><figure class="piece" style="--x:668px;--y:1227px;--w:540px;--h:675px;--rot:-1.65deg"><button type="button" class="paper" data-brand="signaldesk" data-i="6" aria-label="Open Promo ShipPoster, SignalDesk"><img src="img/signaldesk/SignalDesk_Promo_ShipPoster.jpg" width="540" height="675" loading="lazy" decoding="async" alt="SignalDesk: Promo ShipPoster"><figcaption>Promo ShipPoster</figcaption></button></figure><figure class="piece" style="--x:1336px;--y:1237px;--w:450px;--h:800px;--rot:1.65deg"><button type="button" class="paper" data-brand="signaldesk" data-i="7" aria-label="Open Promo ThisWeek Story, SignalDesk"><img src="img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg" width="450" height="800" loading="lazy" decoding="async" alt="SignalDesk: Promo ThisWeek Story"><figcaption>Promo ThisWeek Story</figcaption></button></figure></div></section>
-<section class="cluster" id="nullpoint" aria-labelledby="nullpoint-h" style="--x:700px;--y:4690px;--w:2600px;--h:1160px"><header class="chead"><p class="ckind">04 &nbsp; Gaming channel</p><h2 id="nullpoint-h" class="cname">NullPoint</h2><p class="cdesc">Concept channel. A ring-and-dot mark, heavy grotesk type and one red accent.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:0px;--w:780px;--h:439px;--rot:-0.55deg"><button type="button" class="paper" data-brand="nullpoint" data-i="0" aria-label="Open Thumb YoureWrong, NullPoint"><img src="img/nullpoint/NullPoint_Thumb_YoureWrong.jpg" width="780" height="439" loading="lazy" decoding="async" alt="NullPoint: Thumb YoureWrong"><figcaption>Thumb YoureWrong</figcaption></button></figure><figure class="piece" style="--x:908px;--y:-20px;--w:780px;--h:439px;--rot:2.2deg"><button type="button" class="paper" data-brand="nullpoint" data-i="1" aria-label="Open Thumb Glitch, NullPoint"><img src="img/nullpoint/NullPoint_Thumb_Glitch.jpg" width="780" height="439" loading="lazy" decoding="async" alt="NullPoint: Thumb Glitch"><figcaption>Thumb Glitch</figcaption></button></figure><figure class="piece" style="--x:0px;--y:653px;--w:780px;--h:439px;--rot:1.1deg"><button type="button" class="paper" data-brand="nullpoint" data-i="2" aria-label="Open Thumb LostOnPurpose, NullPoint"><img src="img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg" width="780" height="439" loading="lazy" decoding="async" alt="NullPoint: Thumb LostOnPurpose"><figcaption>Thumb LostOnPurpose</figcaption></button></figure><figure class="piece" style="--x:908px;--y:653px;--w:780px;--h:439px;--rot:-0.55deg"><button type="button" class="paper" data-brand="nullpoint" data-i="3" aria-label="Open Banner, NullPoint"><img src="img/nullpoint/NullPoint_Banner.jpg" width="780" height="439" loading="lazy" decoding="async" alt="NullPoint: Banner"><figcaption>Banner</figcaption></button></figure><figure class="piece" style="--x:1816px;--y:623px;--w:440px;--h:440px;--rot:-2.2deg"><button type="button" class="paper" data-brand="nullpoint" data-i="4" aria-label="Open Logo, NullPoint"><img src="img/nullpoint/NullPoint_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="NullPoint: Logo"><figcaption>Logo</figcaption></button></figure></div></section>
-<section class="cluster" id="lecturenotes" aria-labelledby="lecturenotes-h" style="--x:4120px;--y:4690px;--w:2600px;--h:1141px"><header class="chead"><p class="ckind">05 &nbsp; Study channel</p><h2 id="lecturenotes-h" class="cname">Lecture Notes</h2><p class="cdesc">Concept channel. Paper, ink and a highlighter stroke that marks the key word, the way students mark notes.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:10px;--w:780px;--h:439px;--rot:-2.2deg"><button type="button" class="paper" data-brand="lecturenotes" data-i="0" aria-label="Open Thumb Method, Lecture Notes"><img src="img/lecturenotes/LectureNotes_Thumb_Method.jpg" width="780" height="439" loading="lazy" decoding="async" alt="Lecture Notes: Thumb Method"><figcaption>Thumb Method</figcaption></button></figure><figure class="piece" style="--x:908px;--y:20px;--w:780px;--h:439px;--rot:-2.2deg"><button type="button" class="paper" data-brand="lecturenotes" data-i="1" aria-label="Open Thumb Mistakes, Lecture Notes"><img src="img/lecturenotes/LectureNotes_Thumb_Mistakes.jpg" width="780" height="439" loading="lazy" decoding="async" alt="Lecture Notes: Thumb Mistakes"><figcaption>Thumb Mistakes</figcaption></button></figure><figure class="piece" style="--x:0px;--y:633px;--w:780px;--h:439px;--rot:1.1deg"><button type="button" class="paper" data-brand="lecturenotes" data-i="2" aria-label="Open Thumb Study, Lecture Notes"><img src="img/lecturenotes/LectureNotes_Thumb_Study.jpg" width="780" height="439" loading="lazy" decoding="async" alt="Lecture Notes: Thumb Study"><figcaption>Thumb Study</figcaption></button></figure><figure class="piece" style="--x:908px;--y:623px;--w:780px;--h:439px;--rot:2.2deg"><button type="button" class="paper" data-brand="lecturenotes" data-i="3" aria-label="Open Banner, Lecture Notes"><img src="img/lecturenotes/LectureNotes_Banner.jpg" width="780" height="439" loading="lazy" decoding="async" alt="Lecture Notes: Banner"><figcaption>Banner</figcaption></button></figure><figure class="piece" style="--x:1816px;--y:613px;--w:440px;--h:440px;--rot:1.65deg"><button type="button" class="paper" data-brand="lecturenotes" data-i="4" aria-label="Open Logo, Lecture Notes"><img src="img/lecturenotes/LectureNotes_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="Lecture Notes: Logo"><figcaption>Logo</figcaption></button></figure></div></section>
-<section class="cluster" id="sola" aria-labelledby="sola-h" style="--x:7540px;--y:4690px;--w:2600px;--h:804px"><header class="chead"><p class="ckind">06 &nbsp; Restaurant, Lagos</p><h2 id="sola-h" class="cname">Sola &amp; Saffron</h2><p class="cdesc">Concept brand for a modern Nigerian kitchen. Menu, logo and a dish-of-the-day post.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:0px;--w:520px;--h:736px;--rot:0.55deg"><button type="button" class="paper" data-brand="sola" data-i="0" aria-label="Open Menu A4, Sola &amp; Saffron"><img src="img/sola/SOLA_Menu_A4.jpg" width="520" height="736" loading="lazy" decoding="async" alt="Sola &amp; Saffron: Menu A4"><figcaption>Menu A4</figcaption></button></figure><figure class="piece" style="--x:648px;--y:-30px;--w:540px;--h:675px;--rot:0.55deg"><button type="button" class="paper" data-brand="sola" data-i="1" aria-label="Open Social Post, Sola &amp; Saffron"><img src="img/sola/SOLA_Social_Post.jpg" width="540" height="675" loading="lazy" decoding="async" alt="Sola &amp; Saffron: Social Post"><figcaption>Social Post</figcaption></button></figure><figure class="piece" style="--x:1316px;--y:-10px;--w:440px;--h:440px;--rot:2.2deg"><button type="button" class="paper" data-brand="sola" data-i="2" aria-label="Open Logo, Sola &amp; Saffron"><img src="img/sola/SOLA_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="Sola &amp; Saffron: Logo"><figcaption>Logo</figcaption></button></figure></div></section>
-<section class="cluster" id="forme" aria-labelledby="forme-h" style="--x:700px;--y:7130px;--w:2600px;--h:834px"><header class="chead"><p class="ckind">07 &nbsp; Fashion</p><h2 id="forme-h" class="cname">FORME</h2><p class="cdesc">Concept brand. Hang tag designed and applied to a garment photo, plus a product post.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:-30px;--w:520px;--h:736px;--rot:0.0deg"><button type="button" class="paper" data-brand="forme" data-i="0" aria-label="Open HangTag, FORME"><img src="img/forme/FORME_HangTag.jpg" width="520" height="736" loading="lazy" decoding="async" alt="FORME: HangTag"><figcaption>HangTag</figcaption></button></figure><figure class="piece" style="--x:648px;--y:10px;--w:540px;--h:675px;--rot:-2.2deg"><button type="button" class="paper" data-brand="forme" data-i="1" aria-label="Open Social Post, FORME"><img src="img/forme/FORME_Social_Post.jpg" width="540" height="675" loading="lazy" decoding="async" alt="FORME: Social Post"><figcaption>Social Post</figcaption></button></figure><figure class="piece" style="--x:1316px;--y:-20px;--w:440px;--h:440px;--rot:0.0deg"><button type="button" class="paper" data-brand="forme" data-i="2" aria-label="Open Logo, FORME"><img src="img/forme/FORME_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="FORME: Logo"><figcaption>Logo</figcaption></button></figure></div></section>
-<section class="cluster" id="morrow" aria-labelledby="morrow-h" style="--x:4120px;--y:7130px;--w:2600px;--h:804px"><header class="chead"><p class="ckind">08 &nbsp; Real estate</p><h2 id="morrow-h" class="cname">Morrow &amp; Co.</h2><p class="cdesc">Concept brand. Property flyer and listing post for a fictional house.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:0px;--w:520px;--h:736px;--rot:-0.55deg"><button type="button" class="paper" data-brand="morrow" data-i="0" aria-label="Open Property Flyer A4, Morrow &amp; Co."><img src="img/morrow/MORROW_Property_Flyer_A4.jpg" width="520" height="736" loading="lazy" decoding="async" alt="Morrow &amp; Co.: Property Flyer A4"><figcaption>Property Flyer A4</figcaption></button></figure><figure class="piece" style="--x:648px;--y:10px;--w:540px;--h:675px;--rot:1.65deg"><button type="button" class="paper" data-brand="morrow" data-i="1" aria-label="Open Social Post, Morrow &amp; Co."><img src="img/morrow/MORROW_Social_Post.jpg" width="540" height="675" loading="lazy" decoding="async" alt="Morrow &amp; Co.: Social Post"><figcaption>Social Post</figcaption></button></figure><figure class="piece" style="--x:1316px;--y:-30px;--w:440px;--h:440px;--rot:-0.55deg"><button type="button" class="paper" data-brand="morrow" data-i="2" aria-label="Open Logo, Morrow &amp; Co."><img src="img/morrow/MORROW_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="Morrow &amp; Co.: Logo"><figcaption>Logo</figcaption></button></figure></div></section>
-<section class="cluster" id="pace" aria-labelledby="pace-h" style="--x:7540px;--y:7130px;--w:2600px;--h:773px"><header class="chead"><p class="ckind">09 &nbsp; Fintech app</p><h2 id="pace-h" class="cname">Pace</h2><p class="cdesc">Concept brand. App home screen designed and placed on a phone photo, plus a launch post.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:-10px;--w:780px;--h:408px;--rot:-2.2deg"><button type="button" class="paper" data-brand="pace" data-i="0" aria-label="Open Onboarding Banner, Pace"><img src="img/pace/PACE_Onboarding_Banner.jpg" width="780" height="408" loading="lazy" decoding="async" alt="Pace: Onboarding Banner"><figcaption>Onboarding Banner</figcaption></button></figure><figure class="piece" style="--x:908px;--y:-30px;--w:540px;--h:675px;--rot:-0.55deg"><button type="button" class="paper" data-brand="pace" data-i="1" aria-label="Open Social Post, Pace"><img src="img/pace/PACE_Social_Post.jpg" width="540" height="675" loading="lazy" decoding="async" alt="Pace: Social Post"><figcaption>Social Post</figcaption></button></figure><figure class="piece" style="--x:1576px;--y:30px;--w:440px;--h:440px;--rot:1.1deg"><button type="button" class="paper" data-brand="pace" data-i="2" aria-label="Open Logo, Pace"><img src="img/pace/PACE_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="Pace: Logo"><figcaption>Logo</figcaption></button></figure></div></section>
-<section class="cluster" id="pulse" aria-labelledby="pulse-h" style="--x:700px;--y:9244px;--w:2600px;--h:804px"><header class="chead"><p class="ckind">10 &nbsp; Fitness gym</p><h2 id="pulse-h" class="cname">Pulse 27</h2><p class="cdesc">Concept brand. Weekly class schedule and an intro-pass post.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:0px;--w:520px;--h:736px;--rot:-0.55deg"><button type="button" class="paper" data-brand="pulse" data-i="0" aria-label="Open Class Schedule A4, Pulse 27"><img src="img/pulse/PULSE_Class_Schedule_A4.jpg" width="520" height="736" loading="lazy" decoding="async" alt="Pulse 27: Class Schedule A4"><figcaption>Class Schedule A4</figcaption></button></figure><figure class="piece" style="--x:648px;--y:10px;--w:540px;--h:675px;--rot:0.0deg"><button type="button" class="paper" data-brand="pulse" data-i="1" aria-label="Open Social Post, Pulse 27"><img src="img/pulse/PULSE_Social_Post.jpg" width="540" height="675" loading="lazy" decoding="async" alt="Pulse 27: Social Post"><figcaption>Social Post</figcaption></button></figure><figure class="piece" style="--x:1316px;--y:-30px;--w:440px;--h:440px;--rot:-1.65deg"><button type="button" class="paper" data-brand="pulse" data-i="2" aria-label="Open Logo, Pulse 27"><img src="img/pulse/PULSE_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="Pulse 27: Logo"><figcaption>Logo</figcaption></button></figure></div></section>
-<section class="cluster" id="serein" aria-labelledby="serein-h" style="--x:4120px;--y:9244px;--w:2600px;--h:834px"><header class="chead"><p class="ckind">11 &nbsp; Skin studio</p><h2 id="serein-h" class="cname">Serein</h2><p class="cdesc">Concept brand. Treatment menu with a labelled product shot, and a product post.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:-30px;--w:520px;--h:736px;--rot:-1.1deg"><button type="button" class="paper" data-brand="serein" data-i="0" aria-label="Open Price List A4, Serein"><img src="img/serein/SEREIN_Price_List_A4.jpg" width="520" height="736" loading="lazy" decoding="async" alt="Serein: Price List A4"><figcaption>Price List A4</figcaption></button></figure><figure class="piece" style="--x:648px;--y:-30px;--w:540px;--h:675px;--rot:-0.55deg"><button type="button" class="paper" data-brand="serein" data-i="1" aria-label="Open Social Post, Serein"><img src="img/serein/SEREIN_Social_Post.jpg" width="540" height="675" loading="lazy" decoding="async" alt="Serein: Social Post"><figcaption>Social Post</figcaption></button></figure><figure class="piece" style="--x:1316px;--y:0px;--w:440px;--h:440px;--rot:2.2deg"><button type="button" class="paper" data-brand="serein" data-i="2" aria-label="Open Logo, Serein"><img src="img/serein/SEREIN_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="Serein: Logo"><figcaption>Logo</figcaption></button></figure></div></section>
-<section class="cluster" id="openfield" aria-labelledby="openfield-h" style="--x:7540px;--y:9244px;--w:2600px;--h:834px"><header class="chead"><p class="ckind">12 &nbsp; Education centre</p><h2 id="openfield-h" class="cname">Openfield Learning</h2><p class="cdesc">Concept brand. Admissions flyer and an open-day post.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:-30px;--w:520px;--h:736px;--rot:0.0deg"><button type="button" class="paper" data-brand="openfield" data-i="0" aria-label="Open Admissions Flyer A4, Openfield Learning"><img src="img/openfield/OPENFIELD_Admissions_Flyer_A4.jpg" width="520" height="736" loading="lazy" decoding="async" alt="Openfield Learning: Admissions Flyer A4"><figcaption>Admissions Flyer A4</figcaption></button></figure><figure class="piece" style="--x:648px;--y:20px;--w:540px;--h:675px;--rot:0.55deg"><button type="button" class="paper" data-brand="openfield" data-i="1" aria-label="Open Social Post, Openfield Learning"><img src="img/openfield/OPENFIELD_Social_Post.jpg" width="540" height="675" loading="lazy" decoding="async" alt="Openfield Learning: Social Post"><figcaption>Social Post</figcaption></button></figure><figure class="piece" style="--x:1316px;--y:-10px;--w:440px;--h:440px;--rot:2.2deg"><button type="button" class="paper" data-brand="openfield" data-i="2" aria-label="Open Logo, Openfield Learning"><img src="img/openfield/OPENFIELD_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="Openfield Learning: Logo"><figcaption>Logo</figcaption></button></figure></div></section>
-<section class="cluster" id="afterhours" aria-labelledby="afterhours-h" style="--x:700px;--y:11358px;--w:2600px;--h:898px"><header class="chead"><p class="ckind">13 &nbsp; Event</p><h2 id="afterhours-h" class="cname">After Hours Lagos</h2><p class="cdesc">Concept event. Ticket, story post and logo. Event details are fictional.</p></header><div class="pieces"><figure class="piece" style="--x:0px;--y:-30px;--w:450px;--h:800px;--rot:1.65deg"><button type="button" class="paper" data-brand="afterhours" data-i="0" aria-label="Open HOURS Social Story, After Hours Lagos"><img src="img/afterhours/AFTER_HOURS_Social_Story.jpg" width="450" height="800" loading="lazy" decoding="async" alt="After Hours Lagos: HOURS Social Story"><figcaption>HOURS Social Story</figcaption></button></figure><figure class="piece" style="--x:578px;--y:-10px;--w:880px;--h:334px;--rot:1.1deg"><button type="button" class="paper" data-brand="afterhours" data-i="1" aria-label="Open HOURS Ticket, After Hours Lagos"><img src="img/afterhours/AFTER_HOURS_Ticket.jpg" width="880" height="334" loading="lazy" decoding="async" alt="After Hours Lagos: HOURS Ticket"><figcaption>HOURS Ticket</figcaption></button></figure><figure class="piece" style="--x:1586px;--y:10px;--w:440px;--h:440px;--rot:0.0deg"><button type="button" class="paper" data-brand="afterhours" data-i="2" aria-label="Open HOURS Logo, After Hours Lagos"><img src="img/afterhours/AFTER_HOURS_Logo.jpg" width="440" height="440" loading="lazy" decoding="async" alt="After Hours Lagos: HOURS Logo"><figcaption>HOURS Logo</figcaption></button></figure></div></section>
-  </div>
-</div>
-
-<div id="mini" aria-hidden="true"><div id="map"><i style="left:6.46%;top:7.82%;width:23.99%;height:17.82%" data-to="creatorspec"></i><i style="left:38.01%;top:7.82%;width:23.99%;height:5.74%" data-to="mylegacy"></i><i style="left:69.56%;top:7.82%;width:23.99%;height:16.13%" data-to="signaldesk"></i><i style="left:6.46%;top:35.27%;width:23.99%;height:8.72%" data-to="nullpoint"></i><i style="left:38.01%;top:35.27%;width:23.99%;height:8.58%" data-to="lecturenotes"></i><i style="left:69.56%;top:35.27%;width:23.99%;height:6.05%" data-to="sola"></i><i style="left:6.46%;top:53.63%;width:23.99%;height:6.27%" data-to="forme"></i><i style="left:38.01%;top:53.63%;width:23.99%;height:6.05%" data-to="morrow"></i><i style="left:69.56%;top:53.63%;width:23.99%;height:5.81%" data-to="pace"></i><i style="left:6.46%;top:69.52%;width:23.99%;height:6.05%" data-to="pulse"></i><i style="left:38.01%;top:69.52%;width:23.99%;height:6.27%" data-to="serein"></i><i style="left:69.56%;top:69.52%;width:23.99%;height:6.27%" data-to="openfield"></i><i style="left:6.46%;top:85.42%;width:23.99%;height:6.75%" data-to="afterhours"></i><div id="rect"></div></div></div>
-
-<div id="zoom">
-  <button class="btn" id="zOut" aria-label="Zoom out">&minus;</button>
-  <button class="btn" id="zIn" aria-label="Zoom in">+</button>
-  <button class="btn wide" id="zFit">Fit all</button>
-</div>
-
-<p id="hint">Drag to move around. Scroll to pan, ctrl + scroll to zoom</p>
-
-<footer class="panel asfoot" id="about" hidden>
-  <h2>About this work</h2>
-  <p><strong>All brands here are self-initiated concept work, not paid client projects.</strong> MyLegacy is an unofficial concept made for an application to MyLegacy Management; its logo and colours are redrawn from their website and the tagline is theirs.</p>
-  <p>Photography is licensed from Pexels, free for commercial use, and edited for each piece. The photographs are not mine.</p>
-  <p>Built by David Gilbert in Lagos. <a href="https://sarcdg.dev">sarcdg.dev</a>, <a href="mailto:israelizuchukwu17382302@gmail.com">email</a>, <a href="https://wa.me/2347068349199">WhatsApp</a></p>
-  <p>&copy; 2026 David Gilbert</p>
-</footer>
-
-<div id="case" role="dialog" aria-modal="true" aria-labelledby="case-h" hidden>
-  <div class="ctop">
-    <div><p class="ckind" id="case-k"></p><h2 id="case-h"></h2><p class="d" id="case-d"></p></div>
-    <button class="btn" id="cClose">Close &times;</button>
-  </div>
-  <div class="cstage">
-    <img id="case-img" alt="">
-    <div class="cnav">
-      <button class="btn" id="cPrev" aria-label="Previous piece">&#8249;</button>
-      <button class="btn" id="cNext" aria-label="Next piece">&#8250;</button>
+<main>
+<section class="hero" id="top" aria-labelledby="hero-h">
+  <div class="wrap hgrid">
+    <div class="htext">
+      <p class="kicker"><span class="live" aria-hidden="true"></span>Graphic designer in Lagos, available now</p>
+      <h1 class="mega" id="hero-h"><span class="w">Thumbnails,</span><span class="br"></span> <span class="w">social</span> <span class="w">graphics</span><span class="br"></span> <span class="w">and</span> <span class="w">brand</span> <span class="w">kits.</span></h1>
+      <p class="price"><span class="stk">From <b>$15</b> a design.</span></p>
+      <div class="ctas">
+        <a class="btn b-orange" href="mailto:israelizuchukwu17382302@gmail.com?subject=Design%20enquiry">Email me <span class="ar" aria-hidden="true">→</span></a>
+        <a class="btn b-ink" href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20design.">WhatsApp <span class="ar" aria-hidden="true">→</span></a>
+      </div>
+      <p class="count">46 pieces for 14 concept brands. <a href="#work">See the work</a></p>
+    </div>
+    <div class="deckwrap">
+      <div class="deck" data-deck><a class="card" href="img/signaldesk/SignalDesk_Thumb_Authority.jpg" data-group="deck" data-src="img/signaldesk/SignalDesk_Thumb_Authority.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Authority" style="--i:0"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Authority.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Authority.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Authority.webp 800w, img/signaldesk/SignalDesk_Thumb_Authority.jpg 1280w" sizes="(min-width: 960px) 44vw, 92vw" width="1280" height="720" fetchpriority="high" decoding="async" alt="SignalDesk: Thumb Authority"></a><a class="card" href="img/nullpoint/NullPoint_Thumb_YoureWrong.jpg" data-group="deck" data-src="img/nullpoint/NullPoint_Thumb_YoureWrong.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, You&#x27;re Wrong" style="--i:1"><img src="img/_v/480/nullpoint/NullPoint_Thumb_YoureWrong.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_YoureWrong.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_YoureWrong.webp 800w, img/nullpoint/NullPoint_Thumb_YoureWrong.jpg 1280w" sizes="(min-width: 960px) 44vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb YoureWrong"></a><a class="card" href="img/graveshift/Graveshift_Thumb_Night5.jpg" data-group="deck" data-src="img/graveshift/Graveshift_Thumb_Night5.jpg" data-w="1280" data-h="720" data-label="Graveshift · Thumbnail, Night 5" style="--i:2"><img src="img/_v/480/graveshift/Graveshift_Thumb_Night5.webp" srcset="img/_v/480/graveshift/Graveshift_Thumb_Night5.webp 480w, img/_v/800/graveshift/Graveshift_Thumb_Night5.webp 800w, img/graveshift/Graveshift_Thumb_Night5.jpg 1280w" sizes="(min-width: 960px) 44vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Graveshift: security camera view of a dark corridor with two eyes in the doorway, clock reads 5:59 AM"></a><a class="card" href="img/signaldesk/SignalDesk_Thumb_Curiosity.jpg" data-group="deck" data-src="img/signaldesk/SignalDesk_Thumb_Curiosity.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Curiosity" style="--i:3"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Curiosity.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Curiosity.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Curiosity.webp 800w, img/signaldesk/SignalDesk_Thumb_Curiosity.jpg 1280w" sizes="(min-width: 960px) 44vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Curiosity"></a><a class="card" href="img/blockforge/Blockforge_Thumb_Awakened.jpg" data-group="deck" data-src="img/blockforge/Blockforge_Thumb_Awakened.jpg" data-w="1280" data-h="720" data-label="Blockforge · Thumbnail, Awakened" style="--i:4"><img src="img/_v/480/blockforge/Blockforge_Thumb_Awakened.webp" srcset="img/_v/480/blockforge/Blockforge_Thumb_Awakened.webp 480w, img/_v/800/blockforge/Blockforge_Thumb_Awakened.webp 800w, img/blockforge/Blockforge_Thumb_Awakened.jpg 1280w" sizes="(min-width: 960px) 44vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Blockforge: Minecraft mod thumbnail, a voxel swordsman with a glowing blue blade in front of the word Awakened"></a><a class="card" href="img/nullpoint/NullPoint_Thumb_Glitch.jpg" data-group="deck" data-src="img/nullpoint/NullPoint_Thumb_Glitch.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, Glitch" style="--i:5"><img src="img/_v/480/nullpoint/NullPoint_Thumb_Glitch.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_Glitch.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_Glitch.webp 800w, img/nullpoint/NullPoint_Thumb_Glitch.jpg 1280w" sizes="(min-width: 960px) 44vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb Glitch"></a></div>
+      <p class="now" aria-hidden="true"><span>Now showing</span><b class="nowlbl"></b></p>
     </div>
   </div>
-  <div class="cbot">
-    <div class="strip" id="case-strip"></div>
-    <p class="cmeta">Concept work. Photography licensed from Pexels</p>
+</section>
+
+<section class="ticker" aria-label="Availability">
+  <p class="sr">Available for work · From $15 · Lagos → Worldwide</p>
+  <div class="tkband" aria-hidden="true">
+    <div class="tktrack">
+      <div class="tkrun"><span class="tk">Available for work</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">From $15</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Lagos → Worldwide</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Available for work</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">From $15</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Lagos → Worldwide</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Available for work</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">From $15</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Lagos → Worldwide</span><span class="bolt" aria-hidden="true">⚡</span></div>
+      <div class="tkrun"><span class="tk">Available for work</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">From $15</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Lagos → Worldwide</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Available for work</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">From $15</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Lagos → Worldwide</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Available for work</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">From $15</span><span class="bolt" aria-hidden="true">⚡</span><span class="tk">Lagos → Worldwide</span><span class="bolt" aria-hidden="true">⚡</span></div>
+    </div>
   </div>
+  <button type="button" class="still" aria-pressed="false">Pause motion</button>
+</section>
+
+<section class="rails" aria-labelledby="rails-h">
+  <div class="wrap shead" data-r>
+    <div><p class="eyebrow">YouTube thumbnails and banners</p><h2 class="h2" id="rails-h">Made to be clicked.</h2></div>
+    <p class="lede">Hover to pause. Tap any one to see it big.</p>
+  </div>
+  <div class="rail" data-dir="-1"><ul class="rtrack"><li><a class="rtile" href="img/signaldesk/SignalDesk_Thumb_Authority.jpg" data-group="railA" data-src="img/signaldesk/SignalDesk_Thumb_Authority.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Authority"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Authority.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Authority.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Authority.webp 800w, img/signaldesk/SignalDesk_Thumb_Authority.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Authority"><span class="rcap">SignalDesk · Thumbnail, Authority</span></a></li><li><a class="rtile" href="img/nullpoint/NullPoint_Thumb_YoureWrong.jpg" data-group="railA" data-src="img/nullpoint/NullPoint_Thumb_YoureWrong.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, You&#x27;re Wrong"><img src="img/_v/480/nullpoint/NullPoint_Thumb_YoureWrong.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_YoureWrong.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_YoureWrong.webp 800w, img/nullpoint/NullPoint_Thumb_YoureWrong.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb YoureWrong"><span class="rcap">NullPoint · Thumbnail, You&#x27;re Wrong</span></a></li><li><a class="rtile" href="img/signaldesk/SignalDesk_Thumb_Curiosity.jpg" data-group="railA" data-src="img/signaldesk/SignalDesk_Thumb_Curiosity.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Curiosity"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Curiosity.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Curiosity.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Curiosity.webp 800w, img/signaldesk/SignalDesk_Thumb_Curiosity.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Curiosity"><span class="rcap">SignalDesk · Thumbnail, Curiosity</span></a></li><li><a class="rtile" href="img/nullpoint/NullPoint_Thumb_Glitch.jpg" data-group="railA" data-src="img/nullpoint/NullPoint_Thumb_Glitch.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, Glitch"><img src="img/_v/480/nullpoint/NullPoint_Thumb_Glitch.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_Glitch.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_Glitch.webp 800w, img/nullpoint/NullPoint_Thumb_Glitch.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb Glitch"><span class="rcap">NullPoint · Thumbnail, Glitch</span></a></li><li><a class="rtile" href="img/signaldesk/SignalDesk_Thumb_Story.jpg" data-group="railA" data-src="img/signaldesk/SignalDesk_Thumb_Story.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Story"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Story.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Story.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Story.webp 800w, img/signaldesk/SignalDesk_Thumb_Story.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Story"><span class="rcap">SignalDesk · Thumbnail, Story</span></a></li><li><a class="rtile" href="img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg" data-group="railA" data-src="img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, Lost on Purpose"><img src="img/_v/480/nullpoint/NullPoint_Thumb_LostOnPurpose.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_LostOnPurpose.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_LostOnPurpose.webp 800w, img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb LostOnPurpose"><span class="rcap">NullPoint · Thumbnail, Lost on Purpose</span></a></li><li><a class="rtile" href="img/blockforge/Blockforge_Thumb_Awakened.jpg" data-group="railA" data-src="img/blockforge/Blockforge_Thumb_Awakened.jpg" data-w="1280" data-h="720" data-label="Blockforge · Thumbnail, Awakened"><img src="img/_v/480/blockforge/Blockforge_Thumb_Awakened.webp" srcset="img/_v/480/blockforge/Blockforge_Thumb_Awakened.webp 480w, img/_v/800/blockforge/Blockforge_Thumb_Awakened.webp 800w, img/blockforge/Blockforge_Thumb_Awakened.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="Blockforge: Minecraft mod thumbnail, a voxel swordsman with a glowing blue blade in front of the word Awakened"><span class="rcap">Blockforge · Thumbnail, Awakened</span></a></li></ul></div>
+  <div class="rail" data-dir="1"><ul class="rtrack"><li><a class="rtile" href="img/nullpoint/NullPoint_Banner.jpg" data-group="railB" data-src="img/nullpoint/NullPoint_Banner.jpg" data-w="1600" data-h="900" data-label="NullPoint · Channel banner"><img src="img/_v/480/nullpoint/NullPoint_Banner.webp" srcset="img/_v/480/nullpoint/NullPoint_Banner.webp 480w, img/_v/800/nullpoint/NullPoint_Banner.webp 800w, img/_v/1200/nullpoint/NullPoint_Banner.webp 1200w, img/nullpoint/NullPoint_Banner.jpg 1600w" sizes="(min-width: 960px) 440px, 280px" width="1600" height="900" loading="lazy" decoding="async" alt="NullPoint: Banner"><span class="rcap">NullPoint · Channel banner</span></a></li><li><a class="rtile" href="img/signaldesk/SignalDesk_Banner.jpg" data-group="railB" data-src="img/signaldesk/SignalDesk_Banner.jpg" data-w="1600" data-h="900" data-label="SignalDesk · Channel banner"><img src="img/_v/480/signaldesk/SignalDesk_Banner.webp" srcset="img/_v/480/signaldesk/SignalDesk_Banner.webp 480w, img/_v/800/signaldesk/SignalDesk_Banner.webp 800w, img/_v/1200/signaldesk/SignalDesk_Banner.webp 1200w, img/signaldesk/SignalDesk_Banner.jpg 1600w" sizes="(min-width: 960px) 440px, 280px" width="1600" height="900" loading="lazy" decoding="async" alt="SignalDesk: Banner"><span class="rcap">SignalDesk · Channel banner</span></a></li><li><a class="rtile" href="img/graveshift/Graveshift_Thumb_Night5.jpg" data-group="railB" data-src="img/graveshift/Graveshift_Thumb_Night5.jpg" data-w="1280" data-h="720" data-label="Graveshift · Thumbnail, Night 5"><img src="img/_v/480/graveshift/Graveshift_Thumb_Night5.webp" srcset="img/_v/480/graveshift/Graveshift_Thumb_Night5.webp 480w, img/_v/800/graveshift/Graveshift_Thumb_Night5.webp 800w, img/graveshift/Graveshift_Thumb_Night5.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="Graveshift: security camera view of a dark corridor with two eyes in the doorway, clock reads 5:59 AM"><span class="rcap">Graveshift · Thumbnail, Night 5</span></a></li><li><a class="rtile" href="img/lecturenotes/LectureNotes_Thumb_Method.jpg" data-group="railB" data-src="img/lecturenotes/LectureNotes_Thumb_Method.jpg" data-w="1280" data-h="720" data-label="Lecture Notes · Thumbnail, Method"><img src="img/_v/480/lecturenotes/LectureNotes_Thumb_Method.webp" srcset="img/_v/480/lecturenotes/LectureNotes_Thumb_Method.webp 480w, img/_v/800/lecturenotes/LectureNotes_Thumb_Method.webp 800w, img/lecturenotes/LectureNotes_Thumb_Method.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="Lecture Notes: Thumb Method"><span class="rcap">Lecture Notes · Thumbnail, Method</span></a></li><li><a class="rtile" href="img/lecturenotes/LectureNotes_Thumb_Mistakes.jpg" data-group="railB" data-src="img/lecturenotes/LectureNotes_Thumb_Mistakes.jpg" data-w="1280" data-h="720" data-label="Lecture Notes · Thumbnail, Mistakes"><img src="img/_v/480/lecturenotes/LectureNotes_Thumb_Mistakes.webp" srcset="img/_v/480/lecturenotes/LectureNotes_Thumb_Mistakes.webp 480w, img/_v/800/lecturenotes/LectureNotes_Thumb_Mistakes.webp 800w, img/lecturenotes/LectureNotes_Thumb_Mistakes.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="Lecture Notes: Thumb Mistakes"><span class="rcap">Lecture Notes · Thumbnail, Mistakes</span></a></li><li><a class="rtile" href="img/lecturenotes/LectureNotes_Thumb_Study.jpg" data-group="railB" data-src="img/lecturenotes/LectureNotes_Thumb_Study.jpg" data-w="1280" data-h="720" data-label="Lecture Notes · Thumbnail, Study"><img src="img/_v/480/lecturenotes/LectureNotes_Thumb_Study.webp" srcset="img/_v/480/lecturenotes/LectureNotes_Thumb_Study.webp 480w, img/_v/800/lecturenotes/LectureNotes_Thumb_Study.webp 800w, img/lecturenotes/LectureNotes_Thumb_Study.jpg 1280w" sizes="(min-width: 960px) 440px, 280px" width="1280" height="720" loading="lazy" decoding="async" alt="Lecture Notes: Thumb Study"><span class="rcap">Lecture Notes · Thumbnail, Study</span></a></li><li><a class="rtile" href="img/lecturenotes/LectureNotes_Banner.jpg" data-group="railB" data-src="img/lecturenotes/LectureNotes_Banner.jpg" data-w="1600" data-h="900" data-label="Lecture Notes · Channel banner"><img src="img/_v/480/lecturenotes/LectureNotes_Banner.webp" srcset="img/_v/480/lecturenotes/LectureNotes_Banner.webp 480w, img/_v/800/lecturenotes/LectureNotes_Banner.webp 800w, img/_v/1200/lecturenotes/LectureNotes_Banner.webp 1200w, img/lecturenotes/LectureNotes_Banner.jpg 1600w" sizes="(min-width: 960px) 440px, 280px" width="1600" height="900" loading="lazy" decoding="async" alt="Lecture Notes: Banner"><span class="rcap">Lecture Notes · Channel banner</span></a></li></ul></div>
+</section>
+
+<section class="work" id="work" aria-labelledby="work-h">
+  <div class="wrap">
+    <div class="shead" data-r>
+      <div><p class="eyebrow">46 pieces · 14 concept brands</p><h2 class="h2" id="work-h">Find your kind of work.</h2></div>
+      <p class="lede">Every tile opens full size. Use the filters to see only what you need.</p>
+    </div>
+    <div class="chips" role="group" aria-label="Filter the work"><button type="button" class="chip" data-f="all" aria-pressed="true"><span>All</span><sup>46</sup></button><button type="button" class="chip" data-f="youtube" aria-pressed="false"><span>YouTube &amp; creator kits</span><sup>16</sup></button><button type="button" class="chip" data-f="social" aria-pressed="false"><span>Social &amp; ads</span><sup>11</sup></button><button type="button" class="chip" data-f="identity" aria-pressed="false"><span>Brand identity</span><sup>11</sup></button><button type="button" class="chip" data-f="print" aria-pressed="false"><span>Print</span><sup>7</sup></button><button type="button" class="chip" data-f="ui" aria-pressed="false"><span>App &amp; web UI</span><sup>1</sup></button></div>
+    <p class="sr" aria-live="polite" id="fstat"></p>
+    <ul class="grid" id="grid">
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/signaldesk/SignalDesk_Thumb_Authority.jpg" data-group="grid" data-src="img/signaldesk/SignalDesk_Thumb_Authority.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Authority"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Authority.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Authority.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Authority.webp 800w, img/signaldesk/SignalDesk_Thumb_Authority.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Authority"></span></a><p class="cap"><b>SignalDesk</b> · Thumbnail, Authority</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/signaldesk/SignalDesk_Thumb_Curiosity.jpg" data-group="grid" data-src="img/signaldesk/SignalDesk_Thumb_Curiosity.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Curiosity"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Curiosity.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Curiosity.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Curiosity.webp 800w, img/signaldesk/SignalDesk_Thumb_Curiosity.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Curiosity"></span></a><p class="cap"><b>SignalDesk</b> · Thumbnail, Curiosity</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/signaldesk/SignalDesk_Thumb_Story.jpg" data-group="grid" data-src="img/signaldesk/SignalDesk_Thumb_Story.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Story"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Story.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Story.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Story.webp 800w, img/signaldesk/SignalDesk_Thumb_Story.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Story"></span></a><p class="cap"><b>SignalDesk</b> · Thumbnail, Story</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/signaldesk/SignalDesk_Banner.jpg" data-group="grid" data-src="img/signaldesk/SignalDesk_Banner.jpg" data-w="1600" data-h="900" data-label="SignalDesk · Channel banner"><span class="tmedia" style="aspect-ratio:1600/900"><img src="img/_v/480/signaldesk/SignalDesk_Banner.webp" srcset="img/_v/480/signaldesk/SignalDesk_Banner.webp 480w, img/_v/800/signaldesk/SignalDesk_Banner.webp 800w, img/_v/1200/signaldesk/SignalDesk_Banner.webp 1200w, img/signaldesk/SignalDesk_Banner.jpg 1600w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="SignalDesk: Banner"></span></a><p class="cap"><b>SignalDesk</b> · Channel banner</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/nullpoint/NullPoint_Thumb_YoureWrong.jpg" data-group="grid" data-src="img/nullpoint/NullPoint_Thumb_YoureWrong.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, You&#x27;re Wrong"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/nullpoint/NullPoint_Thumb_YoureWrong.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_YoureWrong.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_YoureWrong.webp 800w, img/nullpoint/NullPoint_Thumb_YoureWrong.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb YoureWrong"></span></a><p class="cap"><b>NullPoint</b> · Thumbnail, You&#x27;re Wrong</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/nullpoint/NullPoint_Thumb_Glitch.jpg" data-group="grid" data-src="img/nullpoint/NullPoint_Thumb_Glitch.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, Glitch"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/nullpoint/NullPoint_Thumb_Glitch.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_Glitch.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_Glitch.webp 800w, img/nullpoint/NullPoint_Thumb_Glitch.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb Glitch"></span></a><p class="cap"><b>NullPoint</b> · Thumbnail, Glitch</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg" data-group="grid" data-src="img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, Lost on Purpose"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/nullpoint/NullPoint_Thumb_LostOnPurpose.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_LostOnPurpose.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_LostOnPurpose.webp 800w, img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb LostOnPurpose"></span></a><p class="cap"><b>NullPoint</b> · Thumbnail, Lost on Purpose</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/nullpoint/NullPoint_Banner.jpg" data-group="grid" data-src="img/nullpoint/NullPoint_Banner.jpg" data-w="1600" data-h="900" data-label="NullPoint · Channel banner"><span class="tmedia" style="aspect-ratio:1600/900"><img src="img/_v/480/nullpoint/NullPoint_Banner.webp" srcset="img/_v/480/nullpoint/NullPoint_Banner.webp 480w, img/_v/800/nullpoint/NullPoint_Banner.webp 800w, img/_v/1200/nullpoint/NullPoint_Banner.webp 1200w, img/nullpoint/NullPoint_Banner.jpg 1600w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="NullPoint: Banner"></span></a><p class="cap"><b>NullPoint</b> · Channel banner</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/blockforge/Blockforge_Thumb_Awakened.jpg" data-group="grid" data-src="img/blockforge/Blockforge_Thumb_Awakened.jpg" data-w="1280" data-h="720" data-label="Blockforge · Thumbnail, Awakened"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/blockforge/Blockforge_Thumb_Awakened.webp" srcset="img/_v/480/blockforge/Blockforge_Thumb_Awakened.webp 480w, img/_v/800/blockforge/Blockforge_Thumb_Awakened.webp 800w, img/blockforge/Blockforge_Thumb_Awakened.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Blockforge: Minecraft mod thumbnail, a voxel swordsman with a glowing blue blade in front of the word Awakened"></span></a><p class="cap"><b>Blockforge</b> · Thumbnail, Awakened</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/graveshift/Graveshift_Thumb_Night5.jpg" data-group="grid" data-src="img/graveshift/Graveshift_Thumb_Night5.jpg" data-w="1280" data-h="720" data-label="Graveshift · Thumbnail, Night 5"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/graveshift/Graveshift_Thumb_Night5.webp" srcset="img/_v/480/graveshift/Graveshift_Thumb_Night5.webp 480w, img/_v/800/graveshift/Graveshift_Thumb_Night5.webp 800w, img/graveshift/Graveshift_Thumb_Night5.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Graveshift: security camera view of a dark corridor with two eyes in the doorway, clock reads 5:59 AM"></span></a><p class="cap"><b>Graveshift</b> · Thumbnail, Night 5</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/lecturenotes/LectureNotes_Thumb_Method.jpg" data-group="grid" data-src="img/lecturenotes/LectureNotes_Thumb_Method.jpg" data-w="1280" data-h="720" data-label="Lecture Notes · Thumbnail, Method"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/lecturenotes/LectureNotes_Thumb_Method.webp" srcset="img/_v/480/lecturenotes/LectureNotes_Thumb_Method.webp 480w, img/_v/800/lecturenotes/LectureNotes_Thumb_Method.webp 800w, img/lecturenotes/LectureNotes_Thumb_Method.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Lecture Notes: Thumb Method"></span></a><p class="cap"><b>Lecture Notes</b> · Thumbnail, Method</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/lecturenotes/LectureNotes_Thumb_Mistakes.jpg" data-group="grid" data-src="img/lecturenotes/LectureNotes_Thumb_Mistakes.jpg" data-w="1280" data-h="720" data-label="Lecture Notes · Thumbnail, Mistakes"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/lecturenotes/LectureNotes_Thumb_Mistakes.webp" srcset="img/_v/480/lecturenotes/LectureNotes_Thumb_Mistakes.webp 480w, img/_v/800/lecturenotes/LectureNotes_Thumb_Mistakes.webp 800w, img/lecturenotes/LectureNotes_Thumb_Mistakes.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Lecture Notes: Thumb Mistakes"></span></a><p class="cap"><b>Lecture Notes</b> · Thumbnail, Mistakes</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/lecturenotes/LectureNotes_Thumb_Study.jpg" data-group="grid" data-src="img/lecturenotes/LectureNotes_Thumb_Study.jpg" data-w="1280" data-h="720" data-label="Lecture Notes · Thumbnail, Study"><span class="tmedia" style="aspect-ratio:1280/720"><img src="img/_v/480/lecturenotes/LectureNotes_Thumb_Study.webp" srcset="img/_v/480/lecturenotes/LectureNotes_Thumb_Study.webp 480w, img/_v/800/lecturenotes/LectureNotes_Thumb_Study.webp 800w, img/lecturenotes/LectureNotes_Thumb_Study.jpg 1280w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1280" height="720" loading="lazy" decoding="async" alt="Lecture Notes: Thumb Study"></span></a><p class="cap"><b>Lecture Notes</b> · Thumbnail, Study</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/lecturenotes/LectureNotes_Banner.jpg" data-group="grid" data-src="img/lecturenotes/LectureNotes_Banner.jpg" data-w="1600" data-h="900" data-label="Lecture Notes · Channel banner"><span class="tmedia" style="aspect-ratio:1600/900"><img src="img/_v/480/lecturenotes/LectureNotes_Banner.webp" srcset="img/_v/480/lecturenotes/LectureNotes_Banner.webp 480w, img/_v/800/lecturenotes/LectureNotes_Banner.webp 800w, img/_v/1200/lecturenotes/LectureNotes_Banner.webp 1200w, img/lecturenotes/LectureNotes_Banner.jpg 1600w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="Lecture Notes: Banner"></span></a><p class="cap"><b>Lecture Notes</b> · Channel banner</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/blockforge/Blockforge_Shorts_Cover.jpg" data-group="grid" data-src="img/blockforge/Blockforge_Shorts_Cover.jpg" data-w="1080" data-h="1920" data-label="Blockforge · Shorts cover"><span class="tmedia" style="aspect-ratio:1080/1920"><img src="img/_v/480/blockforge/Blockforge_Shorts_Cover.webp" srcset="img/_v/480/blockforge/Blockforge_Shorts_Cover.webp 480w, img/_v/800/blockforge/Blockforge_Shorts_Cover.webp 800w, img/blockforge/Blockforge_Shorts_Cover.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1920" loading="lazy" decoding="async" alt="Blockforge: vertical Shorts cover reading This Mod Makes Combat Insane"></span></a><p class="cap"><b>Blockforge</b> · Shorts cover</p></li>
+<li class="tile" data-cat="youtube"><a class="tlink" href="img/momentum/Momentum_Profile_Picture.jpg" data-group="grid" data-src="img/momentum/Momentum_Profile_Picture.jpg" data-w="800" data-h="800" data-label="Momentum · Profile picture"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/momentum/Momentum_Profile_Picture.webp" srcset="img/_v/480/momentum/Momentum_Profile_Picture.webp 480w, img/momentum/Momentum_Profile_Picture.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="Momentum: orange profile picture with a black M monogram"></span></a><p class="cap"><b>Momentum</b> · Profile picture</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/signaldesk/SignalDesk_Promo_JustDropped.jpg" data-group="grid" data-src="img/signaldesk/SignalDesk_Promo_JustDropped.jpg" data-w="1080" data-h="1350" data-label="SignalDesk · Promo post, Just Dropped"><span class="tmedia" style="aspect-ratio:1080/1350"><img src="img/_v/480/signaldesk/SignalDesk_Promo_JustDropped.webp" srcset="img/_v/480/signaldesk/SignalDesk_Promo_JustDropped.webp 480w, img/_v/800/signaldesk/SignalDesk_Promo_JustDropped.webp 800w, img/signaldesk/SignalDesk_Promo_JustDropped.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1350" loading="lazy" decoding="async" alt="SignalDesk: Promo JustDropped"></span></a><p class="cap"><b>SignalDesk</b> · Promo post, Just Dropped</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/signaldesk/SignalDesk_Promo_ShipPoster.jpg" data-group="grid" data-src="img/signaldesk/SignalDesk_Promo_ShipPoster.jpg" data-w="1080" data-h="1350" data-label="SignalDesk · Promo post, Ship"><span class="tmedia" style="aspect-ratio:1080/1350"><img src="img/_v/480/signaldesk/SignalDesk_Promo_ShipPoster.webp" srcset="img/_v/480/signaldesk/SignalDesk_Promo_ShipPoster.webp 480w, img/_v/800/signaldesk/SignalDesk_Promo_ShipPoster.webp 800w, img/signaldesk/SignalDesk_Promo_ShipPoster.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1350" loading="lazy" decoding="async" alt="SignalDesk: Promo ShipPoster"></span></a><p class="cap"><b>SignalDesk</b> · Promo post, Ship</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg" data-group="grid" data-src="img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg" data-w="900" data-h="1600" data-label="SignalDesk · Story, This Week"><span class="tmedia" style="aspect-ratio:900/1600"><img src="img/_v/480/signaldesk/SignalDesk_Promo_ThisWeek_Story.webp" srcset="img/_v/480/signaldesk/SignalDesk_Promo_ThisWeek_Story.webp 480w, img/_v/800/signaldesk/SignalDesk_Promo_ThisWeek_Story.webp 800w, img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg 900w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="900" height="1600" loading="lazy" decoding="async" alt="SignalDesk: Promo ThisWeek Story"></span></a><p class="cap"><b>SignalDesk</b> · Story, This Week</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/pace/PACE_Social_Post.jpg" data-group="grid" data-src="img/pace/PACE_Social_Post.jpg" data-w="1080" data-h="1350" data-label="Pace · Launch post"><span class="tmedia" style="aspect-ratio:1080/1350"><img src="img/_v/480/pace/PACE_Social_Post.webp" srcset="img/_v/480/pace/PACE_Social_Post.webp 480w, img/_v/800/pace/PACE_Social_Post.webp 800w, img/pace/PACE_Social_Post.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1350" loading="lazy" decoding="async" alt="Pace: Social Post"></span></a><p class="cap"><b>Pace</b> · Launch post</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/sola/SOLA_Social_Post.jpg" data-group="grid" data-src="img/sola/SOLA_Social_Post.jpg" data-w="1080" data-h="1350" data-label="Sola &amp; Saffron · Dish of the day post"><span class="tmedia" style="aspect-ratio:1080/1350"><img src="img/_v/480/sola/SOLA_Social_Post.webp" srcset="img/_v/480/sola/SOLA_Social_Post.webp 480w, img/_v/800/sola/SOLA_Social_Post.webp 800w, img/sola/SOLA_Social_Post.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1350" loading="lazy" decoding="async" alt="Sola &amp; Saffron: Social Post"></span></a><p class="cap"><b>Sola &amp; Saffron</b> · Dish of the day post</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/forme/FORME_Social_Post.jpg" data-group="grid" data-src="img/forme/FORME_Social_Post.jpg" data-w="1080" data-h="1350" data-label="FORME · Product post"><span class="tmedia" style="aspect-ratio:1080/1350"><img src="img/_v/480/forme/FORME_Social_Post.webp" srcset="img/_v/480/forme/FORME_Social_Post.webp 480w, img/_v/800/forme/FORME_Social_Post.webp 800w, img/forme/FORME_Social_Post.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1350" loading="lazy" decoding="async" alt="FORME: Social Post"></span></a><p class="cap"><b>FORME</b> · Product post</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/morrow/MORROW_Social_Post.jpg" data-group="grid" data-src="img/morrow/MORROW_Social_Post.jpg" data-w="1080" data-h="1350" data-label="Morrow &amp; Co. · Listing post"><span class="tmedia" style="aspect-ratio:1080/1350"><img src="img/_v/480/morrow/MORROW_Social_Post.webp" srcset="img/_v/480/morrow/MORROW_Social_Post.webp 480w, img/_v/800/morrow/MORROW_Social_Post.webp 800w, img/morrow/MORROW_Social_Post.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1350" loading="lazy" decoding="async" alt="Morrow &amp; Co.: Social Post"></span></a><p class="cap"><b>Morrow &amp; Co.</b> · Listing post</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/pulse/PULSE_Social_Post.jpg" data-group="grid" data-src="img/pulse/PULSE_Social_Post.jpg" data-w="1080" data-h="1350" data-label="Pulse 27 · Intro pass post"><span class="tmedia" style="aspect-ratio:1080/1350"><img src="img/_v/480/pulse/PULSE_Social_Post.webp" srcset="img/_v/480/pulse/PULSE_Social_Post.webp 480w, img/_v/800/pulse/PULSE_Social_Post.webp 800w, img/pulse/PULSE_Social_Post.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1350" loading="lazy" decoding="async" alt="Pulse 27: Social Post"></span></a><p class="cap"><b>Pulse 27</b> · Intro pass post</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/serein/SEREIN_Social_Post.jpg" data-group="grid" data-src="img/serein/SEREIN_Social_Post.jpg" data-w="1080" data-h="1350" data-label="Serein · Product post"><span class="tmedia" style="aspect-ratio:1080/1350"><img src="img/_v/480/serein/SEREIN_Social_Post.webp" srcset="img/_v/480/serein/SEREIN_Social_Post.webp 480w, img/_v/800/serein/SEREIN_Social_Post.webp 800w, img/serein/SEREIN_Social_Post.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1350" loading="lazy" decoding="async" alt="Serein: Social Post"></span></a><p class="cap"><b>Serein</b> · Product post</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/openfield/OPENFIELD_Social_Post.jpg" data-group="grid" data-src="img/openfield/OPENFIELD_Social_Post.jpg" data-w="1080" data-h="1350" data-label="Openfield Learning · Open day post"><span class="tmedia" style="aspect-ratio:1080/1350"><img src="img/_v/480/openfield/OPENFIELD_Social_Post.webp" srcset="img/_v/480/openfield/OPENFIELD_Social_Post.webp 480w, img/_v/800/openfield/OPENFIELD_Social_Post.webp 800w, img/openfield/OPENFIELD_Social_Post.jpg 1080w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1080" height="1350" loading="lazy" decoding="async" alt="Openfield Learning: Social Post"></span></a><p class="cap"><b>Openfield Learning</b> · Open day post</p></li>
+<li class="tile" data-cat="social"><a class="tlink" href="img/afterhours/AFTER_HOURS_Social_Story.jpg" data-group="grid" data-src="img/afterhours/AFTER_HOURS_Social_Story.jpg" data-w="900" data-h="1600" data-label="After Hours Lagos · Event story"><span class="tmedia" style="aspect-ratio:900/1600"><img src="img/_v/480/afterhours/AFTER_HOURS_Social_Story.webp" srcset="img/_v/480/afterhours/AFTER_HOURS_Social_Story.webp 480w, img/_v/800/afterhours/AFTER_HOURS_Social_Story.webp 800w, img/afterhours/AFTER_HOURS_Social_Story.jpg 900w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="900" height="1600" loading="lazy" decoding="async" alt="After Hours Lagos: HOURS Social Story"></span></a><p class="cap"><b>After Hours Lagos</b> · Event story</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/signaldesk/SignalDesk_Logo.jpg" data-group="grid" data-src="img/signaldesk/SignalDesk_Logo.jpg" data-w="800" data-h="800" data-label="SignalDesk · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/signaldesk/SignalDesk_Logo.webp" srcset="img/_v/480/signaldesk/SignalDesk_Logo.webp 480w, img/signaldesk/SignalDesk_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="SignalDesk: Logo"></span></a><p class="cap"><b>SignalDesk</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/nullpoint/NullPoint_Logo.jpg" data-group="grid" data-src="img/nullpoint/NullPoint_Logo.jpg" data-w="800" data-h="800" data-label="NullPoint · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/nullpoint/NullPoint_Logo.webp" srcset="img/_v/480/nullpoint/NullPoint_Logo.webp 480w, img/nullpoint/NullPoint_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="NullPoint: Logo"></span></a><p class="cap"><b>NullPoint</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/lecturenotes/LectureNotes_Logo.jpg" data-group="grid" data-src="img/lecturenotes/LectureNotes_Logo.jpg" data-w="800" data-h="800" data-label="Lecture Notes · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/lecturenotes/LectureNotes_Logo.webp" srcset="img/_v/480/lecturenotes/LectureNotes_Logo.webp 480w, img/lecturenotes/LectureNotes_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="Lecture Notes: Logo"></span></a><p class="cap"><b>Lecture Notes</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/sola/SOLA_Logo.jpg" data-group="grid" data-src="img/sola/SOLA_Logo.jpg" data-w="800" data-h="800" data-label="Sola &amp; Saffron · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/sola/SOLA_Logo.webp" srcset="img/_v/480/sola/SOLA_Logo.webp 480w, img/sola/SOLA_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="Sola &amp; Saffron: Logo"></span></a><p class="cap"><b>Sola &amp; Saffron</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/forme/FORME_Logo.jpg" data-group="grid" data-src="img/forme/FORME_Logo.jpg" data-w="800" data-h="800" data-label="FORME · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/forme/FORME_Logo.webp" srcset="img/_v/480/forme/FORME_Logo.webp 480w, img/forme/FORME_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="FORME: Logo"></span></a><p class="cap"><b>FORME</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/morrow/MORROW_Logo.jpg" data-group="grid" data-src="img/morrow/MORROW_Logo.jpg" data-w="800" data-h="800" data-label="Morrow &amp; Co. · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/morrow/MORROW_Logo.webp" srcset="img/_v/480/morrow/MORROW_Logo.webp 480w, img/morrow/MORROW_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="Morrow &amp; Co.: Logo"></span></a><p class="cap"><b>Morrow &amp; Co.</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/pace/PACE_Logo.jpg" data-group="grid" data-src="img/pace/PACE_Logo.jpg" data-w="800" data-h="800" data-label="Pace · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/pace/PACE_Logo.webp" srcset="img/_v/480/pace/PACE_Logo.webp 480w, img/pace/PACE_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="Pace: Logo"></span></a><p class="cap"><b>Pace</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/pulse/PULSE_Logo.jpg" data-group="grid" data-src="img/pulse/PULSE_Logo.jpg" data-w="800" data-h="800" data-label="Pulse 27 · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/pulse/PULSE_Logo.webp" srcset="img/_v/480/pulse/PULSE_Logo.webp 480w, img/pulse/PULSE_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="Pulse 27: Logo"></span></a><p class="cap"><b>Pulse 27</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/serein/SEREIN_Logo.jpg" data-group="grid" data-src="img/serein/SEREIN_Logo.jpg" data-w="800" data-h="800" data-label="Serein · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/serein/SEREIN_Logo.webp" srcset="img/_v/480/serein/SEREIN_Logo.webp 480w, img/serein/SEREIN_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="Serein: Logo"></span></a><p class="cap"><b>Serein</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/openfield/OPENFIELD_Logo.jpg" data-group="grid" data-src="img/openfield/OPENFIELD_Logo.jpg" data-w="800" data-h="800" data-label="Openfield Learning · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/openfield/OPENFIELD_Logo.webp" srcset="img/_v/480/openfield/OPENFIELD_Logo.webp 480w, img/openfield/OPENFIELD_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="Openfield Learning: Logo"></span></a><p class="cap"><b>Openfield Learning</b> · Logo</p></li>
+<li class="tile" data-cat="identity"><a class="tlink" href="img/afterhours/AFTER_HOURS_Logo.jpg" data-group="grid" data-src="img/afterhours/AFTER_HOURS_Logo.jpg" data-w="800" data-h="800" data-label="After Hours Lagos · Logo"><span class="tmedia" style="aspect-ratio:800/800"><img src="img/_v/480/afterhours/AFTER_HOURS_Logo.webp" srcset="img/_v/480/afterhours/AFTER_HOURS_Logo.webp 480w, img/afterhours/AFTER_HOURS_Logo.jpg 800w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="800" height="800" loading="lazy" decoding="async" alt="After Hours Lagos: HOURS Logo"></span></a><p class="cap"><b>After Hours Lagos</b> · Logo</p></li>
+<li class="tile" data-cat="print"><a class="tlink" href="img/sola/SOLA_Menu_A4.jpg" data-group="grid" data-src="img/sola/SOLA_Menu_A4.jpg" data-w="1131" data-h="1600" data-label="Sola &amp; Saffron · Menu, A4"><span class="tmedia" style="aspect-ratio:1131/1600"><img src="img/_v/480/sola/SOLA_Menu_A4.webp" srcset="img/_v/480/sola/SOLA_Menu_A4.webp 480w, img/_v/800/sola/SOLA_Menu_A4.webp 800w, img/sola/SOLA_Menu_A4.jpg 1131w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1131" height="1600" loading="lazy" decoding="async" alt="Sola &amp; Saffron: Menu A4"></span></a><p class="cap"><b>Sola &amp; Saffron</b> · Menu, A4</p></li>
+<li class="tile" data-cat="print"><a class="tlink" href="img/morrow/MORROW_Property_Flyer_A4.jpg" data-group="grid" data-src="img/morrow/MORROW_Property_Flyer_A4.jpg" data-w="1131" data-h="1600" data-label="Morrow &amp; Co. · Property flyer, A4"><span class="tmedia" style="aspect-ratio:1131/1600"><img src="img/_v/480/morrow/MORROW_Property_Flyer_A4.webp" srcset="img/_v/480/morrow/MORROW_Property_Flyer_A4.webp 480w, img/_v/800/morrow/MORROW_Property_Flyer_A4.webp 800w, img/morrow/MORROW_Property_Flyer_A4.jpg 1131w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1131" height="1600" loading="lazy" decoding="async" alt="Morrow &amp; Co.: Property Flyer A4"></span></a><p class="cap"><b>Morrow &amp; Co.</b> · Property flyer, A4</p></li>
+<li class="tile" data-cat="print"><a class="tlink" href="img/openfield/OPENFIELD_Admissions_Flyer_A4.jpg" data-group="grid" data-src="img/openfield/OPENFIELD_Admissions_Flyer_A4.jpg" data-w="1131" data-h="1600" data-label="Openfield Learning · Admissions flyer, A4"><span class="tmedia" style="aspect-ratio:1131/1600"><img src="img/_v/480/openfield/OPENFIELD_Admissions_Flyer_A4.webp" srcset="img/_v/480/openfield/OPENFIELD_Admissions_Flyer_A4.webp 480w, img/_v/800/openfield/OPENFIELD_Admissions_Flyer_A4.webp 800w, img/openfield/OPENFIELD_Admissions_Flyer_A4.jpg 1131w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1131" height="1600" loading="lazy" decoding="async" alt="Openfield Learning: Admissions Flyer A4"></span></a><p class="cap"><b>Openfield Learning</b> · Admissions flyer, A4</p></li>
+<li class="tile" data-cat="print"><a class="tlink" href="img/serein/SEREIN_Price_List_A4.jpg" data-group="grid" data-src="img/serein/SEREIN_Price_List_A4.jpg" data-w="1131" data-h="1600" data-label="Serein · Treatment price list, A4"><span class="tmedia" style="aspect-ratio:1131/1600"><img src="img/_v/480/serein/SEREIN_Price_List_A4.webp" srcset="img/_v/480/serein/SEREIN_Price_List_A4.webp 480w, img/_v/800/serein/SEREIN_Price_List_A4.webp 800w, img/serein/SEREIN_Price_List_A4.jpg 1131w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1131" height="1600" loading="lazy" decoding="async" alt="Serein: Price List A4"></span></a><p class="cap"><b>Serein</b> · Treatment price list, A4</p></li>
+<li class="tile" data-cat="print"><a class="tlink" href="img/pulse/PULSE_Class_Schedule_A4.jpg" data-group="grid" data-src="img/pulse/PULSE_Class_Schedule_A4.jpg" data-w="1131" data-h="1600" data-label="Pulse 27 · Class schedule, A4"><span class="tmedia" style="aspect-ratio:1131/1600"><img src="img/_v/480/pulse/PULSE_Class_Schedule_A4.webp" srcset="img/_v/480/pulse/PULSE_Class_Schedule_A4.webp 480w, img/_v/800/pulse/PULSE_Class_Schedule_A4.webp 800w, img/pulse/PULSE_Class_Schedule_A4.jpg 1131w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1131" height="1600" loading="lazy" decoding="async" alt="Pulse 27: Class Schedule A4"></span></a><p class="cap"><b>Pulse 27</b> · Class schedule, A4</p></li>
+<li class="tile" data-cat="print"><a class="tlink" href="img/forme/FORME_HangTag.jpg" data-group="grid" data-src="img/forme/FORME_HangTag.jpg" data-w="1131" data-h="1600" data-label="FORME · Hang tag"><span class="tmedia" style="aspect-ratio:1131/1600"><img src="img/_v/480/forme/FORME_HangTag.webp" srcset="img/_v/480/forme/FORME_HangTag.webp 480w, img/_v/800/forme/FORME_HangTag.webp 800w, img/forme/FORME_HangTag.jpg 1131w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1131" height="1600" loading="lazy" decoding="async" alt="FORME: HangTag"></span></a><p class="cap"><b>FORME</b> · Hang tag</p></li>
+<li class="tile" data-cat="print"><a class="tlink" href="img/afterhours/AFTER_HOURS_Ticket.jpg" data-group="grid" data-src="img/afterhours/AFTER_HOURS_Ticket.jpg" data-w="1600" data-h="608" data-label="After Hours Lagos · Event ticket"><span class="tmedia" style="aspect-ratio:1600/608"><img src="img/_v/480/afterhours/AFTER_HOURS_Ticket.webp" srcset="img/_v/480/afterhours/AFTER_HOURS_Ticket.webp 480w, img/_v/800/afterhours/AFTER_HOURS_Ticket.webp 800w, img/_v/1200/afterhours/AFTER_HOURS_Ticket.webp 1200w, img/afterhours/AFTER_HOURS_Ticket.jpg 1600w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1600" height="608" loading="lazy" decoding="async" alt="After Hours Lagos: HOURS Ticket"></span></a><p class="cap"><b>After Hours Lagos</b> · Event ticket</p></li>
+<li class="tile" data-cat="ui"><a class="tlink" href="img/pace/PACE_Onboarding_Banner.jpg" data-group="grid" data-src="img/pace/PACE_Onboarding_Banner.jpg" data-w="1200" data-h="628" data-label="Pace · App home screen"><span class="tmedia" style="aspect-ratio:1200/628"><img src="img/_v/480/pace/PACE_Onboarding_Banner.webp" srcset="img/_v/480/pace/PACE_Onboarding_Banner.webp 480w, img/_v/800/pace/PACE_Onboarding_Banner.webp 800w, img/pace/PACE_Onboarding_Banner.jpg 1200w" sizes="(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw" width="1200" height="628" loading="lazy" decoding="async" alt="Pace: Onboarding Banner"></span></a><p class="cap"><b>Pace</b> · App home screen</p></li>
+    </ul>
+  </div>
+</section>
+
+<section class="cases" id="cases" aria-labelledby="cases-h">
+  <div class="wrap shead" data-r>
+    <div><p class="eyebrow">Two channels, start to finish</p><h2 class="h2" id="cases-h">From logo to first upload.</h2></div>
+    <p class="lede" style="color:var(--muted-d)">One look, carried from the mark to the thumbnails, banner and posts.</p>
+  </div>
+  <article class="case" id="case-signaldesk" aria-labelledby="case-0-h"><div class="pin"><div class="track"><section class="frame f-intro" aria-label="SignalDesk logo"><div class="ftxt"><p class="fno">Case 01 / Concept tech channel</p><h3 class="cname" id="case-0-h">SignalDesk</h3><p class="tag">“Clear tech for people who build.”</p><p class="why">SD in a tall, heavy face. The D turns gold, and that gold becomes the signal on everything else.</p></div><div class="fart"><a class="clink logo" href="img/signaldesk/SignalDesk_Logo.jpg" data-group="case0" data-src="img/signaldesk/SignalDesk_Logo.jpg" data-w="800" data-h="800" data-label="SignalDesk · Logo"><img src="img/_v/480/signaldesk/SignalDesk_Logo.webp" srcset="img/_v/480/signaldesk/SignalDesk_Logo.webp 480w, img/signaldesk/SignalDesk_Logo.jpg 800w" sizes="(min-width: 960px) 34vw, 80vw" width="800" height="800" loading="lazy" decoding="async" alt="SignalDesk: Logo"></a></div></section><section class="frame f-pal" aria-label="SignalDesk palette"><div class="ftxt"><p class="fno">Palette</p><p class="why">Near-black, warm cream and one gold. Dark enough to sit with moody desk photos, warm enough not to feel cold.</p></div><ul class="swatches"><li class="sw" style="--c:#0E0D0B;--i:0"><span class="chipc"></span><b>Desk black</b><code>#0E0D0B</code></li><li class="sw" style="--c:#F3E9DC;--i:1"><span class="chipc"></span><b>Warm cream</b><code>#F3E9DC</code></li><li class="sw" style="--c:#D3AE64;--i:2"><span class="chipc"></span><b>Signal gold</b><code>#D3AE64</code></li><li class="sw" style="--c:#6E6A63;--i:3"><span class="chipc"></span><b>Ash</b><code>#6E6A63</code></li></ul></section><section class="frame f-thumbs" aria-label="SignalDesk thumbnails"><div class="ftxt"><p class="fno">Thumbnails</p><p class="why">Three angles on one audience: authority, curiosity and story. One idea per thumbnail, the words that matter in gold.</p></div><ul class="fan"><li style="--i:0"><a class="clink" href="img/signaldesk/SignalDesk_Thumb_Authority.jpg" data-group="case0" data-src="img/signaldesk/SignalDesk_Thumb_Authority.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Authority"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Authority.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Authority.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Authority.webp 800w, img/signaldesk/SignalDesk_Thumb_Authority.jpg 1280w" sizes="(min-width: 960px) 38vw, 88vw" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Authority"></a></li><li style="--i:1"><a class="clink" href="img/signaldesk/SignalDesk_Thumb_Curiosity.jpg" data-group="case0" data-src="img/signaldesk/SignalDesk_Thumb_Curiosity.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Curiosity"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Curiosity.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Curiosity.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Curiosity.webp 800w, img/signaldesk/SignalDesk_Thumb_Curiosity.jpg 1280w" sizes="(min-width: 960px) 38vw, 88vw" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Curiosity"></a></li><li style="--i:2"><a class="clink" href="img/signaldesk/SignalDesk_Thumb_Story.jpg" data-group="case0" data-src="img/signaldesk/SignalDesk_Thumb_Story.jpg" data-w="1280" data-h="720" data-label="SignalDesk · Thumbnail, Story"><img src="img/_v/480/signaldesk/SignalDesk_Thumb_Story.webp" srcset="img/_v/480/signaldesk/SignalDesk_Thumb_Story.webp 480w, img/_v/800/signaldesk/SignalDesk_Thumb_Story.webp 800w, img/signaldesk/SignalDesk_Thumb_Story.jpg 1280w" sizes="(min-width: 960px) 38vw, 88vw" width="1280" height="720" loading="lazy" decoding="async" alt="SignalDesk: Thumb Story"></a></li></ul></section><section class="frame f-banner" aria-label="SignalDesk channel banner"><div class="ftxt"><p class="fno">Channel banner</p><p class="why">The desk photo stays dark, so the name and the promise are the brightest things on the channel page.</p></div><div class="fart"><a class="clink" href="img/signaldesk/SignalDesk_Banner.jpg" data-group="case0" data-src="img/signaldesk/SignalDesk_Banner.jpg" data-w="1600" data-h="900" data-label="SignalDesk · Channel banner"><img src="img/_v/480/signaldesk/SignalDesk_Banner.webp" srcset="img/_v/480/signaldesk/SignalDesk_Banner.webp 480w, img/_v/800/signaldesk/SignalDesk_Banner.webp 800w, img/_v/1200/signaldesk/SignalDesk_Banner.webp 1200w, img/signaldesk/SignalDesk_Banner.jpg 1600w" sizes="(min-width: 960px) 60vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="SignalDesk: Banner"></a></div></section><section class="frame f-posts" aria-label="SignalDesk posts"><div class="ftxt"><p class="fno">Posts</p><p class="why">Posts reuse the two-tone headline, so a follower knows it&#x27;s SignalDesk before reading a word.</p></div><ul class="posts"><li style="--i:0"><a class="clink" href="img/signaldesk/SignalDesk_Promo_JustDropped.jpg" data-group="case0" data-src="img/signaldesk/SignalDesk_Promo_JustDropped.jpg" data-w="1080" data-h="1350" data-label="SignalDesk · Promo post, Just Dropped"><img src="img/_v/480/signaldesk/SignalDesk_Promo_JustDropped.webp" srcset="img/_v/480/signaldesk/SignalDesk_Promo_JustDropped.webp 480w, img/_v/800/signaldesk/SignalDesk_Promo_JustDropped.webp 800w, img/signaldesk/SignalDesk_Promo_JustDropped.jpg 1080w" sizes="(min-width: 960px) 22vw, 60vw" width="1080" height="1350" loading="lazy" decoding="async" alt="SignalDesk: Promo JustDropped"></a></li><li style="--i:1"><a class="clink" href="img/signaldesk/SignalDesk_Promo_ShipPoster.jpg" data-group="case0" data-src="img/signaldesk/SignalDesk_Promo_ShipPoster.jpg" data-w="1080" data-h="1350" data-label="SignalDesk · Promo post, Ship"><img src="img/_v/480/signaldesk/SignalDesk_Promo_ShipPoster.webp" srcset="img/_v/480/signaldesk/SignalDesk_Promo_ShipPoster.webp 480w, img/_v/800/signaldesk/SignalDesk_Promo_ShipPoster.webp 800w, img/signaldesk/SignalDesk_Promo_ShipPoster.jpg 1080w" sizes="(min-width: 960px) 22vw, 60vw" width="1080" height="1350" loading="lazy" decoding="async" alt="SignalDesk: Promo ShipPoster"></a></li><li style="--i:2"><a class="clink" href="img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg" data-group="case0" data-src="img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg" data-w="900" data-h="1600" data-label="SignalDesk · Story, This Week"><img src="img/_v/480/signaldesk/SignalDesk_Promo_ThisWeek_Story.webp" srcset="img/_v/480/signaldesk/SignalDesk_Promo_ThisWeek_Story.webp 480w, img/_v/800/signaldesk/SignalDesk_Promo_ThisWeek_Story.webp 800w, img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg 900w" sizes="(min-width: 960px) 22vw, 60vw" width="900" height="1600" loading="lazy" decoding="async" alt="SignalDesk: Promo ThisWeek Story"></a></li></ul></section></div><div class="cprog" aria-hidden="true"><i></i></div></div></article>
+<article class="case" id="case-nullpoint" aria-labelledby="case-1-h"><div class="pin"><div class="track"><section class="frame f-intro" aria-label="NullPoint logo"><div class="ftxt"><p class="fno">Case 02 / Concept gaming channel</p><h3 class="cname" id="case-1-h">NullPoint</h3><p class="tag">“Play the system. Find the edge.”</p><p class="why">A lowercase wordmark with a red full stop: the null point, where the system gives way.</p></div><div class="fart"><a class="clink logo" href="img/nullpoint/NullPoint_Logo.jpg" data-group="case1" data-src="img/nullpoint/NullPoint_Logo.jpg" data-w="800" data-h="800" data-label="NullPoint · Logo"><img src="img/_v/480/nullpoint/NullPoint_Logo.webp" srcset="img/_v/480/nullpoint/NullPoint_Logo.webp 480w, img/nullpoint/NullPoint_Logo.jpg 800w" sizes="(min-width: 960px) 34vw, 80vw" width="800" height="800" loading="lazy" decoding="async" alt="NullPoint: Logo"></a></div></section><section class="frame f-pal" aria-label="NullPoint palette"><div class="ftxt"><p class="fno">Palette</p><p class="why">Black, white and one hot red. The red only ever marks the twist.</p></div><ul class="swatches"><li class="sw" style="--c:#0A090E;--i:0"><span class="chipc"></span><b>Void</b><code>#0A090E</code></li><li class="sw" style="--c:#F4F4F6;--i:1"><span class="chipc"></span><b>Paper white</b><code>#F4F4F6</code></li><li class="sw" style="--c:#FF3D3D;--i:2"><span class="chipc"></span><b>Edge red</b><code>#FF3D3D</code></li><li class="sw" style="--c:#A8A7B0;--i:3"><span class="chipc"></span><b>Steel</b><code>#A8A7B0</code></li></ul></section><section class="frame f-thumbs" aria-label="NullPoint thumbnails"><div class="ftxt"><p class="fno">Thumbnails</p><p class="why">Every title is a two-line hook. The setup in white, the payoff in red.</p></div><ul class="fan"><li style="--i:0"><a class="clink" href="img/nullpoint/NullPoint_Thumb_YoureWrong.jpg" data-group="case1" data-src="img/nullpoint/NullPoint_Thumb_YoureWrong.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, You&#x27;re Wrong"><img src="img/_v/480/nullpoint/NullPoint_Thumb_YoureWrong.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_YoureWrong.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_YoureWrong.webp 800w, img/nullpoint/NullPoint_Thumb_YoureWrong.jpg 1280w" sizes="(min-width: 960px) 38vw, 88vw" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb YoureWrong"></a></li><li style="--i:1"><a class="clink" href="img/nullpoint/NullPoint_Thumb_Glitch.jpg" data-group="case1" data-src="img/nullpoint/NullPoint_Thumb_Glitch.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, Glitch"><img src="img/_v/480/nullpoint/NullPoint_Thumb_Glitch.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_Glitch.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_Glitch.webp 800w, img/nullpoint/NullPoint_Thumb_Glitch.jpg 1280w" sizes="(min-width: 960px) 38vw, 88vw" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb Glitch"></a></li><li style="--i:2"><a class="clink" href="img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg" data-group="case1" data-src="img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg" data-w="1280" data-h="720" data-label="NullPoint · Thumbnail, Lost on Purpose"><img src="img/_v/480/nullpoint/NullPoint_Thumb_LostOnPurpose.webp" srcset="img/_v/480/nullpoint/NullPoint_Thumb_LostOnPurpose.webp 480w, img/_v/800/nullpoint/NullPoint_Thumb_LostOnPurpose.webp 800w, img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg 1280w" sizes="(min-width: 960px) 38vw, 88vw" width="1280" height="720" loading="lazy" decoding="async" alt="NullPoint: Thumb LostOnPurpose"></a></li></ul></section><section class="frame f-banner" aria-label="NullPoint channel banner"><div class="ftxt"><p class="fno">Channel banner</p><p class="why">A dark gaming room, the wordmark, and the promise in one line.</p></div><div class="fart"><a class="clink" href="img/nullpoint/NullPoint_Banner.jpg" data-group="case1" data-src="img/nullpoint/NullPoint_Banner.jpg" data-w="1600" data-h="900" data-label="NullPoint · Channel banner"><img src="img/_v/480/nullpoint/NullPoint_Banner.webp" srcset="img/_v/480/nullpoint/NullPoint_Banner.webp 480w, img/_v/800/nullpoint/NullPoint_Banner.webp 800w, img/_v/1200/nullpoint/NullPoint_Banner.webp 1200w, img/nullpoint/NullPoint_Banner.jpg 1600w" sizes="(min-width: 960px) 60vw, 92vw" width="1600" height="900" loading="lazy" decoding="async" alt="NullPoint: Banner"></a></div></section></div><div class="cprog" aria-hidden="true"><i></i></div></div></article>
+</section>
+
+<section class="prices" id="prices" aria-labelledby="prices-h">
+  <div class="wrap">
+    <div class="shead" data-r>
+      <div><p class="eyebrow">Prices</p><h2 class="h2" id="prices-h">Know the price before we start.</h2></div>
+      <p class="lede">Tap a card to ask on WhatsApp with the job already named.</p>
+    </div>
+    <ul class="pgrid"><li class="pcard" style="--i:0"><h3>Thumbnail</h3><p class="amt"><b>$15</b> <span>a design</span></p><ul class="inc"><li>One YouTube thumbnail, 1280 × 720</li><li>Your photo or a licensed stock photo</li><li>JPG and PNG files</li></ul><a class="pbtn" href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%27d%20like%20a%20thumbnail.%20Here%27s%20what%20I%20need%3A">Ask on WhatsApp<span aria-hidden="true"> →</span></a></li><li class="pcard" style="--i:1"><h3>Social pack</h3><p class="amt ask"><b>Ask for a price</b></p><ul class="inc"><li>Feed posts and stories in one look</li><li>Sized for Instagram, X and LinkedIn</li><li>Editable text on request</li></ul><a class="pbtn" href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%27d%20like%20a%20social%20pack.%20Here%27s%20what%20I%20need%3A">Ask on WhatsApp<span aria-hidden="true"> →</span></a></li><li class="pcard hot" style="--i:2"><p class=flag>Most asked for</p><h3>Channel kit</h3><p class="amt ask"><b>Ask for a price</b></p><ul class="inc"><li>Banner, profile picture and thumbnail template</li><li>Shorts cover</li><li>Colours and type to reuse</li></ul><a class="pbtn" href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%27d%20like%20a%20channel%20kit.%20Here%27s%20what%20I%20need%3A">Ask on WhatsApp<span aria-hidden="true"> →</span></a></li><li class="pcard" style="--i:3"><h3>Brand kit</h3><p class="amt ask"><b>Ask for a price</b></p><ul class="inc"><li>Logo and mark</li><li>Colour palette and type pairing</li><li>First posts or print pieces in the new look</li></ul><a class="pbtn" href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%27d%20like%20a%20brand%20kit.%20Here%27s%20what%20I%20need%3A">Ask on WhatsApp<span aria-hidden="true"> →</span></a></li></ul>
+    <p class="pnote" data-r>Need print, app screens or a one-off? <a href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20design.">Send a message</a> and get a price.</p>
+  </div>
+</section>
+
+<section class="go" id="contact" aria-labelledby="go-h">
+  <div class="wrap">
+    <p class="eyebrow" data-r>Let’s work</p>
+    <h2 class="mega2" id="go-h" data-r>Got something going up this week?</h2>
+    <p class="lede" data-r>Send the idea, the deadline and any photos you have. You’ll get a price in the same thread.</p>
+    <div class="bigs">
+      <a class="big b-orange" href="mailto:israelizuchukwu17382302@gmail.com?subject=Design%20enquiry" data-r><span class="bl">Email me <i aria-hidden="true">↗</i></span><span class="bs">israelizuchukwu17382302@gmail.com</span></a>
+      <a class="big b-volt" href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20design." data-r style="--d:1"><span class="bl">WhatsApp <i aria-hidden="true">↗</i></span><span class="bs">+234 706 834 9199</span></a>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>Every brand and channel on this page is fictional, self-initiated concept work, not a paid client project.</b>
+      Photography is licensed from Pexels and isn’t mine.</p>
+    <a class="floorlink" href="floor.html">Explore the floor <span aria-hidden="true">→</span></a>
+    <p>© 2026 David Gilbert, Lagos</p>
+  </div>
+</footer>
+
+<div class="dock" aria-label="Contact David">
+  <a class="d1" href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20design.">WhatsApp</a>
+  <a class="d2" href="mailto:israelizuchukwu17382302@gmail.com?subject=Design%20enquiry">Email me</a>
 </div>
 
+<dialog class="lb" aria-labelledby="lbcap">
+  <div class="lbbar">
+    <p class="lbcap" id="lbcap"></p>
+    <span class="lbn" aria-live="polite"></span>
+    <button type="button" class="lbx">Close</button>
+  </div>
+  <div class="lbstage">
+    <button type="button" class="lbp" aria-label="Previous piece">←</button>
+    <img class="lbimg" alt="">
+    <button type="button" class="lbnx" aria-label="Next piece">→</button>
+  </div>
+</dialog>
+
 <script>
-document.documentElement.classList.replace('no-js','js');
-const META = {"creatorspec":{"t":"Creator Thumbnails","k":"Spec work","d":"Unpaid spec work for creators on MyLegacy Management\u2019s roster, researched from their public channels. K.Overlegen makes Minecraft Epic Fight mod showcases, so his kit follows his own \u201cThis Mod Adds\u201d titles and his tagline. Chris2003 makes FNAF and Sonic videos, so his pieces live inside a night shift camera feed. Mighty is a high-energy gaming creator known for competitive play and live commentary, so his banner and profile picture are built for a loud, fast stream. The Snackd post is built on the shop\u2019s own lines, \u201cUnbox the unexpected!\u201d and \u201cSnacks of the World\u201d. Every scene is drawn from scratch with no game footage or franchise characters. Not commissioned."},"mylegacy":{"t":"MyLegacy","k":"Creator platform","d":"Unofficial concept pack for MyLegacy Management. Logo and colours redrawn from their website; tagline is theirs. Not commissioned."},"signaldesk":{"t":"SignalDesk","k":"Tech creator channel","d":"Concept channel. Thumbnails, identity, banner and social set built around one real photo per piece and a black and gold palette."},"nullpoint":{"t":"NullPoint","k":"Gaming channel","d":"Concept channel. A ring-and-dot mark, heavy grotesk type and one red accent."},"lecturenotes":{"t":"Lecture Notes","k":"Study channel","d":"Concept channel. Paper, ink and a highlighter stroke that marks the key word, the way students mark notes."},"sola":{"t":"Sola & Saffron","k":"Restaurant, Lagos","d":"Concept brand for a modern Nigerian kitchen. Menu, logo and a dish-of-the-day post."},"forme":{"t":"FORME","k":"Fashion","d":"Concept brand. Hang tag designed and applied to a garment photo, plus a product post."},"morrow":{"t":"Morrow & Co.","k":"Real estate","d":"Concept brand. Property flyer and listing post for a fictional house."},"pace":{"t":"Pace","k":"Fintech app","d":"Concept brand. App home screen designed and placed on a phone photo, plus a launch post."},"pulse":{"t":"Pulse 27","k":"Fitness gym","d":"Concept brand. Weekly class schedule and an intro-pass post."},"serein":{"t":"Serein","k":"Skin studio","d":"Concept brand. Treatment menu with a labelled product shot, and a product post."},"openfield":{"t":"Openfield Learning","k":"Education centre","d":"Concept brand. Admissions flyer and an open-day post."},"afterhours":{"t":"After Hours Lagos","k":"Event","d":"Concept event. Ticket, story post and logo. Event details are fictional."}};
-const WORLD = {w:10840, h:13296};
-const $ = (s,r=document)=>r.querySelector(s);
-const $$ = (s,r=document)=>[...r.querySelectorAll(s)];
-const reduce = matchMedia('(prefers-reduced-motion: reduce)');
-const root = document.documentElement;
+(() => {
+const d = document, root = d.documentElement;
+const $ = (s, r = d) => r.querySelector(s), $$ = (s, r = d) => [...r.querySelectorAll(s)];
+const EASE = 'cubic-bezier(.22,1,.36,1)', T1 = 200, T2 = 400, T3 = 700;
+const calm = root.classList.contains('calm');
+const fine = matchMedia('(hover: hover) and (pointer: fine)').matches;
+const wide = matchMedia('(min-width: 960px)');
+const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
+let still = false;                       // visitor pressed "Pause motion"
 
-/* ---------------- list / floor mode ---------------- */
-const vp = $('#viewport'), floor = $('#floor'), rect = $('#rect');
-let started = true;
-const bList = $('#bList');
-function setList(on){
-  root.classList.toggle('list', on);
-  bList.setAttribute('aria-pressed', String(on));
-  bList.textContent = on ? 'Floor view' : 'List view';
-  try{ localStorage.setItem('dg-view', on ? 'list' : 'floor'); }catch(e){}
-  if(on){ floor.style.transform = ''; scrollTo(0, 0); } else { apply(); }
+/* ============ hero: headline assembles, price sticker lands, cards deal ============ */
+const mega = $('.mega');
+let k = 0;
+mega.setAttribute('aria-label', mega.textContent.replace(/\s+/g, ' ').trim());
+$$('.w', mega).forEach(w => {
+  const t = w.textContent; w.textContent = ''; w.setAttribute('aria-hidden', 'true');
+  for (const c of t) { const s = d.createElement('span'); s.className = 'ch'; s.textContent = c; s.style.setProperty('--k', k++); w.append(s); }
+});
+const heroParts = ['.mega', '.price', '.ctas', '.deckwrap'].map(s => $(s));
+function intro() {
+  heroParts.forEach(el => el.classList.add('split'));
+  if (calm) return;
+  $$('.ch', mega).forEach((c, i) => c.animate(
+    [{ transform: 'translateY(108%) rotate(6deg)' }, { transform: 'none' }],
+    { duration: T3, easing: EASE, delay: 80 + i * 16, fill: 'backwards' }));
+  const last = 80 + k * 16;
+  $('.stk').animate([{ transform: 'scale(1.7) rotate(-14deg)', opacity: 0 }, { transform: 'rotate(-2.5deg)', opacity: 1 }],
+    { duration: T2, easing: EASE, delay: last * .6 + 200, fill: 'backwards' });
+  $$('.ctas > *, .count').forEach((el, i) => el.animate([{ transform: 'translateY(18px)', opacity: 0 }, { transform: 'none', opacity: 1 }],
+    { duration: T2, easing: EASE, delay: last * .6 + 380 + i * 70, fill: 'backwards' }));
+  $$('.card').slice(0, 3).reverse().forEach((el, i) => el.animate(
+    [{ transform: 'translate(70%, 12%) rotate(18deg)', opacity: 0 }, { opacity: 1, offset: .4 }, {}],
+    { duration: T3, easing: EASE, delay: 260 + i * 110, fill: 'backwards', composite: 'replace' }));
 }
-try{ if(localStorage.getItem('dg-view') === 'list') setList(true); }catch(e){}
-bList.addEventListener('click', ()=> setList(!root.classList.contains('list')));
-const floorMode = ()=> !root.classList.contains('list');
+/* wait briefly for the display font so letters do not jump mid-animation */
+Promise.race([d.fonts ? d.fonts.load('800 1em Switzer') : 0, new Promise(r => setTimeout(r, 700))]).then(intro, intro);
 
-/* ---------------- panels ---------------- */
-function panel(btn, el){
-  btn.addEventListener('click', ()=>{
-    const open = el.hidden;
-    el.hidden = !open;
-    btn.setAttribute('aria-expanded', String(open));
-    if(open) el.querySelector('button, a')?.focus();
+/* deck of thumbnails: the top card is flung away and goes to the back */
+const deck = $('[data-deck]'), cards = $$('.card', deck), nowlbl = $('.nowlbl');
+let order = cards.slice(), deckHover = false, deckSeen = true;
+function layDeck() {
+  order.forEach((c, r) => {
+    c.style.setProperty('--r', Math.min(r, 3)); c.style.zIndex = order.length - r;
+    c.classList.toggle('back', r > 2);
+    const top = r === 0; c.tabIndex = top ? 0 : -1;
+    top ? c.removeAttribute('aria-hidden') : c.setAttribute('aria-hidden', 'true');
+  });
+  nowlbl.textContent = order[0].dataset.label;
+}
+layDeck();
+function deal() {
+  if (calm || still || deckHover || !deckSeen || d.hidden || d.activeElement === order[0]) return;
+  const top = order[0];
+  top.classList.add('out');
+  order.push(order.shift()); layDeck();
+  setTimeout(() => { top.style.transition = 'none'; top.classList.remove('out'); top.offsetWidth; top.style.transition = ''; }, T3);
+}
+if (!calm) setInterval(deal, 2800);
+deck.addEventListener('pointerenter', () => deckHover = true);
+deck.addEventListener('pointerleave', () => deckHover = false);
+new IntersectionObserver(([en]) => deckSeen = en.isIntersecting).observe(deck);
+
+/* ============ loops: ticker + rails (WAAPI, rate eased on hover and scroll) ============ */
+const loops = [];
+function makeLoop(track, dir, pxPerSec, hoverEl) {
+  const anim = track.animate(
+    dir < 0 ? [{ transform: 'translateX(0)' }, { transform: 'translateX(-50%)' }]
+            : [{ transform: 'translateX(-50%)' }, { transform: 'translateX(0)' }],
+    { duration: 1000, iterations: Infinity });
+  const L = { track, anim, pxPerSec, hover: false, seen: true, rate: 1 };
+  const size = () => anim.effect.updateTiming({ duration: Math.max(8000, track.scrollWidth / 2 / pxPerSec * 1000) });
+  size(); addEventListener('resize', size);
+  if (hoverEl) {
+    hoverEl.addEventListener('pointerenter', e => { if (e.pointerType === 'mouse') L.hover = true; kick(); });
+    hoverEl.addEventListener('pointerleave', () => { L.hover = false; kick(); });
+    hoverEl.addEventListener('focusin', () => { L.hover = true; kick(); });
+    hoverEl.addEventListener('focusout', () => { L.hover = false; kick(); });
+  }
+  new IntersectionObserver(([en]) => { L.seen = en.isIntersecting; L.seen ? anim.play() : anim.pause(); }).observe(hoverEl || track);
+  loops.push(L);
+}
+if (!calm) {
+  /* rails: clone each list once so the loop is seamless; clones are hidden from AT and tab order */
+  $$('.rail').forEach(rail => {
+    const ul = $('.rtrack', rail);
+    [...ul.children].forEach(li => { const c = li.cloneNode(true); c.setAttribute('aria-hidden', 'true'); c.dataset.clone = '';
+      $$('a', c).forEach(a => a.tabIndex = -1); $$('img', c).forEach(i => i.loading = 'lazy'); ul.append(c); });
+    makeLoop(ul, +rail.dataset.dir, wide.matches ? 70 : 45, rail);
+  });
+  makeLoop($('.tktrack'), -1, wide.matches ? 90 : 60, $('.ticker'));
+}
+
+/* one rAF loop: scroll velocity speeds the loops up and reverses them when scrolling up */
+let boost = 0, lastY = scrollY, lastT = performance.now(), ticking = false;
+function kick() { if (!ticking) { ticking = true; requestAnimationFrame(frame); } }
+function frame(t) {
+  ticking = false;
+  const y = scrollY, dt = Math.max(16, t - lastT), v = (y - lastY) / dt;
+  lastY = y; lastT = t;
+  boost = boost * .9 + clamp(v * 1.6, -5, 5) * .1;
+  let busy = Math.abs(boost) > .02;
+  for (const L of loops) {
+    const target = (still || L.hover) ? 0 : (1 + Math.abs(boost)) * (boost < -.35 ? -1 : 1);
+    L.rate += (target - L.rate) * .12;
+    if (Math.abs(target - L.rate) > .005) busy = true; else L.rate = target;
+    if (L.seen) L.anim.playbackRate = L.rate;
+  }
+  onScroll(y);
+  if (busy) kick();
+}
+addEventListener('scroll', kick, { passive: true });
+
+$('.still').addEventListener('click', e => {
+  still = !still; e.currentTarget.setAttribute('aria-pressed', still);
+  e.currentTarget.textContent = still ? 'Play motion' : 'Pause motion'; kick();
+});
+
+/* ============ scroll-linked: progress, nav, dock, pinned case studies ============ */
+const prog = $('.prog'), nav = $('#nav'), dock = $('.dock'), hero = $('.hero'), contact = $('#contact');
+let prevY = scrollY;
+const cases = $$('.case');
+function pinCases() {
+  cases.forEach(c => {
+    const track = $('.track', c);
+    if (calm || !wide.matches) { c.classList.remove('pinned'); c.style.removeProperty('--h'); track.style.transform = ''; return; }
+    c.classList.add('pinned');
+    c._dist = Math.max(0, track.scrollWidth - innerWidth);
+    c.style.setProperty('--h', innerHeight + c._dist + 'px');
   });
 }
-panel($('#bIndex'), $('#index'));
-panel($('#bAbout'), $('#about'));
-addEventListener('keydown', e=>{
-  if(e.key !== 'Escape') return;
-  for(const [b,p] of [[$('#bIndex'),$('#index')],[$('#bAbout'),$('#about')]]){
-    if(!p.hidden){ p.hidden = true; b.setAttribute('aria-expanded','false'); b.focus(); }
+function onScroll(y) {
+  const max = root.scrollHeight - innerHeight;
+  prog.style.transform = `scaleX(${max > 0 ? y / max : 0})`;
+  const down = y > prevY;
+  if (Math.abs(y - prevY) > 4) {
+    const hide = down && y > 500;
+    nav.classList.toggle('hide', hide);
+    root.classList.toggle('navshown', !hide && y > 500);
+    prevY = y;
   }
-});
+  nav.classList.toggle('solid', y > 20);
+  const hb = hero.getBoundingClientRect().bottom, ct = contact.getBoundingClientRect().top;
+  dock.classList.toggle('on', hb < 0 && ct > innerHeight * .85);
+  for (const c of cases) {
+    if (!c.classList.contains('pinned')) continue;
+    const r = c.getBoundingClientRect();
+    const p = clamp(-r.top / (c._dist || 1), 0, 1);
+    $('.track', c).style.transform = `translate3d(${-p * c._dist}px,0,0)`;
+    $('.cprog i', c).style.transform = `scaleX(${p})`;
+  }
+}
+pinCases();
+let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { pinCases(); kick(); }, 150); });
+/* swipe hint for the phone carousel */
+cases.forEach(c => { const p = d.createElement('p'); p.className = 'swipe'; p.setAttribute('aria-hidden', 'true'); p.textContent = 'Swipe for the full kit →'; c.append(p); });
 
-/* ---------------- the floor ---------------- */
-let tx = 0, ty = 0, sc = 0.42, raf = 0;
-const MIN = 0.06, MAX = 1.1;
-const clampS = v => Math.min(MAX, Math.max(MIN, v));
+/* ============ reveals ============ */
+const io = new IntersectionObserver(ens => ens.forEach(en => {
+  if (en.isIntersecting) { en.target.classList.add('in'); io.unobserve(en.target); }
+}), { rootMargin: '0px 0px -8% 0px', threshold: .12 });
+$$('[data-r], .frame').forEach(el => io.observe(el));
+$$('.pcard').forEach((el, i) => { el.dataset.r = ''; el.style.setProperty('--d', i); io.observe(el); });
+const tiles = $$('.tile');
+tiles.forEach((t, i) => { t.style.setProperty('--d', i % 3); io.observe(t); });
+root.classList.add('ready');
 
-function apply(){
-  if(!floorMode()) return;
-  const w = vp.clientWidth, h = vp.clientHeight;
-  const ww = WORLD.w * sc, wh = WORLD.h * sc;
-  const padX = Math.min(w * 0.6, ww * 0.5), padY = Math.min(h * 0.6, wh * 0.5);
-  tx = Math.min(padX, Math.max(w - ww - padX, tx));
-  ty = Math.min(padY, Math.max(h - wh - padY, ty));
-  floor.style.transform = `translate3d(${tx.toFixed(1)}px, ${ty.toFixed(1)}px, 0) scale(${sc})`;
-  rect.style.cssText = `left:${(-tx/sc)/WORLD.w*100}%;top:${(-ty/sc)/WORLD.h*100}%;` +
-    `width:${(w/sc)/WORLD.w*100}%;height:${(h/sc)/WORLD.h*100}%`;
-  markNear();
-}
-function zoomAt(cx, cy, next){
-  const s2 = clampS(next);
-  tx = cx - (cx - tx) * (s2 / sc);
-  ty = cy - (cy - ty) * (s2 / sc);
-  sc = s2; apply();
-}
-
-/* animated fly-to */
-let fly = 0;
-function flyTo(x, y, s, done){
-  cancelAnimationFrame(fly);
-  s = clampS(s);
-  const x0 = tx, y0 = ty, s0 = sc, t0 = performance.now();
-  const dur = reduce.matches ? 0 : 620;
-  if(!dur){ tx = x; ty = y; sc = s; apply(); done?.(); return; }
-  const step = now => {
-    const k = Math.min(1, (now - t0) / dur), e = 1 - Math.pow(1 - k, 3);
-    tx = x0 + (x - x0) * e; ty = y0 + (y - y0) * e; sc = s0 + (s - s0) * e;
-    apply();
-    if(k < 1) fly = requestAnimationFrame(step); else done?.();
-  };
-  fly = requestAnimationFrame(step);
-}
-function frameBox(bx, by, bw, bh, fill = 0.82){
-  const w = vp.clientWidth, h = vp.clientHeight;
-  const s = clampS(Math.min(w / bw, h / bh) * fill);
-  flyTo(w/2 - (bx + bw/2) * s, h/2 - (by + bh/2) * s, s);
-}
-function boxOf(el){
-  const x = parseFloat(el.style.getPropertyValue('--x')), y = parseFloat(el.style.getPropertyValue('--y'));
-  const w = parseFloat(el.style.getPropertyValue('--w')), h = parseFloat(el.style.getPropertyValue('--h'));
-  return {x, y, w, h};
-}
-function goBrand(id){
-  const c = document.getElementById(id);
-  if(!floorMode()){ c.scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth'}); return; }
-  const b = boxOf(c);
-  frameBox(b.x - 40, b.y - 300, b.w + 80, b.h + 340, 0.9);
-}
-$$('.jump').forEach(b => b.addEventListener('click', ()=> goBrand(b.dataset.to)));
-$$('#map i').forEach(i => i.addEventListener('click', ()=> goBrand(i.dataset.to)));
-
-/* which brand is centred -> highlight in the index */
-const clusters = $$('.cluster');
-function markNear(){
-  if(!floorMode()) return;
-  const cx = (-tx + vp.clientWidth/2) / sc, cy = (-ty + vp.clientHeight/2) / sc;
-  let best = null, bd = Infinity;
-  clusters.forEach(c => {
-    const b = boxOf(c), d = Math.hypot(b.x + b.w/2 - cx, b.y + b.h/2 - cy);
-    if(d < bd){ bd = d; best = c.id; }
+/* ============ filter chips with FLIP ============ */
+const grid = $('#grid'), chips = $$('.chip'), fstat = $('#fstat');
+chips.forEach(ch => ch.addEventListener('click', () => {
+  if (ch.getAttribute('aria-pressed') === 'true') return;
+  chips.forEach(c => c.setAttribute('aria-pressed', c === ch));
+  ch.scrollIntoView({ block: 'nearest', inline: 'center', behavior: calm ? 'auto' : 'smooth' });
+  filter(ch.dataset.f);
+}));
+function filter(f) {
+  const show = t => f === 'all' || t.dataset.cat === f;
+  const n = tiles.filter(show).length;
+  fstat.textContent = `Showing ${n} piece${n === 1 ? '' : 's'}`;
+  tiles.forEach(t => t.getAnimations().forEach(a => a.cancel()));
+  $$('.tile.leaving').forEach(t => { t.classList.remove('leaving'); t.removeAttribute('style'); t.hidden = true; });
+  if (calm) { tiles.forEach(t => { t.hidden = !show(t); t.classList.add('in'); }); return; }
+  const gr = grid.getBoundingClientRect();
+  const first = new Map();
+  tiles.forEach(t => { if (!t.hidden) first.set(t, t.getBoundingClientRect()); });
+  const leaving = tiles.filter(t => !t.hidden && !show(t));
+  /* leaving tiles stay where they were, lifted out of the flow, and fade */
+  leaving.forEach(t => {
+    const r = first.get(t);
+    t.classList.add('leaving');
+    Object.assign(t.style, { position: 'absolute', left: r.left - gr.left + 'px', top: r.top - gr.top + 'px', width: r.width + 'px', margin: 0, pointerEvents: 'none', zIndex: 0 });
   });
-  $$('.jump').forEach(j => j.classList.toggle('on', j.dataset.to === best));
+  tiles.forEach(t => { if (show(t)) t.hidden = false; });
+  const ngr = grid.getBoundingClientRect();
+  leaving.forEach(t => {
+    const r = first.get(t);
+    t.style.left = r.left - ngr.left + 'px'; t.style.top = r.top - ngr.top + 'px';
+    t.animate([{ opacity: 1, transform: 'none' }, { opacity: 0, transform: 'scale(.9)' }], { duration: T1 + 60, easing: EASE, fill: 'forwards' })
+      .finished.then(() => { if (t.classList.contains('leaving')) { t.classList.remove('leaving'); t.removeAttribute('style'); t.hidden = true; } }, () => {});
+  });
+  let e = 0;
+  tiles.forEach(t => {
+    if (!show(t)) return;
+    t.classList.add('in');
+    const a = first.get(t), b = t.getBoundingClientRect();
+    if (a) {
+      const dx = a.left - b.left, dy = a.top - b.top;
+      if (Math.abs(dx) + Math.abs(dy) > 1) t.animate([{ transform: `translate(${dx}px,${dy}px)` }, { transform: 'none' }], { duration: T3, easing: EASE });
+    } else if (b.top < innerHeight && b.bottom > 0) {
+      t.animate([{ opacity: 0, transform: 'translateY(30px) scale(.94)' }, { opacity: 1, transform: 'none' }],
+        { duration: T3, easing: EASE, delay: 120 + Math.min(e++, 8) * 45, fill: 'backwards' });
+    }
+  });
+  const top = $('.chips').getBoundingClientRect().top;
+  if (grid.getBoundingClientRect().top < 0) scrollBy({ top: top - 10, behavior: 'smooth' });
 }
 
-/* drag with inertia */
-const hint = $('#hint');
-let down = null, moved = 0, vx = 0, vy = 0, glide = 0;
-const pts = new Map();
-let pinch = null;
-
-vp.addEventListener('pointerdown', e=>{
-  if(!floorMode() || e.button) return;
-  pts.set(e.pointerId, {x:e.clientX, y:e.clientY});
-  cancelAnimationFrame(glide); cancelAnimationFrame(fly);
-  if(pts.size === 2){
-    const [a,b] = [...pts.values()];
-    pinch = {d: Math.hypot(a.x-b.x, a.y-b.y), s: sc,
-             cx: (a.x+b.x)/2, cy: (a.y+b.y)/2};
-    down = null; return;
-  }
-  down = {x:e.clientX, y:e.clientY, tx, ty, t:performance.now(), cap:false};
-  moved = 0; vx = vy = 0;
-});
-vp.addEventListener('pointermove', e=>{
-  if(!pts.has(e.pointerId)) return;
-  pts.set(e.pointerId, {x:e.clientX, y:e.clientY});
-  if(pinch && pts.size === 2){
-    const [a,b] = [...pts.values()];
-    zoomAt(pinch.cx, pinch.cy, pinch.s * (Math.hypot(a.x-b.x, a.y-b.y) / pinch.d));
-    return;
-  }
-  if(!down) return;
-  const dx = e.clientX - down.x, dy = e.clientY - down.y;
-  moved = Math.max(moved, Math.abs(dx) + Math.abs(dy));
-  if(moved < 5) return;
-  if(!down.cap){ down.cap = true; vp.setPointerCapture(e.pointerId); vp.classList.add('drag'); }
-  const dt = Math.max(1, performance.now() - down.t);
-  vx = (down.tx + dx - tx) / dt * 16; vy = (down.ty + dy - ty) / dt * 16;
-  down.t = performance.now();
-  tx = down.tx + dx; ty = down.ty + dy;
-  apply();
-  if(moved > 30) hint.classList.add('gone');
-});
-function release(e){
-  pts.delete(e.pointerId);
-  if(pts.size < 2) pinch = null;
-  if(!down) return;
-  const wasDrag = down.cap;
-  down = null; vp.classList.remove('drag');
-  if(!wasDrag || reduce.matches || Math.hypot(vx, vy) < 2) return;
-  const step = ()=>{
-    vx *= 0.93; vy *= 0.93;
-    tx += vx; ty += vy; apply();
-    if(Math.hypot(vx, vy) > 0.4) glide = requestAnimationFrame(step);
-  };
-  glide = requestAnimationFrame(step);
+/* ============ lightbox (native dialog: focus trap and Escape for free) ============ */
+const lb = $('.lb'), lbimg = $('.lbimg'), lbcap = $('.lbcap'), lbn = $('.lbn');
+let set = [], at = 0;
+function groupOf(a) {
+  return $$(`a[data-group="${a.dataset.group}"]`).filter(x => !x.closest('[data-clone]') && !x.closest('.tile[hidden], .tile.leaving'));
 }
-vp.addEventListener('pointerup', release);
-vp.addEventListener('pointercancel', release);
-
-vp.addEventListener('wheel', e=>{
-  if(!floorMode()) return;
+function show(i, from) {
+  at = (i + set.length) % set.length;
+  const a = set[at], thumb = $('img', a);
+  const [brand, ...rest] = a.dataset.label.split(' · ');
+  lbcap.innerHTML = ''; const b = d.createElement('b'); b.textContent = brand; lbcap.append(b, ' · ' + rest.join(' · '));
+  lbn.textContent = `${at + 1} / ${set.length}`;
+  lbimg.width = +a.dataset.w; lbimg.height = +a.dataset.h; lbimg.alt = thumb ? thumb.alt : a.dataset.label;
+  lbimg.src = thumb && thumb.currentSrc ? thumb.currentSrc : a.dataset.src;
+  if (lbimg.src !== new URL(a.dataset.src, location).href) {
+    const full = new Image(); full.src = a.dataset.src;
+    full.decode().then(() => { if (set[at] === a) lbimg.src = full.src; }, () => {});
+  }
+  if (calm) return;
+  if (from) {           /* grow from the tile that was clicked */
+    const r1 = from.getBoundingClientRect(), r2 = lbimg.getBoundingClientRect();
+    if (r2.width) lbimg.animate([{ transform: `translate(${r1.left - r2.left}px,${r1.top - r2.top}px) scale(${r1.width / r2.width},${r1.height / r2.height})` }, { transform: 'none' }],
+      { duration: T2 + 100, easing: EASE });
+  } else {
+    lbimg.animate([{ opacity: 0, transform: `translateX(${dirX * 40}px)` }, { opacity: 1, transform: 'none' }], { duration: T2, easing: EASE });
+  }
+}
+let dirX = 1;
+d.addEventListener('click', e => {
+  const a = e.target.closest('a[data-group]');
+  if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button) return;
   e.preventDefault();
-  hint.classList.add('gone');
-  if(e.ctrlKey || e.metaKey){
-    zoomAt(e.clientX, e.clientY, sc * Math.exp(-e.deltaY * 0.0022));
-  }else{
-    const k = e.deltaMode === 1 ? 30 : 1;
-    tx -= e.deltaX * k; ty -= e.deltaY * k; apply();
-  }
-}, {passive:false});
+  const src = a.dataset.src;
+  set = groupOf(a);
+  const i = Math.max(0, set.findIndex(x => x.dataset.src === src));
+  lb.showModal();
+  if (!calm) lb.animate([{ opacity: 0 }, { opacity: 1 }], { duration: T1, easing: EASE });
+  show(i, $('img', a));
+});
+const step = n => { dirX = n; show(at + n); };
+$('.lbp').addEventListener('click', () => step(-1));
+$('.lbnx').addEventListener('click', () => step(1));
+$('.lbx').addEventListener('click', () => lb.close());
+lb.addEventListener('click', e => { if (e.target === lb || e.target.classList.contains('lbstage')) lb.close(); });
+lb.addEventListener('keydown', e => { if (e.key === 'ArrowRight') step(1); if (e.key === 'ArrowLeft') step(-1); });
+let sx = null;
+lb.addEventListener('pointerdown', e => { if (e.pointerType !== 'mouse') sx = e.clientX; });
+lb.addEventListener('pointerup', e => { if (sx !== null && Math.abs(e.clientX - sx) > 50) step(e.clientX < sx ? 1 : -1); sx = null; });
 
-$('#zIn').addEventListener('click', ()=> zoomAt(vp.clientWidth/2, vp.clientHeight/2, sc * 1.45));
-$('#zOut').addEventListener('click', ()=> zoomAt(vp.clientWidth/2, vp.clientHeight/2, sc / 1.45));
-$('#zFit').addEventListener('click', ()=> frameBox(0, 0, WORLD.w, WORLD.h, 0.94));
-
-addEventListener('keydown', e=>{
-  if(!floorMode() || !$('#case').hidden) return;
-  if(/^(INPUT|TEXTAREA)$/.test(e.target.tagName)) return;
-  const step = e.shiftKey ? 600 : 220;
-  const k = {ArrowLeft:[step,0], ArrowRight:[-step,0], ArrowUp:[0,step], ArrowDown:[0,-step]}[e.key];
-  if(k){ e.preventDefault(); tx += k[0]; ty += k[1]; apply(); hint.classList.add('gone'); }
-  if(e.key === '+' || e.key === '='){ zoomAt(vp.clientWidth/2, vp.clientHeight/2, sc * 1.4); }
-  if(e.key === '-'){ zoomAt(vp.clientWidth/2, vp.clientHeight/2, sc / 1.4); }
+/* ============ magnetic contact buttons (mouse only) ============ */
+if (fine && !calm) $$('.big').forEach(b => {
+  b.addEventListener('pointermove', e => {
+    const r = b.getBoundingClientRect();
+    b.style.transition = 'transform 120ms linear';
+    b.style.transform = `translate(${(e.clientX - r.left - r.width / 2) * .06}px,${(e.clientY - r.top - r.height / 2) * .1}px)`;
+  });
+  b.addEventListener('pointerleave', () => { b.style.transition = ''; b.style.transform = ''; });
 });
 
-/* keyboard tabbing through pieces brings them into view */
-$$('.paper').forEach(btn => btn.addEventListener('focus', ()=>{
-  if(!floorMode()) return;
-  const fig = btn.parentElement, cl = fig.closest('.cluster');
-  const f = boxOf(fig), c = boxOf(cl);
-  const x = c.x + f.x, y = c.y + f.y;
-  const w = f.w + 32, h = f.h + 68;
-  const vx0 = -tx/sc, vy0 = -ty/sc, vw = vp.clientWidth/sc, vh = vp.clientHeight/sc;
-  if(x > vx0 && y > vy0 && x + w < vx0 + vw && y + h < vy0 + vh) return;
-  frameBox(x - 120, y - 120, w + 240, h + 240, 0.8);
-}));
-
-addEventListener('resize', ()=>{ if(floorMode() && !started) startView(); else apply(); });
-
-/* ---------------- case overlay ---------------- */
-const cs = $('#case'), cImg = $('#case-img'), strip = $('#case-strip');
-let cur = {id:null, i:0, imgs:[]}, lastFocus = null;
-
-function paint(){
-  const img = cur.imgs[cur.i];
-  cImg.src = img.src; cImg.alt = img.alt;
-  $$('#case-strip button').forEach((b,i)=> b.setAttribute('aria-current', String(i === cur.i)));
-}
-function openCase(id, i){
-  const m = META[id];
-  cur = {id, i, imgs: $$('#' + id + ' .paper img')};
-  $('#case-k').textContent = m.k;
-  $('#case-h').textContent = m.t;
-  $('#case-d').textContent = m.d;
-  strip.innerHTML = '';
-  cur.imgs.forEach((im, n)=>{
-    const b = document.createElement('button');
-    b.type = 'button';
-    b.innerHTML = '<img src="' + im.src + '" alt="">';
-    b.setAttribute('aria-label', 'Piece ' + (n+1) + ' of ' + cur.imgs.length);
-    b.addEventListener('click', ()=>{ cur.i = n; paint(); });
-    strip.append(b);
-  });
-  paint();
-  lastFocus = document.activeElement;
-  cs.hidden = false; cs.classList.add('on'); root.classList.add('case');
-  $('#cClose').focus();
-}
-function closeCase(){
-  cs.classList.remove('on'); cs.hidden = true; root.classList.remove('case');
-  lastFocus?.focus();
-}
-function hop(d){ cur.i = (cur.i + d + cur.imgs.length) % cur.imgs.length; paint(); }
-
-$$('.paper').forEach(btn => btn.addEventListener('click', e=>{
-  if(floorMode() && moved > 6){ e.preventDefault(); return; }
-  openCase(btn.dataset.brand, +btn.dataset.i);
-}));
-$('#cClose').addEventListener('click', closeCase);
-$('#cPrev').addEventListener('click', ()=> hop(-1));
-$('#cNext').addEventListener('click', ()=> hop(1));
-cs.addEventListener('click', e=>{ if(e.target === cs) closeCase(); });
-addEventListener('keydown', e=>{
-  if(cs.hidden) return;
-  if(e.key === 'Escape') closeCase();
-  if(e.key === 'ArrowLeft') hop(-1);
-  if(e.key === 'ArrowRight') hop(1);
-  if(e.key === 'Tab'){
-    const f = $$('button, a', cs).filter(b => b.offsetParent !== null);
-    const first = f[0], last = f[f.length - 1];
-    if(e.shiftKey && document.activeElement === first){ e.preventDefault(); last.focus(); }
-    else if(!e.shiftKey && document.activeElement === last){ e.preventDefault(); first.focus(); }
-  }
-});
-
-/* ---------------- start on MyLegacy ---------------- */
-/* If the tab is hidden or not laid out yet the viewport measures 0, which would
-   collapse the zoom to the minimum, so keep trying until it has a real size. */
-function startView(){
-  const w = vp.clientWidth, h = vp.clientHeight;
-  if(w < 2 || h < 2) return false;
-  const b = boxOf(clusters[0]);
-  const bar = 72;                       /* keep the heading clear of the fixed top bar */
-  const fit = Math.min(w / (b.w + 80), (h - bar) / (b.h + 340)) * 0.9;
-  if(w < 860){
-    sc = clampS(Math.max(fit, w / 1050));
-    const f = boxOf($('#' + clusters[0].id + ' .piece'));
-    tx = w/2 - (b.x + f.x + f.w/2) * sc;
-    ty = h/2 - (b.y + f.y + f.h/2) * sc;
-  }else{
-    sc = clampS(fit);
-    tx = w/2 - (b.x + b.w/2) * sc;
-    ty = bar + (h - bar)/2 - (b.y - 300 + (b.h + 340)/2) * sc;
-  }
-  started = true;
-  apply();
-  return true;
-}
-if(floorMode()){
-  started = false;
-  requestAnimationFrame(()=>{
-    if(startView()) return;
-    const retry = setInterval(()=>{ if(startView()) clearInterval(retry); }, 200);
-    setTimeout(()=> clearInterval(retry), 8000);
-  });
-  if(matchMedia('(hover: none)').matches)
-    hint.textContent = 'Drag to move around. Pinch to zoom';
-  setTimeout(()=> hint.classList.add('gone'), 9000);
-}
+kick();
+})();
 </script>
 </body>
 </html>

@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>David Gilbert, Graphic Design Floor</title>
-<meta name="description" content="The studio floor of David Gilbert, graphic designer in Lagos. Drag across 45 pieces of brand, thumbnail, social and print design.">
+<meta name="description" content="David Gilbert, graphic designer in Lagos. Thumbnails, social graphics and brand kits from $15 a design. __TOTAL__ pieces across YouTube and creator kits, social and ads, brand identity, print, and app UI.">
 <meta name="theme-color" content="#0e0d0f">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -36,7 +36,16 @@ a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
 .bar.tl{top:0;left:0;right:0;padding:14px 16px;justify-content:space-between;flex-wrap:wrap;
   background:linear-gradient(to bottom,rgba(14,13,15,.92),rgba(14,13,15,0));pointer-events:none}
 .bar.tl>*{pointer-events:auto}
-.sig{display:flex;align-items:baseline;gap:10px;min-width:0}
+.sig{display:flex;flex-direction:column;gap:6px;min-width:0;max-width:min(640px,100%)}
+.who{display:flex;align-items:baseline;gap:10px;min-width:0}
+.pitch{font:700 18px/1.25 var(--dis);font-variation-settings:'wdth' 106;letter-spacing:-.005em;color:var(--paper)}
+.pitch em{font-style:normal;color:var(--accent)}
+.cta{display:flex;gap:8px;flex-wrap:wrap;margin-top:2px}
+.btn.go{background:var(--accent);border-color:var(--accent);color:#1a1200;font-weight:700;text-decoration:none}
+.btn.go:hover{background:#ffbf1f;border-color:#ffbf1f}
+.btn.go.alt{background:rgba(20,19,23,.6);border-color:var(--accent);color:var(--accent)}
+.btn.go.alt:hover{background:rgba(242,169,0,.14)}
+.tools{align-self:flex-start}
 .sig b{font:800 17px/1 var(--dis);font-variation-settings:'wdth' 112;letter-spacing:.01em}
 .sig span{font-size:12.5px;color:var(--soft);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .btn{border:1px solid var(--hair);border-radius:999px;padding:8px 14px;font-size:13px;font-weight:500;
@@ -48,8 +57,8 @@ a{color:inherit;text-decoration-color:var(--accent);text-underline-offset:3px}
 /* ---------- index + about panels ---------- */
 .panel{position:fixed;z-index:70;background:#141317;border:1px solid var(--hair);
   border-radius:14px;padding:18px;overflow:auto;overscroll-behavior:contain}
-#index{left:16px;top:70px;bottom:92px;width:270px}
-#about{right:16px;top:70px;width:min(400px,calc(100vw - 32px));max-height:72vh}
+#index{left:16px;top:150px;bottom:92px;width:290px}
+#about{right:16px;top:150px;width:min(400px,calc(100vw - 32px));max-height:72vh}
 #about h2{font:800 20px/1.1 var(--dis);font-variation-settings:'wdth' 110;margin-bottom:12px}
 #about p{font-size:14px;color:var(--soft);margin-bottom:12px}
 #about p strong{color:var(--paper);font-weight:500}
@@ -88,10 +97,10 @@ html.js:not(.list) #floor{position:absolute;left:0;top:0;width:__WORLDW__px;heig
 html.js:not(.list) .cluster{position:absolute;left:var(--x);top:var(--y);width:var(--w);height:var(--h);
   max-width:none;margin:0;padding:0}
 html.js:not(.list) .chead{position:absolute;left:0;bottom:calc(100% + 34px);width:var(--w)}
-html.js:not(.list) .ckind{font-size:20px}
-html.js:not(.list) .cname{font-size:150px;line-height:.86;color:transparent;
-  -webkit-text-stroke:2.5px var(--accent);margin:2px 0 12px}
-html.js:not(.list) .cdesc{font-size:22px;line-height:1.4;max-width:1500px}
+html.js:not(.list) .ckind{font-size:28px}
+html.js:not(.list) .cname{font-size:240px;line-height:.86;color:transparent;
+  -webkit-text-stroke:4px var(--accent);margin:2px 0 12px}
+html.js:not(.list) .cdesc{font-size:30px;line-height:1.4;max-width:2400px}
 html.js:not(.list) .pieces{display:block}
 html.js:not(.list) .piece{position:absolute;left:var(--x);top:var(--y);width:calc(var(--w) + 32px);
   transform:rotate(var(--rot));transition:transform .35s var(--ease);will-change:transform}
@@ -143,7 +152,7 @@ html.case .bar.tl,html.case #zoom,html.case #mini,html.case #hint,html.case .pan
 .cmeta{font-size:12px;color:var(--soft)}
 
 /* ---------- list mode ---------- */
-html.list #viewport,html.no-js #viewport{padding:96px 0 0}
+html.list #viewport,html.no-js #viewport{padding:170px 0 0}
 html.list #floor{transform:none!important;width:auto!important;height:auto!important}
 #about.asfoot{position:static;width:auto;max-height:none;border:0;border-top:1px solid var(--hair);
   border-radius:0;background:none;padding:40px 20px 70px;max-width:1180px;margin:30px auto 0}
@@ -153,14 +162,17 @@ html.js:not(.list) #about.asfoot{position:fixed;max-width:none;border:1px solid 
 @media (max-width:860px){
   #index{left:8px;right:8px;width:auto;top:64px;bottom:auto;max-height:52vh}
   html.js:not(.list) #mini{display:none}
-  .sig span{display:none}
+  .who span{display:none}
+  .pitch{font-size:15px}
+  .btn.go{padding:8px 14px;font-size:12.5px}
   html.js:not(.list) #hint{font-size:12px;padding:8px 14px;bottom:116px;max-width:calc(100vw - 32px)}
   .btn{padding:7px 10px;font-size:11.5px}
   .tools{gap:6px;flex-wrap:nowrap;width:100%}
-  .sig{flex-basis:100%;margin-bottom:8px}
+  .sig{flex-basis:100%;margin-bottom:8px;gap:5px}
+  html.list #viewport,html.no-js #viewport{padding-top:200px}
   .bar.tl{padding:12px}
-  #index{top:106px}
-  #about{top:106px}
+  #index{top:186px}
+  #about{top:186px}
 }
 @media (prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms!important;transition-duration:.01ms!important}
@@ -171,16 +183,24 @@ html.js:not(.list) #about.asfoot{position:fixed;max-width:none;border:1px solid 
 <a class="skip" href="#viewport">Skip to the work</a>
 
 <div class="bar tl">
-  <div class="sig"><b>David Gilbert</b><span>Graphic design in Lagos. __TOTAL__ pieces, __BRANDS__ brands</span></div>
+  <div class="sig">
+    <div class="who"><b>David Gilbert</b><span>Graphic design in Lagos. __TOTAL__ pieces, __BRANDS__ concept brands</span></div>
+    <p class="pitch">Thumbnails, social graphics and brand kits. <em>From $15 a design.</em></p>
+    <div class="cta">
+      <a class="btn go" href="mailto:israelizuchukwu17382302@gmail.com?subject=Design%20enquiry">Email me</a>
+      <a class="btn go alt" href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20design.">WhatsApp</a>
+    </div>
+  </div>
   <div class="tools">
     <button class="btn" id="bIndex" aria-expanded="false" aria-controls="index">Index</button>
     <button class="btn" id="bAbout" aria-expanded="false" aria-controls="about">About</button>
     <button class="btn" id="bList" aria-pressed="false">List view</button>
+    <a class="btn" href="./">Home</a>
     <a class="btn" href="https://sarcdg.dev">Developer site</a>
   </div>
 </div>
 
-<nav class="panel" id="index" hidden aria-label="Brands">
+<nav class="panel" id="index" hidden aria-label="Sections">
   <p class="ptitle">Jump to</p>
   <ul>__NAV__</ul>
 </nav>
@@ -203,9 +223,10 @@ __CLUSTERS__
 
 <footer class="panel asfoot" id="about" hidden>
   <h2>About this work</h2>
-  <p><strong>All brands here are self-initiated concept work, not paid client projects.</strong> MyLegacy is an unofficial concept made for an application to MyLegacy Management; its logo and colours are redrawn from their website and the tagline is theirs.</p>
+  <p><strong>Every brand and channel here is fictional, self-initiated concept work, not a paid client project.</strong></p>
+  <p>Thumbnails, social graphics and brand kits start from $15 a design. Send a message with what you need and when you need it.</p>
   <p>Photography is licensed from Pexels, free for commercial use, and edited for each piece. The photographs are not mine.</p>
-  <p>Built by David Gilbert in Lagos. <a href="https://sarcdg.dev">sarcdg.dev</a>, <a href="mailto:israelizuchukwu17382302@gmail.com">email</a>, <a href="https://wa.me/2347068349199">WhatsApp</a></p>
+  <p>Built by David Gilbert in Lagos. <a href="https://sarcdg.dev">sarcdg.dev</a>, <a href="mailto:israelizuchukwu17382302@gmail.com?subject=Design%20enquiry">email</a>, <a href="https://wa.me/2347068349199?text=Hi%20David%2C%20I%20saw%20your%20portfolio%20and%20I%27d%20like%20a%20design.">WhatsApp</a></p>
   <p>&copy; 2026 David Gilbert</p>
 </footer>
 
@@ -310,9 +331,10 @@ function flyTo(x, y, s, done){
   fly = requestAnimationFrame(step);
 }
 function frameBox(bx, by, bw, bh, fill = 0.82){
-  const w = vp.clientWidth, h = vp.clientHeight;
+  /* frame inside the space below the fixed top bar */
+  const w = vp.clientWidth, top = $('.bar.tl').offsetHeight, h = vp.clientHeight - top;
   const s = clampS(Math.min(w / bw, h / bh) * fill);
-  flyTo(w/2 - (bx + bw/2) * s, h/2 - (by + bh/2) * s, s);
+  flyTo(w/2 - (bx + bw/2) * s, top + h/2 - (by + bh/2) * s, s);
 }
 function boxOf(el){
   const x = parseFloat(el.style.getPropertyValue('--x')), y = parseFloat(el.style.getPropertyValue('--y'));
@@ -323,7 +345,7 @@ function goBrand(id){
   const c = document.getElementById(id);
   if(!floorMode()){ c.scrollIntoView({behavior: reduce.matches ? 'auto' : 'smooth'}); return; }
   const b = boxOf(c);
-  frameBox(b.x - 40, b.y - 300, b.w + 80, b.h + 340, 0.9);
+  frameBox(b.x - 40, b.y - 420, b.w + 80, b.h + 460, 0.9);
 }
 $$('.jump').forEach(b => b.addEventListener('click', ()=> goBrand(b.dataset.to)));
 $$('#map i').forEach(i => i.addEventListener('click', ()=> goBrand(i.dataset.to)));
@@ -444,6 +466,7 @@ let cur = {id:null, i:0, imgs:[]}, lastFocus = null;
 function paint(){
   const img = cur.imgs[cur.i];
   cImg.src = img.src; cImg.alt = img.alt;
+  $('#case-k').textContent = img.closest('.paper').querySelector('figcaption').textContent;
   $$('#case-strip button').forEach((b,i)=> b.setAttribute('aria-current', String(i === cur.i)));
 }
 function openCase(id, i){
@@ -493,15 +516,15 @@ addEventListener('keydown', e=>{
   }
 });
 
-/* ---------------- start on MyLegacy ---------------- */
+/* ---------------- start on the first section ---------------- */
 /* If the tab is hidden or not laid out yet the viewport measures 0, which would
    collapse the zoom to the minimum, so keep trying until it has a real size. */
 function startView(){
   const w = vp.clientWidth, h = vp.clientHeight;
   if(w < 2 || h < 2) return false;
   const b = boxOf(clusters[0]);
-  const bar = 72;                       /* keep the heading clear of the fixed top bar */
-  const fit = Math.min(w / (b.w + 80), (h - bar) / (b.h + 340)) * 0.9;
+  const bar = 150;                      /* keep the heading clear of the fixed top bar */
+  const fit = Math.min(w / (b.w + 80), (h - bar) / (b.h + 460)) * 0.9;
   if(w < 860){
     sc = clampS(Math.max(fit, w / 1050));
     const f = boxOf($('#' + clusters[0].id + ' .piece'));
@@ -510,7 +533,7 @@ function startView(){
   }else{
     sc = clampS(fit);
     tx = w/2 - (b.x + b.w/2) * sc;
-    ty = bar + (h - bar)/2 - (b.y - 300 + (b.h + 340)/2) * sc;
+    ty = bar + (h - bar)/2 - (b.y - 420 + (b.h + 460)/2) * sc;
   }
   started = true;
   apply();

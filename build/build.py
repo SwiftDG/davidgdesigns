@@ -1,17 +1,44 @@
-"""Generates index.html for davidgdesigns from brands.json.
-World coordinates for the draggable floor are computed here, so the page needs
-no layout JavaScript and still renders as a plain list when JS is off."""
-import json, html, sys
+"""Builds the site from build/sections.json:
 
-brands = json.load(open(sys.argv[1]))
-OUT = sys.argv[2]
+  index.html  the home page (build/home.html + build/site.json, see home.py)
+  floor.html  the draggable "studio floor" (build/template.html)
 
-CLUSTER_W = 2600
+Run from anywhere:  python3 build/build.py
+
+World coordinates for the floor are computed here, so that page needs no layout
+JavaScript and still renders as a plain list when JS is off."""
+import copy, json, html, os, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import home  # noqa: E402
+
+SECTIONS = os.path.join(HERE, "sections.json")
+source = json.load(open(SECTIONS, encoding="utf-8"))
+
+# ---- home page -------------------------------------------------------------
+site = json.load(open(os.path.join(HERE, "site.json"), encoding="utf-8"))
+page, drafts = home.build(copy.deepcopy(source), site,
+                          open(os.path.join(HERE, "home.html"), encoding="utf-8").read())
+open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(page)
+print("index.html written")
+if drafts:
+    print(f"  {len(drafts)} case-study lines are still marked DRAFT in site.json: " + ", ".join(drafts))
+for p in site["prices"]:
+    if not p.get("price"):
+        print(f"  no price yet for {p['name']}: the card says 'Ask for a price'")
+
+# ---- floor -----------------------------------------------------------------
+brands = copy.deepcopy(source)
+OUT = os.path.join(ROOT, "floor.html")
+
+CLUSTER_W = 3100
 GAP = 96
 PAD_X, PAD_Y = 32, 68          # paper border around each image
 COL_GAP, ROW_GAP = 820, 940
 COLS = 3
-HEAD = 340                      # space above a cluster for its giant name
+HEAD = 460                      # space above a cluster for its giant name
 
 
 def piece_width(r):
@@ -41,6 +68,7 @@ for b in brands:
         if x and x + fw > CLUSTER_W:
             x, y, row_h = 0, y + row_h + GAP, 0
         jitter = (seeded(p["src"], 7) - 3) * 10
+        p["label"] = f'{p["brand"]} · {p["cap"]}'
         p.update(w=w, h=h, x=x, y=y + jitter,
                  rot=round((seeded(p["cap"] + b["id"], 9) - 4) * 0.55, 2))
         x += fw + GAP
@@ -75,10 +103,10 @@ for n, b in enumerate(brands):
             f'<figure class="piece" style="--x:{p["x"]}px;--y:{p["y"]}px;--w:{p["w"]}px;'
             f'--h:{p["h"]}px;--rot:{p["rot"]}deg">'
             f'<button type="button" class="paper" data-brand="{b["id"]}" data-i="{i}" '
-            f'aria-label="Open {e(p["cap"])}, {e(b["title"])}">'
+            f'aria-label="Open {e(p["label"])}, {e(b["title"])}">'
             f'<img src="{p["src"]}" width="{p["w"]}" height="{p["h"]}" loading="lazy" '
             f'decoding="async" alt="{e(p["alt"])}">'
-            f'<figcaption>{e(p["cap"])}</figcaption></button></figure>')
+            f'<figcaption>{e(p["label"])}</figcaption></button></figure>')
     clusters.append(
         f'<section class="cluster" id="{b["id"]}" aria-labelledby="{b["id"]}-h" '
         f'style="--x:{b["x"]}px;--y:{b["y"]}px;--w:{CLUSTER_W}px;--h:{b["h"]}px">'
@@ -102,11 +130,11 @@ dots = "".join(
 meta = json.dumps({b["id"]: {"t": b["title"], "k": b["kind"], "d": b["desc"]} for b in brands},
                   separators=(",", ":"))
 
-tpl = open(sys.argv[3]).read()
+tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
 for key, val in [("__CLUSTERS__", "\n".join(clusters)), ("__NAV__", nav), ("__DOTS__", dots),
                  ("__META__", meta), ("__WORLDW__", str(WORLD_W)), ("__WORLDH__", str(WORLD_H)),
                  ("__TOTAL__", str(sum(len(b["pieces"]) for b in brands))),
-                 ("__BRANDS__", str(len(brands)))]:
+                 ("__BRANDS__", str(len({p["brand"] for b in brands for p in b["pieces"]})))]:
     tpl = tpl.replace(key, val)
-open(OUT, "w").write(tpl)
-print(f"world {WORLD_W}x{WORLD_H}")
+open(OUT, "w", encoding="utf-8").write(tpl)
+print(f"floor.html written, world {WORLD_W}x{WORLD_H}")
