@@ -20,7 +20,7 @@ pieces and brings each into view, arrow keys pan, `+`/`-` zoom, Escape closes.
 `index.html` is generated. Do not hand-edit it; edit the source and rebuild:
 
 - `build/brands.json`: brand order, titles, kinds, descriptions and the pieces.
-  Brand order in this file is the order on the page; MyLegacy and SignalDesk
+  Brand order in this file is the order on the page; SignalDesk and NullPoint
   are first.
 - `build/template.html`: the page shell, CSS and JavaScript.
 - `build/build.py`: computes the floor coordinates and writes `index.html`.
@@ -35,7 +35,6 @@ extracted from the previous version of the page.
 ## Honesty conventions
 
 Keep these. Every brand here is self-initiated concept work, not a paid client
-project. MyLegacy is an unofficial concept made for an application to MyLegacy
-Management: its logo and colours are redrawn from their website and the tagline
-is theirs. Photography is licensed from Pexels and is not David's own. These
+project. Every brand and channel is fictional. Do not add work that shows a real
+person's, creator's or company's name or logo. Photography is licensed from Pexels and is not David's own. These
 statements live in the About panel, which is also the page footer in list view.

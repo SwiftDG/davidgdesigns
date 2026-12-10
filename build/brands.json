@@ -1,98 +1,5 @@
 [
  {
-  "id": "creatorspec",
-  "kind": "Spec work",
-  "title": "Creator Thumbnails",
-  "desc": "Unpaid spec work for creators on MyLegacy Management’s roster, researched from their public channels. K.Overlegen makes Minecraft Epic Fight mod showcases, so his kit follows his own “This Mod Adds” titles and his tagline. Chris2003 makes FNAF and Sonic videos, so his pieces live inside a night shift camera feed. Mighty is a high-energy gaming creator known for competitive play and live commentary, so his banner and profile picture are built for a loud, fast stream. The Snackd post is built on the shop’s own lines, “Unbox the unexpected!” and “Snacks of the World”. Every scene is drawn from scratch with no game footage or franchise characters. Not commissioned.",
-  "pieces": [
-   {
-    "src": "img/creatorspec/KOverlegen_Thumb_Awakened.jpg",
-    "w": 1280,
-    "h": 720,
-    "alt": "K.Overlegen: Minecraft Epic Fight thumbnail, a voxel swordsman with a glowing blue blade in front of the word Awakened",
-    "cap": "K.Overlegen thumbnail, Awakened"
-   },
-   {
-    "src": "img/creatorspec/Chris2003_Thumb_Night5.jpg",
-    "w": 1280,
-    "h": 720,
-    "alt": "Chris2003: security camera view of a dark corridor with two eyes in the doorway, clock reads 5:59 AM",
-    "cap": "Chris2003 thumbnail, Night 5"
-   },
-   {
-    "src": "img/creatorspec/KOverlegen_Channel_Banner.jpg",
-    "w": 1920,
-    "h": 1080,
-    "alt": "K.Overlegen: YouTube channel banner reading King Overlegen, Everyone’s Favorite Minecraft Warrior",
-    "cap": "K.Overlegen channel banner"
-   },
-   {
-    "src": "img/creatorspec/Chris2003_Stream_StartingSoon.jpg",
-    "w": 1920,
-    "h": 1080,
-    "alt": "Chris2003: stream starting soon screen on a night security camera feed",
-    "cap": "Chris2003 stream starting screen"
-   },
-   {
-    "src": "img/creatorspec/KOverlegen_Shorts_Cover.jpg",
-    "w": 1080,
-    "h": 1920,
-    "alt": "K.Overlegen: vertical Shorts cover reading This Mod Makes Combat Insane",
-    "cap": "K.Overlegen Shorts cover"
-   },
-   {
-    "src": "img/creatorspec/Snackd_Post_Unbox.jpg",
-    "w": 1080,
-    "h": 1350,
-    "alt": "Snackd: yellow sunburst post with a pink mystery box and flying sweets, headline Unbox the Unexpected!",
-    "cap": "Snackd post, Unbox the Unexpected"
-   },
-   {
-    "src": "img/creatorspec/Mighty_Stream_Banner.jpg",
-    "w": 1600,
-    "h": 480,
-    "alt": "Mighty: stream banner with bold wordmark over a gaming arena",
-    "cap": "Mighty stream banner"
-   },
-   {
-    "src": "img/creatorspec/Mighty_Profile_Picture.jpg",
-    "w": 800,
-    "h": 800,
-    "alt": "Mighty: orange profile picture with a black M monogram",
-    "cap": "Mighty profile picture"
-   }
-  ]
- },
- {
-  "id": "mylegacy",
-  "kind": "Creator platform",
-  "title": "MyLegacy",
-  "desc": "Unofficial concept pack for MyLegacy Management. Logo and colours redrawn from their website; tagline is theirs. Not commissioned.",
-  "pieces": [
-   {
-    "src": "img/mylegacy/MyLegacy_Thumb_Creator.jpg",
-    "w": 1280,
-    "h": 720,
-    "alt": "MyLegacy: Thumb Creator",
-    "cap": "Thumb Creator"
-   },
-   {
-    "src": "img/mylegacy/MyLegacy_Promo_BuiltByCreators.jpg",
-    "w": 1080,
-    "h": 1080,
-    "alt": "MyLegacy: Promo BuiltByCreators",
-    "cap": "Promo BuiltByCreators"
-   },
-   {
-    "src": "img/mylegacy/MyLegacy_Carousel_Cover.jpg",
-    "w": 1080,
-    "h": 1350,
-    "alt": "MyLegacy: Carousel Cover",
-    "cap": "Carousel Cover"
-   }
-  ]
- },
- {
   "id": "signaldesk",
   "kind": "Tech creator channel",
   "title": "SignalDesk",
@@ -239,6 +146,58 @@
     "h": 800,
     "alt": "Lecture Notes: Logo",
     "cap": "Logo"
+   }
+  ]
+ },
+ {
+  "id": "blockforge",
+  "kind": "Minecraft mod channel",
+  "title": "Blockforge",
+  "desc": "Concept channel. Mod showcase thumbnails and a Shorts cover, every scene drawn from scratch with no game footage.",
+  "pieces": [
+   {
+    "src": "img/blockforge/Blockforge_Thumb_Awakened.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Blockforge: Minecraft mod thumbnail, a voxel swordsman with a glowing blue blade in front of the word Awakened",
+    "cap": "Thumb Awakened"
+   },
+   {
+    "src": "img/blockforge/Blockforge_Shorts_Cover.jpg",
+    "w": 1080,
+    "h": 1920,
+    "alt": "Blockforge: vertical Shorts cover reading This Mod Makes Combat Insane",
+    "cap": "Shorts cover"
+   }
+  ]
+ },
+ {
+  "id": "graveshift",
+  "kind": "Horror game channel",
+  "title": "Graveshift",
+  "desc": "Concept channel. Thumbnails set inside a night shift security camera feed.",
+  "pieces": [
+   {
+    "src": "img/graveshift/Graveshift_Thumb_Night5.jpg",
+    "w": 1280,
+    "h": 720,
+    "alt": "Graveshift: security camera view of a dark corridor with two eyes in the doorway, clock reads 5:59 AM",
+    "cap": "Thumb Night 5"
+   }
+  ]
+ },
+ {
+  "id": "momentum",
+  "kind": "Stream channel",
+  "title": "Momentum",
+  "desc": "Concept channel. An orange profile picture with a black M monogram, built to read at small sizes.",
+  "pieces": [
+   {
+    "src": "img/momentum/Momentum_Profile_Picture.jpg",
+    "w": 800,
+    "h": 800,
+    "alt": "Momentum: orange profile picture with a black M monogram",
+    "cap": "Profile picture"
    }
   ]
  },
