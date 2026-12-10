@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>David Gilbert · Thumbnails, social graphics and brand kits from __FROM__</title>
-<meta name="description" content="David Gilbert, graphic designer in Lagos. Thumbnails, social graphics and brand kits from __FROM__ a design. Message on WhatsApp or email for a price.">
+<meta name="description" content="David Gilbert, graphic designer in Lagos. Thumbnails, social graphics and brand kits from __FROM__ a design. Message on WhatsApp or email.">
 <meta name="theme-color" content="#F2EEE4">
 <meta property="og:title" content="David Gilbert · Thumbnails, social graphics and brand kits">
 <meta property="og:description" content="Graphic design in Lagos, from __FROM__ a design. __TOTAL__ pieces of concept work.">
@@ -360,10 +360,9 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <div class="wrap">
     <a class="mark" href="#top" aria-label="David Gilbert, back to top"><span class="live" aria-hidden="true"></span>David Gilbert</a>
     <nav class="links" aria-label="Main">
-      <a class="opt" href="#work">Work</a>
+      <a href="#work">Work</a>
       <a class="opt" href="#cases">Case studies</a>
-      <a href="#prices">Prices</a>
-      <a class="btn b-ink" href="__WA__">WhatsApp</a>
+__PRICES_NAV__      <a class="btn b-ink" href="__WA__">WhatsApp</a>
     </nav>
   </div>
 </header>
@@ -402,7 +401,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 <section class="rails" aria-labelledby="rails-h">
   <div class="wrap shead" data-r>
     <div><p class="eyebrow">YouTube thumbnails and banners</p><h2 class="h2" id="rails-h">Made to be clicked.</h2></div>
-    <p class="lede">Hover to pause. Tap any one to see it big.</p>
   </div>
   <div class="rail" data-dir="-1"><ul class="rtrack">__RAIL_A__</ul></div>
   <div class="rail" data-dir="1"><ul class="rtrack">__RAIL_B__</ul></div>
@@ -412,7 +410,6 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   <div class="wrap">
     <div class="shead" data-r>
       <div><p class="eyebrow">__TOTAL__ pieces · __BRANDS__ concept brands</p><h2 class="h2" id="work-h">Find your kind of work.</h2></div>
-      <p class="lede">Every tile opens full size. Use the filters to see only what you need.</p>
     </div>
     <div class="chips" role="group" aria-label="Filter the work">__CHIPS__</div>
     <p class="sr" aria-live="polite" id="fstat"></p>
@@ -430,22 +427,20 @@ __GRID__
   __CASES__
 </section>
 
-<section class="prices" id="prices" aria-labelledby="prices-h">
+<!--PRICES--><section class="prices" id="prices" aria-labelledby="prices-h">
   <div class="wrap">
     <div class="shead" data-r>
       <div><p class="eyebrow">Prices</p><h2 class="h2" id="prices-h">Know the price before we start.</h2></div>
-      <p class="lede">Tap a card to ask on WhatsApp with the job already named.</p>
     </div>
     <ul class="pgrid">__PRICES__</ul>
-    <p class="pnote" data-r>Need print, app screens or a one-off? <a href="__WA__">Send a message</a> and get a price.</p>
   </div>
-</section>
+</section><!--/PRICES-->
 
 <section class="go" id="contact" aria-labelledby="go-h">
   <div class="wrap">
     <p class="eyebrow" data-r>Let’s work</p>
     <h2 class="mega2" id="go-h" data-r>Got something going up this week?</h2>
-    <p class="lede" data-r>Send the idea, the deadline and any photos you have. You’ll get a price in the same thread.</p>
+    <p class="lede" data-r>Send the idea, the deadline and any photos you have.</p>
     <div class="bigs">
       <a class="big b-orange" href="__MAIL__" data-r><span class="bl">Email me <i aria-hidden="true">↗</i></span><span class="bs">__EMAIL__</span></a>
       <a class="big b-volt" href="__WA__" data-r style="--d:1"><span class="bl">WhatsApp <i aria-hidden="true">↗</i></span><span class="bs">+234 706 834 9199</span></a>
@@ -636,7 +631,6 @@ function onScroll(y) {
 pinCases();
 let rz; addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => { pinCases(); kick(); }, 150); });
 /* swipe hint for the phone carousel */
-cases.forEach(c => { const p = d.createElement('p'); p.className = 'swipe'; p.setAttribute('aria-hidden', 'true'); p.textContent = 'Swipe for the full kit →'; c.append(p); });
 
 /* ============ reveals ============ */
 const io = new IntersectionObserver(ens => ens.forEach(en => {

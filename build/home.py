@@ -205,6 +205,12 @@ def build(sections, site, template):
 
     brands = len({p["brand"] for p in pieces})
     out = template
+    show = site.get("show_prices", True)
+    if not show:     # drop the whole section and its nav link
+        i, j = out.index("<!--PRICES-->"), out.index("<!--/PRICES-->") + len("<!--/PRICES-->")
+        out = out[:i] + out[j:]
+    out = out.replace("<!--PRICES-->", "").replace("<!--/PRICES-->", "")
+    out = out.replace("__PRICES_NAV__", '      <a href="#prices">Prices</a>\n' if show else "")
     for key, val in [
         ("__DECK__", "".join(deck)),
         ("__TICKER__", tick_once),
