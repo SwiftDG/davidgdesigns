@@ -10,8 +10,8 @@
 <meta property="og:description" content="Graphic design in Lagos, from $15 a design. 46 pieces of concept work.">
 <meta property="og:image" content="https://davidgdesigns.vercel.app/img/signaldesk/SignalDesk_Thumb_Authority.jpg">
 <meta property="og:type" content="website">
-<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
-<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.jsdelivr.net/npm/@fontsource-variable/big-shoulders-display@5/files/big-shoulders-display-latin-wght-normal.woff2">
+<link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
+<link rel="preload" as="font" type="font/woff2" crossorigin href="https://cdn.fontshare.com/wf/HJHZ26OECMTXRH7JXPFC7EVIHDSLT2RA/LJRNLR7WCPF3PY3SZ7B2LHNUTQMFNCHL/4MCJYGQDIOOXHWSIIB2OYNDBEALJSOGN.woff2">
 <script>
 /* Set before first paint: .js lets the CSS hide things JS will animate in;
    .calm means the visitor asked for reduced motion, so nothing moves. */
@@ -19,17 +19,15 @@ document.documentElement.className = 'js ' +
   (matchMedia('(prefers-reduced-motion: reduce)').matches ? 'calm' : 'moving');
 </script>
 <style>
-/* Fonts: two variable faces, Latin subset only (about 65 KB together). */
-@font-face{font-family:"Shoulders";font-style:normal;font-weight:100 900;font-display:swap;
-  src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/big-shoulders-display@5/files/big-shoulders-display-latin-wght-normal.woff2) format("woff2");
-  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2212,U+2215,U+FEFF,U+FFFD}
-/* Fallback while the display font loads (or if it never does): Arial/Roboto bold
-   shrunk to Big Shoulders' width, so the headline never overflows a phone. */
-@font-face{font-family:"ShouldersFB";font-weight:100 900;size-adjust:72.4%;
-  src:local("Arial Bold"),local("Arial-BoldMT"),local("Roboto Bold"),local("Roboto-Bold"),local("Helvetica Bold"),local("Arial"),local("Roboto")}
-@font-face{font-family:"Instrument";font-style:normal;font-weight:400 700;font-display:swap;
-  src:url(https://cdn.jsdelivr.net/npm/@fontsource-variable/instrument-sans@5/files/instrument-sans-latin-wght-normal.woff2) format("woff2");
-  unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+0304,U+0308,U+0329,U+2000-206F,U+20AC,U+2122,U+2212,U+2215,U+FEFF,U+FFFD}
+/* Font: Switzer (Indian Type Foundry, free under the ITF Free Font License, via
+   Fontshare). One variable file, all weights, about 43 KB. To self-host it later,
+   download Switzer from fontshare.com, put the .woff2 in /fonts and change the url. */
+@font-face{font-family:"Switzer";font-style:normal;font-weight:100 900;font-display:swap;
+  src:url(https://cdn.fontshare.com/wf/HJHZ26OECMTXRH7JXPFC7EVIHDSLT2RA/LJRNLR7WCPF3PY3SZ7B2LHNUTQMFNCHL/4MCJYGQDIOOXHWSIIB2OYNDBEALJSOGN.woff2) format("woff2")}
+/* Fallback while Switzer loads: Arial/Roboto bold are within 1% of its width,
+   so the headline keeps its line breaks when the font arrives. */
+@font-face{font-family:"SwitzerFB";font-weight:100 900;size-adjust:100%;
+  src:local("Arial"),local("ArialMT"),local("Roboto"),local("Helvetica")}
 
 :root{
   --paper:#F2EEE4; --paper2:#E7E1D3; --ink:#111013; --ink2:#1D1B20;
@@ -38,8 +36,9 @@ document.documentElement.className = 'js ' +
   --orange:#FF4D1A;          /* fills only, ink text on it is 5.7:1 */
   --volt:#D6FF3D;            /* fills only, ink text on it is 16.5:1 */
   --line:rgba(17,16,19,.14); --line-d:rgba(242,238,228,.16);
-  --display:"Shoulders","ShouldersFB",Impact,sans-serif;
-  --ui:"Instrument",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --display:"Switzer","SwitzerFB",system-ui,sans-serif;
+  --ui:"Switzer","SwitzerFB",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;
+  --track:-.045em;
   /* one easing family, three durations */
   --ease:cubic-bezier(.22,1,.36,1); --t1:200ms; --t2:400ms; --t3:700ms;
   --pad:clamp(18px,4vw,56px); --max:1480px; --nav:60px;
@@ -58,7 +57,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .skip:focus{top:12px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
 .eyebrow{font:600 13px/1.2 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
-.h2{font:800 clamp(46px,7.4vw,112px)/.88 var(--display);text-transform:uppercase;letter-spacing:-.005em;margin-top:12px}
+.h2{font:800 clamp(40px,6.2vw,96px)/.95 var(--display);letter-spacing:var(--track);margin-top:12px;max-width:16ch}
 .lede{color:var(--muted);max-width:38ch;margin-top:14px}
 .shead{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:12px 40px;margin-bottom:clamp(24px,4vw,44px)}
 
@@ -84,7 +83,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .top.solid::before{opacity:1}
 .top.hide{transform:translateY(-100%)}
 .top .wrap{position:relative;height:100%;display:flex;align-items:center;justify-content:space-between;gap:16px}
-.mark{white-space:nowrap;font:800 23px/1 var(--display);text-transform:uppercase;letter-spacing:.02em;text-decoration:none;display:flex;align-items:center;gap:8px}
+.mark{white-space:nowrap;font:800 19px/1 var(--display);letter-spacing:-.02em;text-decoration:none;display:flex;align-items:center;gap:8px}
 .live{width:9px;height:9px;border-radius:50%;background:var(--orange);display:inline-block;flex:none}
 .moving .live{animation:pulse 2.4s var(--ease) infinite}
 @keyframes pulse{0%,100%{opacity:1}50%{opacity:.25}}
@@ -103,19 +102,19 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 }
 .kicker{display:flex;align-items:center;gap:10px;font-weight:600;font-size:15px;color:var(--muted)}
 .htext{container-type:inline-size;min-width:0}
-/* sized to its column: "THUMBNAILS," is 4.99em wide, "SOCIAL GRAPHICS" 6.39em */
-.mega{font:900 17.6vw/.86 var(--display);font-size:19cqi;text-transform:uppercase;letter-spacing:-.01em;
+/* sized to its column: "Thumbnails," is 5.36em wide, "social graphics" 6.53em */
+.mega{font:800 17vw/.92 var(--display);font-size:18cqi;letter-spacing:var(--track);
   margin:18px 0 22px;font-kerning:normal}
-@media (min-width:700px){.mega{font-size:min(7.4vw,16vh);font-size:min(15.2cqi,17vh)}}
-.mega .w{white-space:nowrap;display:inline-block;overflow:hidden;vertical-align:top;padding:.05em .02em .09em;margin:-.05em 0 -.09em}
+@media (min-width:700px){.mega{font-size:min(7.4vw,16vh);font-size:min(15cqi,17vh)}}
+.mega .w{white-space:nowrap;display:inline-block;overflow:hidden;vertical-align:top;padding:.04em .03em .2em;margin:-.04em -.03em -.2em}
 .mega .ch{display:inline-block}
 .mega .br{display:none}
 @media (min-width:700px){.mega .br{display:block}}
 .price{margin:4px 0 26px}
 .stk{display:inline-block;background:var(--orange);color:var(--ink);transform:rotate(-2.5deg);
-  font:800 clamp(30px,6.4vw,52px)/1 var(--display);text-transform:uppercase;letter-spacing:.01em;
+  font:800 clamp(26px,5vw,44px)/1 var(--display);letter-spacing:-.03em;
   padding:.18em .32em .14em;border-radius:6px;box-shadow:5px 5px 0 var(--ink)}
-.stk b{font-weight:900;font-size:1.22em}
+.stk b{font-weight:900;font-size:1.18em}
 .ctas{display:flex;flex-wrap:wrap;gap:12px}
 .count{margin-top:18px;font-size:15px;color:var(--muted)}
 .count a{font-weight:600}
@@ -143,7 +142,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   border-top:2px solid var(--ink);border-bottom:2px solid var(--ink)}
 .tktrack{display:flex;width:max-content}
 .tkrun{display:flex;align-items:center;flex:none}
-.tk,.bolt{font:800 clamp(26px,4.4vw,58px)/1 var(--display);text-transform:uppercase;white-space:nowrap;padding:.28em 0 .22em}
+.tk,.bolt{font:700 clamp(22px,3.4vw,46px)/1 var(--display);text-transform:uppercase;letter-spacing:-.02em;white-space:nowrap;padding:.28em 0 .22em}
 .tk{padding-left:.45em;padding-right:.45em;letter-spacing:.01em}
 .bolt{font-family:system-ui,sans-serif;font-size:clamp(20px,3.2vw,42px)}
 .still{position:absolute;right:var(--pad);bottom:-36px;font-size:13px;font-weight:600;color:var(--muted);
@@ -205,7 +204,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .frame{flex:none;width:min(86vw,560px);scroll-snap-align:start;display:flex;flex-direction:column;gap:22px;
   background:var(--ink2);border:1px solid var(--line-d);border-radius:18px;padding:22px}
 .fno{font:600 12px/1.2 var(--ui);letter-spacing:.14em;text-transform:uppercase;color:var(--volt)}
-.cname{font:900 clamp(56px,10vw,150px)/.86 var(--display);text-transform:uppercase;margin-top:12px}
+.ftxt{container-type:inline-size;min-width:0}
+.cname{font:800 clamp(44px,12vw,96px)/.95 var(--display);font-size:min(19cqi,104px);letter-spacing:var(--track);margin-top:12px}
 .tag{font-size:18px;margin-top:12px}
 .why{color:var(--muted-d);margin-top:12px;max-width:42ch;font-size:17px}
 .fart img,.fan img,.posts img{border-radius:10px;width:100%}
@@ -250,10 +250,10 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pcard{position:relative;display:flex;flex-direction:column;gap:14px;padding:26px 24px 24px;border:2px solid var(--ink);border-radius:18px;
   background:var(--paper);transition:transform var(--t2) var(--ease)}
 .pcard:hover{transform:translateY(-6px)}
-.pcard h3{font:800 34px/1 var(--display);text-transform:uppercase}
-.amt b{font:900 clamp(64px,7vw,92px)/.85 var(--display)}
+.pcard h3{font:700 26px/1.1 var(--display);letter-spacing:-.02em}
+.amt b{font:800 clamp(56px,6vw,80px)/.9 var(--display);letter-spacing:var(--track)}
 .amt span{color:var(--muted);font-weight:600}
-.amt.ask b{font-size:44px;line-height:.95}
+.amt.ask b{font-size:34px;line-height:1.05}
 .inc{display:grid;gap:8px;font-size:16px;flex:1}
 .inc li{padding-left:22px;position:relative}
 .inc li::before{content:"";position:absolute;left:2px;top:.62em;width:10px;height:2px;background:var(--orange)}
@@ -273,7 +273,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 /* ---------- let's work ---------- */
 .go{background:var(--ink);color:var(--paper);padding:clamp(80px,11vw,160px) 0 clamp(56px,7vw,96px);overflow:hidden}
 .go .eyebrow{color:var(--volt)}
-.mega2{font:900 clamp(58px,12vw,200px)/.84 var(--display);text-transform:uppercase;margin-top:16px;max-width:12ch}
+.mega2{font:800 clamp(48px,9vw,156px)/.92 var(--display);letter-spacing:var(--track);margin-top:16px;max-width:13ch}
 .go .lede{color:var(--muted-d);font-size:19px;max-width:46ch}
 .bigs{display:grid;gap:14px;margin-top:clamp(32px,5vw,56px)}
 @media (min-width:860px){.bigs{grid-template-columns:1fr 1fr}}
@@ -281,7 +281,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
   padding:24px 26px;border-radius:22px;text-decoration:none;color:var(--ink);transition:transform var(--t2) var(--ease)}
 .big.b-orange{background:var(--orange)}
 .big.b-volt{background:var(--volt)}
-.bl{font:900 clamp(54px,7.4vw,118px)/.85 var(--display);text-transform:uppercase;display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
+.bl{font:800 clamp(44px,6vw,96px)/.95 var(--display);letter-spacing:var(--track);display:flex;justify-content:space-between;align-items:flex-start;gap:12px}
 .bl i{font-style:normal;transition:transform var(--t2) var(--ease)}
 .big:hover .bl i{transform:translate(6px,-6px)}
 .bs{font-weight:600;font-size:clamp(15px,1.5vw,18px);word-break:break-all}
@@ -563,7 +563,7 @@ function intro() {
     { duration: T3, easing: EASE, delay: 260 + i * 110, fill: 'backwards', composite: 'replace' }));
 }
 /* wait briefly for the display font so letters do not jump mid-animation */
-Promise.race([d.fonts ? d.fonts.load('900 1em Shoulders') : 0, new Promise(r => setTimeout(r, 700))]).then(intro, intro);
+Promise.race([d.fonts ? d.fonts.load('800 1em Switzer') : 0, new Promise(r => setTimeout(r, 700))]).then(intro, intro);
 
 /* deck of thumbnails: the top card is flung away and goes to the back */
 const deck = $('[data-deck]'), cards = $$('.card', deck), nowlbl = $('.nowlbl');
