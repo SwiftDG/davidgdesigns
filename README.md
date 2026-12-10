@@ -3,35 +3,45 @@
 The graphic design work of David Gilbert, deployed on Vercel at
 [davidgdesigns.vercel.app](https://davidgdesigns.vercel.app).
 
-## The floor
+## The pages
 
-The site is a single static page. By default it renders as **the floor**: one large
-draggable canvas holding every piece, grouped into five sections by what clients
-hire for: YouTube and creator kits, Social and ads, Brand identity, Print, and App
-and web UI. Drag or
-scroll to move, ctrl/⌘ + scroll or pinch to zoom, click a piece to open its case
-view. The Index panel and the minimap fly you to a section. The top bar carries the
-pitch line, the starting price and the Email and WhatsApp buttons.
-
-A **List view** toggle (remembered in `localStorage`) drops the canvas and renders
-the same markup as an ordinary stacked page. That is also what you get with
-JavaScript off, so the work is reachable either way. Keyboard: Tab walks the
-pieces and brings each into view, arrow keys pan, `+`/`-` zoom, Escape closes.
+- **`index.html`, the home page.** One page built to get a creator in a hurry to
+  click Email or WhatsApp: kinetic headline with the starting price, an
+  availability ticker, two sliding rails of thumbnails, the full work grid with
+  filters, two case studies (SignalDesk and NullPoint), prices, and a big contact
+  block. Motion is CSS plus vanilla JS (Web Animations API, IntersectionObserver,
+  one requestAnimationFrame loop). It respects reduced motion, has a Pause motion
+  button, and with JavaScript off it is a plain page where every tile links to
+  its full-size image.
+- **`floor.html`, the studio floor.** The original draggable canvas, linked from
+  the home page footer as "Explore the floor". Drag or scroll to move, ctrl/⌘ +
+  scroll or pinch to zoom, click a piece to open it. Its List view toggle is
+  remembered in `localStorage` and is also what you get with JavaScript off.
 
 ## Editing
 
-`index.html` is generated. Do not hand-edit it; edit the source and rebuild:
-
-- `build/sections.json`: the five sections, in page order, and their pieces.
-  Each piece names its concept brand in `brand`; the caption shows
-  "Brand · caption" and the header counts the distinct brands. SignalDesk and
-  NullPoint go first in each section.
-- `build/template.html`: the page shell, CSS and JavaScript.
-- `build/build.py`: computes the floor coordinates and writes `index.html`.
+Both pages are generated. Do not hand-edit them; edit the sources and rebuild:
 
 ```sh
-python3 build/build.py build/sections.json index.html build/template.html
+python3 build/build.py
 ```
+
+- `build/sections.json`: the five sections, in page order, and their pieces.
+  Each piece names its concept brand in `brand`; captions read "Brand · caption".
+  SignalDesk and NullPoint go first in each section.
+- `build/site.json`: home page settings: email, WhatsApp, starting price,
+  delivery time for the ticker, the price cards, and the two case studies
+  (palette, images, and the short lines on the thinking). The build lists any
+  line still marked `DRAFT:` and any card without a price.
+- `build/home.html` + `build/home.py`: the home page template and generator.
+- `build/template.html`: the floor's shell, CSS and JavaScript.
+- `build/build.py`: writes `index.html` and `floor.html`.
+
+Smaller WebP copies of every image live in `img/_v/<width>/`. The build makes any
+that are missing if Pillow is installed (`pip install pillow`); commit them. Without
+Pillow the build still works and simply uses the original JPGs.
+
+Fonts (Big Shoulders Display and Instrument Sans) load from cdn.jsdelivr.net.
 
 `build/parse.py` is kept only for reference: it is how the original brand list was
 first extracted from an earlier version of the page.
@@ -42,4 +52,4 @@ Keep these. Every brand and channel here is fictional, self-initiated concept
 work, not a paid client project. Do not add work that shows a real person's,
 creator's or company's name or logo unless it is labelled as such. Photography
 is licensed from Pexels and is not David's own. These statements live in the
-About panel, which is also the page footer in list view.
+home page footer and in the floor's About panel.

@@ -1,0 +1,78 @@
+{
+ "_note": "Settings for the home page (index.html). Edit, then run: python3 build/build.py. A null price shows 'Ask for a price'. A null turnaround hides that line. delivery feeds the ticker; null drops it from the ticker. Lines marked DRAFT were written from the work itself: rewrite them in your own words.",
+ "email": "israelizuchukwu17382302@gmail.com",
+ "whatsapp": "https://wa.me/2347068349199",
+ "whatsapp_text": "Hi David, I saw your portfolio and I'd like a design.",
+ "from_price": "$15",
+ "delivery": null,
+ "prices": [
+  {
+   "name": "Thumbnail",
+   "price": "$15",
+   "unit": "a design",
+   "includes": ["One YouTube thumbnail, 1280 × 720", "Your photo or a licensed stock photo", "JPG and PNG files"],
+   "turnaround": null,
+   "draft_includes": true
+  },
+  {
+   "name": "Social pack",
+   "price": null,
+   "unit": "a pack",
+   "includes": ["Feed posts and stories in one look", "Sized for Instagram, X and LinkedIn", "Editable text on request"],
+   "turnaround": null,
+   "draft_includes": true
+  },
+  {
+   "name": "Channel kit",
+   "price": null,
+   "unit": "a kit",
+   "includes": ["Banner, profile picture and thumbnail template", "Shorts cover", "Colours and type to reuse"],
+   "turnaround": null,
+   "featured": true,
+   "draft_includes": true
+  },
+  {
+   "name": "Brand kit",
+   "price": null,
+   "unit": "a kit",
+   "includes": ["Logo and mark", "Colour palette and type pairing", "First posts or print pieces in the new look"],
+   "turnaround": null,
+   "draft_includes": true
+  }
+ ],
+ "cases": [
+  {
+   "brand": "SignalDesk",
+   "kind": "Concept tech channel",
+   "tagline": "Clear tech for people who build.",
+   "palette": [["Desk black", "#0E0D0B"], ["Warm cream", "#F3E9DC"], ["Signal gold", "#D3AE64"], ["Ash", "#6E6A63"]],
+   "logo": "img/signaldesk/SignalDesk_Logo.jpg",
+   "thumbs": ["img/signaldesk/SignalDesk_Thumb_Authority.jpg", "img/signaldesk/SignalDesk_Thumb_Curiosity.jpg", "img/signaldesk/SignalDesk_Thumb_Story.jpg"],
+   "banner": "img/signaldesk/SignalDesk_Banner.jpg",
+   "posts": ["img/signaldesk/SignalDesk_Promo_JustDropped.jpg", "img/signaldesk/SignalDesk_Promo_ShipPoster.jpg", "img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg"],
+   "lines": {
+    "logo": "DRAFT: SD in a tall, heavy face. The D turns gold, and that gold becomes the signal on everything else.",
+    "palette": "DRAFT: Near-black, warm cream and one gold. Dark enough to sit with moody desk photos, warm enough not to feel cold.",
+    "thumbs": "DRAFT: Three angles on one audience: authority, curiosity and story. One idea per thumbnail, the words that matter in gold.",
+    "banner": "DRAFT: The desk photo stays dark, so the name and the promise are the brightest things on the channel page.",
+    "posts": "DRAFT: Posts reuse the two-tone headline, so a follower knows it's SignalDesk before reading a word."
+   }
+  },
+  {
+   "brand": "NullPoint",
+   "kind": "Concept gaming channel",
+   "tagline": "Play the system. Find the edge.",
+   "palette": [["Void", "#0A090E"], ["Paper white", "#F4F4F6"], ["Edge red", "#FF3D3D"], ["Steel", "#A8A7B0"]],
+   "logo": "img/nullpoint/NullPoint_Logo.jpg",
+   "thumbs": ["img/nullpoint/NullPoint_Thumb_YoureWrong.jpg", "img/nullpoint/NullPoint_Thumb_Glitch.jpg", "img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg"],
+   "banner": "img/nullpoint/NullPoint_Banner.jpg",
+   "posts": [],
+   "lines": {
+    "logo": "DRAFT: A lowercase wordmark with a red full stop: the null point, where the system gives way.",
+    "palette": "DRAFT: Black, white and one hot red. The red only ever marks the twist.",
+    "thumbs": "DRAFT: Every title is a two-line hook. The setup in white, the payoff in red.",
+    "banner": "DRAFT: A dark gaming room, the wordmark, and the promise in one line."
+   }
+  }
+ ]
+}

@@ -1,10 +1,37 @@
-"""Generates index.html for davidgdesigns from sections.json.
-World coordinates for the draggable floor are computed here, so the page needs
-no layout JavaScript and still renders as a plain list when JS is off."""
-import json, html, sys
+"""Builds the site from build/sections.json:
 
-brands = json.load(open(sys.argv[1]))
-OUT = sys.argv[2]
+  index.html  the home page (build/home.html + build/site.json, see home.py)
+  floor.html  the draggable "studio floor" (build/template.html)
+
+Run from anywhere:  python3 build/build.py
+
+World coordinates for the floor are computed here, so that page needs no layout
+JavaScript and still renders as a plain list when JS is off."""
+import copy, json, html, os, sys
+
+HERE = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.dirname(HERE)
+sys.path.insert(0, HERE)
+import home  # noqa: E402
+
+SECTIONS = os.path.join(HERE, "sections.json")
+source = json.load(open(SECTIONS, encoding="utf-8"))
+
+# ---- home page -------------------------------------------------------------
+site = json.load(open(os.path.join(HERE, "site.json"), encoding="utf-8"))
+page, drafts = home.build(copy.deepcopy(source), site,
+                          open(os.path.join(HERE, "home.html"), encoding="utf-8").read())
+open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(page)
+print("index.html written")
+if drafts:
+    print(f"  {len(drafts)} case-study lines are still marked DRAFT in site.json: " + ", ".join(drafts))
+for p in site["prices"]:
+    if not p.get("price"):
+        print(f"  no price yet for {p['name']}: the card says 'Ask for a price'")
+
+# ---- floor -----------------------------------------------------------------
+brands = copy.deepcopy(source)
+OUT = os.path.join(ROOT, "floor.html")
 
 CLUSTER_W = 3100
 GAP = 96
@@ -103,11 +130,11 @@ dots = "".join(
 meta = json.dumps({b["id"]: {"t": b["title"], "k": b["kind"], "d": b["desc"]} for b in brands},
                   separators=(",", ":"))
 
-tpl = open(sys.argv[3]).read()
+tpl = open(os.path.join(HERE, "template.html"), encoding="utf-8").read()
 for key, val in [("__CLUSTERS__", "\n".join(clusters)), ("__NAV__", nav), ("__DOTS__", dots),
                  ("__META__", meta), ("__WORLDW__", str(WORLD_W)), ("__WORLDH__", str(WORLD_H)),
                  ("__TOTAL__", str(sum(len(b["pieces"]) for b in brands))),
                  ("__BRANDS__", str(len({p["brand"] for b in brands for p in b["pieces"]})))]:
     tpl = tpl.replace(key, val)
-open(OUT, "w").write(tpl)
-print(f"world {WORLD_W}x{WORLD_H}")
+open(OUT, "w", encoding="utf-8").write(tpl)
+print(f"floor.html written, world {WORLD_W}x{WORLD_H}")
