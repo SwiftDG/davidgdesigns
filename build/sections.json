@@ -1,0 +1,410 @@
+[
+ {
+  "id": "youtube",
+  "title": "YouTube and creator kits",
+  "kind": "Thumbnails, banners, profile pictures",
+  "desc": "Thumbnails, channel banners, Shorts covers and profile pictures for six concept channels: tech, gaming, study, a Minecraft mod channel, a horror game channel and a stream channel. Every channel here is fictional.",
+  "pieces": [
+   {
+    "src": "img/signaldesk/SignalDesk_Thumb_Authority.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "SignalDesk",
+    "alt": "SignalDesk: Thumb Authority",
+    "cap": "Thumbnail, Authority"
+   },
+   {
+    "src": "img/signaldesk/SignalDesk_Thumb_Curiosity.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "SignalDesk",
+    "alt": "SignalDesk: Thumb Curiosity",
+    "cap": "Thumbnail, Curiosity"
+   },
+   {
+    "src": "img/signaldesk/SignalDesk_Thumb_Story.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "SignalDesk",
+    "alt": "SignalDesk: Thumb Story",
+    "cap": "Thumbnail, Story"
+   },
+   {
+    "src": "img/signaldesk/SignalDesk_Banner.jpg",
+    "w": 1600,
+    "h": 900,
+    "brand": "SignalDesk",
+    "alt": "SignalDesk: Banner",
+    "cap": "Channel banner"
+   },
+   {
+    "src": "img/nullpoint/NullPoint_Thumb_YoureWrong.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "NullPoint",
+    "alt": "NullPoint: Thumb YoureWrong",
+    "cap": "Thumbnail, You're Wrong"
+   },
+   {
+    "src": "img/nullpoint/NullPoint_Thumb_Glitch.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "NullPoint",
+    "alt": "NullPoint: Thumb Glitch",
+    "cap": "Thumbnail, Glitch"
+   },
+   {
+    "src": "img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "NullPoint",
+    "alt": "NullPoint: Thumb LostOnPurpose",
+    "cap": "Thumbnail, Lost on Purpose"
+   },
+   {
+    "src": "img/nullpoint/NullPoint_Banner.jpg",
+    "w": 1600,
+    "h": 900,
+    "brand": "NullPoint",
+    "alt": "NullPoint: Banner",
+    "cap": "Channel banner"
+   },
+   {
+    "src": "img/blockforge/Blockforge_Thumb_Awakened.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "Blockforge",
+    "alt": "Blockforge: Minecraft mod thumbnail, a voxel swordsman with a glowing blue blade in front of the word Awakened",
+    "cap": "Thumbnail, Awakened"
+   },
+   {
+    "src": "img/graveshift/Graveshift_Thumb_Night5.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "Graveshift",
+    "alt": "Graveshift: security camera view of a dark corridor with two eyes in the doorway, clock reads 5:59 AM",
+    "cap": "Thumbnail, Night 5"
+   },
+   {
+    "src": "img/lecturenotes/LectureNotes_Thumb_Method.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "Lecture Notes",
+    "alt": "Lecture Notes: Thumb Method",
+    "cap": "Thumbnail, Method"
+   },
+   {
+    "src": "img/lecturenotes/LectureNotes_Thumb_Mistakes.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "Lecture Notes",
+    "alt": "Lecture Notes: Thumb Mistakes",
+    "cap": "Thumbnail, Mistakes"
+   },
+   {
+    "src": "img/lecturenotes/LectureNotes_Thumb_Study.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "Lecture Notes",
+    "alt": "Lecture Notes: Thumb Study",
+    "cap": "Thumbnail, Study"
+   },
+   {
+    "src": "img/lecturenotes/LectureNotes_Banner.jpg",
+    "w": 1600,
+    "h": 900,
+    "brand": "Lecture Notes",
+    "alt": "Lecture Notes: Banner",
+    "cap": "Channel banner"
+   },
+   {
+    "src": "img/blockforge/Blockforge_Shorts_Cover.jpg",
+    "w": 1080,
+    "h": 1920,
+    "brand": "Blockforge",
+    "alt": "Blockforge: vertical Shorts cover reading This Mod Makes Combat Insane",
+    "cap": "Shorts cover"
+   },
+   {
+    "src": "img/momentum/Momentum_Profile_Picture.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "Momentum",
+    "alt": "Momentum: orange profile picture with a black M monogram",
+    "cap": "Profile picture"
+   }
+  ]
+ },
+ {
+  "id": "social",
+  "title": "Social and ads",
+  "kind": "Posts, stories, launch graphics",
+  "desc": "Feed posts, stories and launch graphics for concept brands in tech, food, fashion, real estate, fintech, fitness, skin care, education and events.",
+  "pieces": [
+   {
+    "src": "img/signaldesk/SignalDesk_Promo_JustDropped.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "SignalDesk",
+    "alt": "SignalDesk: Promo JustDropped",
+    "cap": "Promo post, Just Dropped"
+   },
+   {
+    "src": "img/signaldesk/SignalDesk_Promo_ShipPoster.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "SignalDesk",
+    "alt": "SignalDesk: Promo ShipPoster",
+    "cap": "Promo post, Ship"
+   },
+   {
+    "src": "img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg",
+    "w": 900,
+    "h": 1600,
+    "brand": "SignalDesk",
+    "alt": "SignalDesk: Promo ThisWeek Story",
+    "cap": "Story, This Week"
+   },
+   {
+    "src": "img/pace/PACE_Social_Post.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "Pace",
+    "alt": "Pace: Social Post",
+    "cap": "Launch post"
+   },
+   {
+    "src": "img/sola/SOLA_Social_Post.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "Sola & Saffron",
+    "alt": "Sola & Saffron: Social Post",
+    "cap": "Dish of the day post"
+   },
+   {
+    "src": "img/forme/FORME_Social_Post.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "FORME",
+    "alt": "FORME: Social Post",
+    "cap": "Product post"
+   },
+   {
+    "src": "img/morrow/MORROW_Social_Post.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "Morrow & Co.",
+    "alt": "Morrow & Co.: Social Post",
+    "cap": "Listing post"
+   },
+   {
+    "src": "img/pulse/PULSE_Social_Post.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "Pulse 27",
+    "alt": "Pulse 27: Social Post",
+    "cap": "Intro pass post"
+   },
+   {
+    "src": "img/serein/SEREIN_Social_Post.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "Serein",
+    "alt": "Serein: Social Post",
+    "cap": "Product post"
+   },
+   {
+    "src": "img/openfield/OPENFIELD_Social_Post.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "Openfield Learning",
+    "alt": "Openfield Learning: Social Post",
+    "cap": "Open day post"
+   },
+   {
+    "src": "img/afterhours/AFTER_HOURS_Social_Story.jpg",
+    "w": 900,
+    "h": 1600,
+    "brand": "After Hours Lagos",
+    "alt": "After Hours Lagos: HOURS Social Story",
+    "cap": "Event story"
+   }
+  ]
+ },
+ {
+  "id": "identity",
+  "title": "Brand identity",
+  "kind": "Logos and marks",
+  "desc": "Logos and marks for concept brands. Each one sets the colours and type used across that brand's thumbnails, posts and print.",
+  "pieces": [
+   {
+    "src": "img/signaldesk/SignalDesk_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "SignalDesk",
+    "alt": "SignalDesk: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/nullpoint/NullPoint_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "NullPoint",
+    "alt": "NullPoint: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/lecturenotes/LectureNotes_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "Lecture Notes",
+    "alt": "Lecture Notes: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/sola/SOLA_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "Sola & Saffron",
+    "alt": "Sola & Saffron: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/forme/FORME_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "FORME",
+    "alt": "FORME: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/morrow/MORROW_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "Morrow & Co.",
+    "alt": "Morrow & Co.: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/pace/PACE_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "Pace",
+    "alt": "Pace: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/pulse/PULSE_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "Pulse 27",
+    "alt": "Pulse 27: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/serein/SEREIN_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "Serein",
+    "alt": "Serein: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/openfield/OPENFIELD_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "Openfield Learning",
+    "alt": "Openfield Learning: Logo",
+    "cap": "Logo"
+   },
+   {
+    "src": "img/afterhours/AFTER_HOURS_Logo.jpg",
+    "w": 800,
+    "h": 800,
+    "brand": "After Hours Lagos",
+    "alt": "After Hours Lagos: HOURS Logo",
+    "cap": "Logo"
+   }
+  ]
+ },
+ {
+  "id": "print",
+  "title": "Print",
+  "kind": "Menus, flyers, tags, tickets",
+  "desc": "A4 menus, flyers, price lists, a class schedule, a hang tag and an event ticket, set up for print.",
+  "pieces": [
+   {
+    "src": "img/sola/SOLA_Menu_A4.jpg",
+    "w": 1131,
+    "h": 1600,
+    "brand": "Sola & Saffron",
+    "alt": "Sola & Saffron: Menu A4",
+    "cap": "Menu, A4"
+   },
+   {
+    "src": "img/morrow/MORROW_Property_Flyer_A4.jpg",
+    "w": 1131,
+    "h": 1600,
+    "brand": "Morrow & Co.",
+    "alt": "Morrow & Co.: Property Flyer A4",
+    "cap": "Property flyer, A4"
+   },
+   {
+    "src": "img/openfield/OPENFIELD_Admissions_Flyer_A4.jpg",
+    "w": 1131,
+    "h": 1600,
+    "brand": "Openfield Learning",
+    "alt": "Openfield Learning: Admissions Flyer A4",
+    "cap": "Admissions flyer, A4"
+   },
+   {
+    "src": "img/serein/SEREIN_Price_List_A4.jpg",
+    "w": 1131,
+    "h": 1600,
+    "brand": "Serein",
+    "alt": "Serein: Price List A4",
+    "cap": "Treatment price list, A4"
+   },
+   {
+    "src": "img/pulse/PULSE_Class_Schedule_A4.jpg",
+    "w": 1131,
+    "h": 1600,
+    "brand": "Pulse 27",
+    "alt": "Pulse 27: Class Schedule A4",
+    "cap": "Class schedule, A4"
+   },
+   {
+    "src": "img/forme/FORME_HangTag.jpg",
+    "w": 1131,
+    "h": 1600,
+    "brand": "FORME",
+    "alt": "FORME: HangTag",
+    "cap": "Hang tag"
+   },
+   {
+    "src": "img/afterhours/AFTER_HOURS_Ticket.jpg",
+    "w": 1600,
+    "h": 608,
+    "brand": "After Hours Lagos",
+    "alt": "After Hours Lagos: HOURS Ticket",
+    "cap": "Event ticket"
+   }
+  ]
+ },
+ {
+  "id": "ui",
+  "title": "App and web UI",
+  "kind": "App screens",
+  "desc": "App home screen for Pace, a concept fintech app, placed on a phone photo. More app and web UI work coming soon.",
+  "pieces": [
+   {
+    "src": "img/pace/PACE_Onboarding_Banner.jpg",
+    "w": 1200,
+    "h": 628,
+    "brand": "Pace",
+    "alt": "Pace: Onboarding Banner",
+    "cap": "App home screen"
+   }
+  ]
+ }
+]
