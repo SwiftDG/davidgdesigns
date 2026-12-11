@@ -1,16 +1,142 @@
 {
- "_note": "Settings for the home page (index.html). Edit, then run: python3 build/build.py. A null price shows 'Ask for a price'. A null turnaround hides that line. delivery feeds the ticker; null drops it from the ticker. Lines marked DRAFT were written from the work itself: rewrite them in your own words.",
+ "_note": "Settings for the home page (index.html). Edit, then run: python3 build/build.py. intro: the big sentence and the short paragraph under it. featured: the projects shown one per screen, in order (main and extras are image paths from sections.json; bg and ink are that project's colours). brands: the one-line kind shown in the work index. real: brands that are real client work, not concept work. show_prices and prices are kept for later; the current page does not show them.",
  "email": "israelizuchukwu17382302@gmail.com",
  "whatsapp": "https://wa.me/2347068349199",
  "whatsapp_text": "Hi David, I saw your portfolio and I'd like a design.",
+ "phone_display": "+234 706 834 9199",
  "from_price": "$15",
+ "intro": {
+  "statement": "I design thumbnails, ads and brand kits that make people stop scrolling.",
+  "aside": "I'm David, a graphic designer in Lagos. I work with YouTube creators, small brands and startups, from the logo to the last story ad."
+ },
+ "greetings": [
+  "Hello",
+  "Báwo ni",
+  "Ndewo",
+  "Sannu",
+  "How far",
+  "Hello"
+ ],
+ "featured": [
+  {
+   "brand": "SignalDesk",
+   "title": "SignalDesk",
+   "kind": "Tech channel kit",
+   "line": "A concept tech channel: logo, banner, thumbnails and posts in one dark-and-gold look.",
+   "main": "img/signaldesk/SignalDesk_Thumb_Authority.jpg",
+   "extras": [
+    "img/signaldesk/SignalDesk_Logo.jpg",
+    "img/signaldesk/SignalDesk_Promo_JustDropped.jpg"
+   ],
+   "bg": "#0F0E0C",
+   "ink": "#F3E9DC",
+   "accent": "#D3AE64"
+  },
+  {
+   "brand": "Ara",
+   "title": "Àrá",
+   "kind": "Snack brand",
+   "line": "A plantain-chip brand from Lagos: logo, guide, pouch, ads in three sizes and a launch email.",
+   "main": "img/ara/ARA_Pouch.jpg",
+   "extras": [
+    "img/ara/ARA_Ad_LoudCrunch_Tall.jpg",
+    "img/ara/ARA_Promo_Email.jpg"
+   ],
+   "bg": "#E8621E",
+   "ink": "#1A0F08",
+   "accent": "#D7F24A"
+  },
+  {
+   "brand": "NullPoint",
+   "title": "NullPoint",
+   "kind": "Gaming channel kit",
+   "line": "A concept gaming channel. Every title is a two-line hook: the setup in white, the twist in red.",
+   "main": "img/nullpoint/NullPoint_Thumb_YoureWrong.jpg",
+   "extras": [
+    "img/nullpoint/NullPoint_Logo.jpg",
+    "img/nullpoint/NullPoint_Banner.jpg"
+   ],
+   "bg": "#0B0A10",
+   "ink": "#F4F4F6",
+   "accent": "#FF3D3D"
+  },
+  {
+   "brand": "Pace",
+   "title": "Pace",
+   "kind": "Fintech app",
+   "line": "App screens for a money app: welcome, home and send money, with every icon drawn at one stroke weight.",
+   "main": "img/pace/PACE_App_Three_Screens.jpg",
+   "extras": [
+    "img/pace/PACE_App_Welcome.jpg",
+    "img/pace/PACE_App_Send.jpg"
+   ],
+   "bg": "#0C1222",
+   "ink": "#E9EEF8",
+   "accent": "#4D7CFF"
+  },
+  {
+   "brand": "RCCG Covenant Area",
+   "title": "Carol Service",
+   "kind": "Church event flyers",
+   "line": "Christmas carol service flyers for RCCG Covenant Area, Badagry, in two directions: deep red and bright.",
+   "main": "img/rccg/RCCG_Carol_Flyer_Red.jpg",
+   "extras": [
+    "img/rccg/RCCG_Carol_Flyer_Light.jpg"
+   ],
+   "bg": "#3B0710",
+   "ink": "#F6E7C8",
+   "accent": "#E9C46A"
+  },
+  {
+   "brand": "Crisp Laundry",
+   "title": "Crisp",
+   "kind": "Logo cleanup",
+   "line": "A laundry logo rebuilt from a blurry copy: the same badge and depth, built cleanly, plus a one-colour version.",
+   "main": "img/crisp/CRISP_Logo_Cleanup.jpg",
+   "extras": [
+    "img/crisp/CRISP_Logo_After.jpg"
+   ],
+   "bg": "#EAF0F7",
+   "ink": "#0B2A55",
+   "accent": "#1F6FE0"
+  }
+ ],
+ "brands": {
+  "SignalDesk": "Tech channel",
+  "NullPoint": "Gaming channel",
+  "Ara": "Snack brand",
+  "Pace": "Fintech app",
+  "RCCG Covenant Area": "Church event, real project",
+  "Crisp Laundry": "Logo cleanup",
+  "IRL vlog": "Vlog thumbnails",
+  "Lecture Notes": "Study channel",
+  "Blockforge": "Minecraft channel",
+  "Graveshift": "Horror game channel",
+  "Momentum": "Stream channel",
+  "Carousel": "Instagram carousel",
+  "Sola & Saffron": "Restaurant, Lagos",
+  "FORME": "Fashion",
+  "Morrow & Co.": "Real estate",
+  "Pulse 27": "Fitness gym",
+  "Serein": "Skin studio",
+  "Openfield Learning": "Education centre",
+  "After Hours Lagos": "Event"
+ },
+ "real": [
+  "RCCG Covenant Area"
+ ],
  "delivery": null,
+ "show_prices": false,
  "prices": [
   {
    "name": "Thumbnail",
    "price": "$15",
    "unit": "a design",
-   "includes": ["One YouTube thumbnail, 1280 × 720", "Your photo or a licensed stock photo", "JPG and PNG files"],
+   "includes": [
+    "One YouTube thumbnail, 1280 × 720",
+    "Your photo or a licensed stock photo",
+    "JPG and PNG files"
+   ],
    "turnaround": null,
    "draft_includes": true
   },
@@ -18,7 +144,11 @@
    "name": "Social pack",
    "price": null,
    "unit": "a pack",
-   "includes": ["Feed posts and stories in one look", "Sized for Instagram, X and LinkedIn", "Editable text on request"],
+   "includes": [
+    "Feed posts and stories in one look",
+    "Sized for Instagram, X and LinkedIn",
+    "Editable text on request"
+   ],
    "turnaround": null,
    "draft_includes": true
   },
@@ -26,7 +156,11 @@
    "name": "Channel kit",
    "price": null,
    "unit": "a kit",
-   "includes": ["Banner, profile picture and thumbnail template", "Shorts cover", "Colours and type to reuse"],
+   "includes": [
+    "Banner, profile picture and thumbnail template",
+    "Shorts cover",
+    "Colours and type to reuse"
+   ],
    "turnaround": null,
    "featured": true,
    "draft_includes": true
@@ -35,44 +169,13 @@
    "name": "Brand kit",
    "price": null,
    "unit": "a kit",
-   "includes": ["Logo and mark", "Colour palette and type pairing", "First posts or print pieces in the new look"],
+   "includes": [
+    "Logo and mark",
+    "Colour palette and type pairing",
+    "First posts or print pieces in the new look"
+   ],
    "turnaround": null,
    "draft_includes": true
-  }
- ],
- "cases": [
-  {
-   "brand": "SignalDesk",
-   "kind": "Concept tech channel",
-   "tagline": "Clear tech for people who build.",
-   "palette": [["Desk black", "#0E0D0B"], ["Warm cream", "#F3E9DC"], ["Signal gold", "#D3AE64"], ["Ash", "#6E6A63"]],
-   "logo": "img/signaldesk/SignalDesk_Logo.jpg",
-   "thumbs": ["img/signaldesk/SignalDesk_Thumb_Authority.jpg", "img/signaldesk/SignalDesk_Thumb_Curiosity.jpg", "img/signaldesk/SignalDesk_Thumb_Story.jpg"],
-   "banner": "img/signaldesk/SignalDesk_Banner.jpg",
-   "posts": ["img/signaldesk/SignalDesk_Promo_JustDropped.jpg", "img/signaldesk/SignalDesk_Promo_ShipPoster.jpg", "img/signaldesk/SignalDesk_Promo_ThisWeek_Story.jpg"],
-   "lines": {
-    "logo": "DRAFT: SD in a tall, heavy face. The D turns gold, and that gold becomes the signal on everything else.",
-    "palette": "DRAFT: Near-black, warm cream and one gold. Dark enough to sit with moody desk photos, warm enough not to feel cold.",
-    "thumbs": "DRAFT: Three angles on one audience: authority, curiosity and story. One idea per thumbnail, the words that matter in gold.",
-    "banner": "DRAFT: The desk photo stays dark, so the name and the promise are the brightest things on the channel page.",
-    "posts": "DRAFT: Posts reuse the two-tone headline, so a follower knows it's SignalDesk before reading a word."
-   }
-  },
-  {
-   "brand": "NullPoint",
-   "kind": "Concept gaming channel",
-   "tagline": "Play the system. Find the edge.",
-   "palette": [["Void", "#0A090E"], ["Paper white", "#F4F4F6"], ["Edge red", "#FF3D3D"], ["Steel", "#A8A7B0"]],
-   "logo": "img/nullpoint/NullPoint_Logo.jpg",
-   "thumbs": ["img/nullpoint/NullPoint_Thumb_YoureWrong.jpg", "img/nullpoint/NullPoint_Thumb_Glitch.jpg", "img/nullpoint/NullPoint_Thumb_LostOnPurpose.jpg"],
-   "banner": "img/nullpoint/NullPoint_Banner.jpg",
-   "posts": [],
-   "lines": {
-    "logo": "DRAFT: A lowercase wordmark with a red full stop: the null point, where the system gives way.",
-    "palette": "DRAFT: Black, white and one hot red. The red only ever marks the twist.",
-    "thumbs": "DRAFT: Every title is a two-line hook. The setup in white, the payoff in red.",
-    "banner": "DRAFT: A dark gaming room, the wordmark, and the promise in one line."
-   }
   }
  ]
 }

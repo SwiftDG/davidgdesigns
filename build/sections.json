@@ -132,6 +132,22 @@
     "brand": "Momentum",
     "alt": "Momentum: orange profile picture with a black M monogram",
     "cap": "Profile picture"
+   },
+   {
+    "src": "img/irl/IRL_Thumb_WorthIt.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "IRL vlog",
+    "cap": "Thumbnail, Worth It?",
+    "alt": "IRL vlog: travel thumbnail, a shocked man beside a suitcase with sneakers on top, airport behind, text Worth It?"
+   },
+   {
+    "src": "img/irl/IRL_Thumb_InOneNight.jpg",
+    "w": 1280,
+    "h": 720,
+    "brand": "IRL vlog",
+    "cap": "Thumbnail, In One Night",
+    "alt": "IRL vlog: money thumbnail, a surprised woman with a fan of banknotes and city lights, text In One Night"
    }
   ]
  },
@@ -228,6 +244,62 @@
     "brand": "After Hours Lagos",
     "alt": "After Hours Lagos: HOURS Social Story",
     "cap": "Event story"
+   },
+   {
+    "src": "img/ara/ARA_Ad_Set.jpg",
+    "w": 1084,
+    "h": 1346,
+    "brand": "Ara",
+    "cap": "Ad set, two versions in three ratios",
+    "alt": "Ara: six plantain-chip ads, Loud Crunch and Buy 2 Get 1 Free, each in square, tall and story sizes"
+   },
+   {
+    "src": "img/ara/ARA_Ad_LoudCrunch_Tall.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "Ara",
+    "cap": "Ad, Loud Crunch",
+    "alt": "Ara: orange ad with a bowl of plantain chips and the headline Loud Crunch"
+   },
+   {
+    "src": "img/ara/ARA_Ad_Buy2Get1_Tall.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "Ara",
+    "cap": "Ad, Buy 2 Get 1 Free",
+    "alt": "Ara: orange offer ad reading Buy 2, Get 1 Free with a bowl of plantain chips"
+   },
+   {
+    "src": "img/ara/ARA_Ad_LoudCrunch_Story.jpg",
+    "w": 900,
+    "h": 1600,
+    "brand": "Ara",
+    "cap": "Story ad, Loud Crunch",
+    "alt": "Ara: vertical story ad, Loud Crunch, a woman eating plantain chips"
+   },
+   {
+    "src": "img/ara/ARA_Promo_Email.jpg",
+    "w": 700,
+    "h": 1713,
+    "brand": "Ara",
+    "cap": "Promo email",
+    "alt": "Ara: promo email on a phone, hero, three flavours with prices and a 15% off code"
+   },
+   {
+    "src": "img/carousel/Carousel_All_Slides.jpg",
+    "w": 1600,
+    "h": 1118,
+    "brand": "Carousel",
+    "cap": "Five mistakes costing sales, 7 slides",
+    "alt": "Instagram carousel: seven dark slides, from the hook Five mistakes costing sales to Save this"
+   },
+   {
+    "src": "img/carousel/Carousel_Slide_01.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "Carousel",
+    "cap": "Slide 1, the hook",
+    "alt": "Instagram carousel cover: Five mistakes costing sales on a dark blue gradient"
    }
   ]
  },
@@ -324,6 +396,30 @@
     "brand": "After Hours Lagos",
     "alt": "After Hours Lagos: HOURS Logo",
     "cap": "Logo"
+   },
+   {
+    "src": "img/ara/ARA_Brand_Guide.jpg",
+    "w": 1400,
+    "h": 1980,
+    "brand": "Ara",
+    "cap": "Brand guide, one page",
+    "alt": "Ara: one-page brand guide with logo versions, five colours, two typefaces and do and don't examples"
+   },
+   {
+    "src": "img/crisp/CRISP_Logo_Cleanup.jpg",
+    "w": 1800,
+    "h": 1227,
+    "brand": "Crisp Laundry",
+    "cap": "Logo cleanup, before and after",
+    "alt": "Crisp Laundry: logo cleanup board, blurry original beside the redrawn logo with close-up crops"
+   },
+   {
+    "src": "img/crisp/CRISP_Logo_After.jpg",
+    "w": 1200,
+    "h": 1317,
+    "brand": "Crisp Laundry",
+    "cap": "Logo, redrawn",
+    "alt": "Crisp Laundry: redrawn blue badge logo with clean lettering"
    }
   ]
  },
@@ -388,6 +484,30 @@
     "brand": "After Hours Lagos",
     "alt": "After Hours Lagos: HOURS Ticket",
     "cap": "Event ticket"
+   },
+   {
+    "src": "img/ara/ARA_Pouch.jpg",
+    "w": 1800,
+    "h": 1329,
+    "brand": "Ara",
+    "cap": "Pouch, flat label and mockup",
+    "alt": "Ara: orange plantain-chip pouch, the flat label beside a mockup of the finished bag"
+   },
+   {
+    "src": "img/rccg/RCCG_Carol_Flyer_Red.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "RCCG Covenant Area",
+    "cap": "Carol service flyer, red",
+    "alt": "RCCG Covenant Area: Christmas carol service flyer on deep red poinsettias, 20 December, 9:00 AM, Badagry"
+   },
+   {
+    "src": "img/rccg/RCCG_Carol_Flyer_Light.jpg",
+    "w": 1080,
+    "h": 1350,
+    "brand": "RCCG Covenant Area",
+    "cap": "Carol service flyer, light",
+    "alt": "RCCG Covenant Area: light Christmas carol service flyer, theme Great Joy, Luke 2:10-11, 20 December"
    }
   ]
  },
@@ -404,6 +524,38 @@
     "brand": "Pace",
     "alt": "Pace: Onboarding Banner",
     "cap": "App home screen"
+   },
+   {
+    "src": "img/pace/PACE_App_Three_Screens.jpg",
+    "w": 1800,
+    "h": 1329,
+    "brand": "Pace",
+    "cap": "App screens: welcome, home, send money",
+    "alt": "Pace: three dark fintech app screens, welcome, home with balance, and send money"
+   },
+   {
+    "src": "img/pace/PACE_App_Welcome.jpg",
+    "w": 720,
+    "h": 1560,
+    "brand": "Pace",
+    "cap": "Welcome screen",
+    "alt": "Pace: welcome screen reading Money that moves at your speed, with a blue card"
+   },
+   {
+    "src": "img/pace/PACE_App_Home.jpg",
+    "w": 720,
+    "h": 1560,
+    "brand": "Pace",
+    "cap": "Home screen",
+    "alt": "Pace: home screen with a naira balance and recent transactions"
+   },
+   {
+    "src": "img/pace/PACE_App_Send.jpg",
+    "w": 720,
+    "h": 1560,
+    "brand": "Pace",
+    "cap": "Send money screen",
+    "alt": "Pace: send money screen with 25,000 naira entered and a keypad"
    }
   ]
  }

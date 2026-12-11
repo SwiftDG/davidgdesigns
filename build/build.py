@@ -25,7 +25,7 @@ open(os.path.join(ROOT, "index.html"), "w", encoding="utf-8").write(page)
 print("index.html written")
 if drafts:
     print(f"  {len(drafts)} case-study lines are still marked DRAFT in site.json: " + ", ".join(drafts))
-for p in site["prices"]:
+for p in (site["prices"] if site.get("show_prices", True) else []):
     if not p.get("price"):
         print(f"  no price yet for {p['name']}: the card says 'Ask for a price'")
 
