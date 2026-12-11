@@ -5,14 +5,13 @@ The graphic design work of David Gilbert, deployed on Vercel at
 
 ## The pages
 
-- **`index.html`, the home page.** One page built to get a creator in a hurry to
-  click Email or WhatsApp: kinetic headline with the starting price, an
-  availability ticker, two sliding rails of thumbnails, the full work grid with
-  filters, two case studies (SignalDesk and NullPoint), prices, and a big contact
-  block. Motion is CSS plus vanilla JS (Web Animations API, IntersectionObserver,
-  one requestAnimationFrame loop). It respects reduced motion, has a Pause motion
-  button, and with JavaScript off it is a plain page where every tile links to
-  its full-size image.
+- **`index.html`, the home page.** A personal, motion-led portfolio: hello screen,
+  portrait hero with the name running across it, a short statement, six featured
+  projects one per screen (the page takes on each brand's colours; on desktop the
+  images bend with scroll speed in WebGL), an index of every brand with a
+  cursor-following preview and a filterable grid, and a contact block. Motion uses
+  GSAP, ScrollTrigger and Lenis from cdnjs/jsdelivr; without them, with reduced
+  motion or with JavaScript off, the page is still complete.
 - **`floor.html`, the studio floor.** The original draggable canvas, linked from
   the home page footer as "Explore the floor". Drag or scroll to move, ctrl/⌘ +
   scroll or pinch to zoom, click a piece to open it. Its List view toggle is
