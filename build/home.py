@@ -47,6 +47,8 @@ def img(p, sizes, eager=False, cls="", alt=None):
     first = small.split(",")[0].split(" ")[0]
     load = 'fetchpriority="high" decoding="async"' if eager else 'loading="lazy" decoding="async"'
     c = f' class="{cls}"' if cls else ""
+    if "gl" in cls.split():      # drawn into WebGL, so it must be readable when served from another host
+        c += ' crossorigin="anonymous"'
     return (f'<img{c} src="{first}" srcset="{small}" sizes="{sizes}" width="{p["w"]}" '
             f'height="{p["h"]}" {load} alt="{e(p["alt"] if alt is None else alt)}">')
 
