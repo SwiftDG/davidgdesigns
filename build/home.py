@@ -57,7 +57,7 @@ def build(sections, site, template):
     pieces, by_src, brands = [], {}, {}
     for s in sections:
         for p in s["pieces"]:
-            q = dict(p, cat=s["id"], label=f'{p["brand"]} · {p["cap"]}')
+            q = dict(p, cat=s["id"], label=f'{p["brand"]}: {p["cap"]}')
             pieces.append(q)
             by_src[q["src"]] = q
             b = brands.setdefault(p["brand"], {"name": p["brand"], "pieces": [], "cats": []})
@@ -142,7 +142,7 @@ def build(sections, site, template):
         inner = (f'<span class="tmedia" style="aspect-ratio:{p["w"]}/{p["h"]}">'
                  f'{img(p, "(min-width: 1100px) 400px, (min-width: 620px) 46vw, 92vw")}</span>')
         grid.append(f'<li class="tile" data-cat="{p["cat"]}">{link(p, inner, "tlink")}'
-                    f'<p class="cap"><b>{e(p["brand"])}</b> · {e(p["cap"])}</p></li>')
+                    f'<p class="cap"><b>{e(p["brand"])}</b>: {e(p["cap"])}</p></li>')
 
     pic = ('<picture><source type="image/webp" srcset="img/david/David_Gilbert_640.webp 640w, '
            'img/david/David_Gilbert_1100.webp 1100w" sizes="(min-width: 960px) 46vw, 92vw">'

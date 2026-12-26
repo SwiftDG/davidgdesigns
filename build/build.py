@@ -68,7 +68,7 @@ for b in brands:
         if x and x + fw > CLUSTER_W:
             x, y, row_h = 0, y + row_h + GAP, 0
         jitter = (seeded(p["src"], 7) - 3) * 10
-        p["label"] = f'{p["brand"]} · {p["cap"]}'
+        p["label"] = f'{p["brand"]}: {p["cap"]}'
         p.update(w=w, h=h, x=x, y=y + jitter,
                  rot=round((seeded(p["cap"] + b["id"], 9) - 4) * 0.55, 2))
         x += fw + GAP

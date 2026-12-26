@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>David Gilbert · Graphic designer in Lagos</title>
+<title>David Gilbert, graphic designer in Lagos</title>
 <meta name="description" content="David Gilbert, graphic designer in Lagos. Thumbnails, social ads, brand identity, print and app screens for YouTube creators, small brands and startups.">
 <meta name="theme-color" content="#1C1C1D">
-<meta property="og:title" content="David Gilbert · Graphic designer in Lagos">
+<meta property="og:title" content="David Gilbert, graphic designer in Lagos">
 <meta property="og:description" content="Thumbnails, social ads, brand identity and print. __TOTAL__ pieces for __BRANDS__ brands.">
 <meta property="og:image" content="https://davidgdesigns.vercel.app/img/signaldesk/SignalDesk_Thumb_Authority.jpg">
 <meta property="og:type" content="website">
@@ -53,7 +53,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .skip{position:fixed;left:12px;top:-80px;z-index:300;background:var(--paper);color:var(--ink);padding:12px 18px;font-weight:600;border-radius:8px}
 .skip:focus{top:12px}
 .wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
-.eyebrow{font:600 12px/1.2 var(--f);letter-spacing:.14em;text-transform:uppercase}
+.eyebrow{font:500 13px/1.2 var(--f);letter-spacing:.01em}
 
 /* ---------- hello screen ---------- */
 .loader{display:none}
@@ -80,7 +80,8 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .mbtn{position:fixed;right:clamp(16px,2.4vw,36px);top:clamp(16px,2.4vw,30px);z-index:60;width:72px;height:72px;border-radius:50%;
   background:var(--ink);color:var(--paper);display:grid;place-items:center;transform:scale(0);box-shadow:0 0 0 1px rgba(242,238,228,.2),0 10px 30px -10px rgba(0,0,0,.5)}
 @media (max-width:640px){.mbtn{width:58px;height:58px}}
-.calm .mbtn,.nofx .mbtn{transform:none;width:56px;height:56px}
+.calm .mbtn,.nofx .mbtn{transform:none;width:56px;height:56px;opacity:0;visibility:hidden;transition:opacity .2s,visibility .2s}
+.calm .mbtn.on,.nofx .mbtn.on{opacity:1;visibility:visible}
 .no-js .mbtn{display:none}
 .mbtn i{display:block;width:24px;height:1.5px;background:currentColor;position:relative}
 .mbtn i::before,.mbtn i::after{content:"";position:absolute;left:0;width:24px;height:1.5px;background:currentColor;transition:transform .4s cubic-bezier(.19,1,.22,1)}
@@ -163,7 +164,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .pno{font:500 14px/1 var(--f);opacity:.7;font-variant-numeric:tabular-nums}
 .ptitle{font:500 clamp(56px,7.4vw,124px)/.92 var(--f);letter-spacing:var(--track);margin:18px 0}
 .pkind{font-weight:500;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
-.ptag{font:600 11px/1 var(--f);letter-spacing:.12em;text-transform:uppercase;padding:7px 10px;border-radius:999px;border:1px solid currentColor;opacity:.85}
+.ptag{font:500 12px/1 var(--f);letter-spacing:.01em;padding:7px 10px;border-radius:999px;border:1px solid currentColor;opacity:.85}
 .pline{margin-top:16px;max-width:34ch;opacity:.85;font-size:18px}
 .plink{margin-top:28px;display:inline-flex;align-items:center;gap:6px;font-weight:600;padding:14px 22px;border-radius:999px;border:1.5px solid currentColor}
 .plink span{display:inline-block;transition:transform .4s cubic-bezier(.19,1,.22,1)}
@@ -265,7 +266,7 @@ button{font:inherit;color:inherit;background:none;border:0;padding:0;cursor:poin
 .foot{border-top:1px solid var(--line-d);padding:26px 0 calc(28px + env(safe-area-inset-bottom));color:var(--muted-d);font-size:14px}
 .foot .wrap{display:grid;gap:18px}
 @media (min-width:960px){.foot .wrap{grid-template-columns:1fr auto;align-items:end;gap:48px}}
-.foot b{display:block;font:600 11px/1 var(--f);letter-spacing:.12em;text-transform:uppercase;margin-bottom:8px;color:var(--muted-d)}
+.foot b{display:block;font:500 12px/1 var(--f);letter-spacing:.01em;margin-bottom:8px;color:var(--muted-d)}
 .foot .v{color:var(--paper)}
 .foot a{color:var(--paper);text-decoration:none;font-weight:500}
 .foot a:hover{text-decoration:underline}
@@ -347,7 +348,7 @@ __FEATURED__
 <section class="index" id="index" aria-labelledby="index-h">
   <div class="wrap">
     <div class="ihead">
-      <div><p class="eyebrow">__TOTAL__ pieces · __BRANDS__ brands</p><h2 id="index-h" data-split>Everything</h2></div>
+      <div><p class="eyebrow">__TOTAL__ pieces across __BRANDS__ brands</p><h2 id="index-h" data-split>Everything</h2></div>
       <div class="views" role="group" aria-label="View"><button type="button" data-v="list" aria-pressed="true">List</button><button type="button" data-v="grid" aria-pressed="false">Grid</button></div>
     </div>
     <div class="chips" role="group" aria-label="Filter the work">__CHIPS__</div>
@@ -445,6 +446,12 @@ function closeMenu(fast) {
   if (fx && !fast) G.to(menu, { xPercent: 100, duration: .6, ease: 'expo.in', onComplete: () => menu.close() }); else menu.close();
 }
 mbtn.addEventListener('click', () => menu.open ? closeMenu() : openMenu());
+/* without full motion, show the round button only once the top bar has scrolled away */
+if (!fx && 'IntersectionObserver' in window) { let topSeen = true;
+  const syncBtn = () => mbtn.classList.toggle('on', !topSeen || menu.open);
+  new IntersectionObserver(([en]) => { topSeen = en.isIntersecting; syncBtn(); }).observe($('.top'));
+  menu.addEventListener('close', syncBtn); mbtn.addEventListener('click', syncBtn); }
+else if (!fx) mbtn.classList.add('on');
 menu.addEventListener('cancel', e => { e.preventDefault(); closeMenu(); });
 menu.addEventListener('click', e => { if (e.target === menu) closeMenu(); });
 
@@ -566,8 +573,8 @@ let set = [], at = 0, dirX = 1;
 const allOf = brand => $$('.tlink').filter(a => a.dataset.brand === brand);
 function show(i) {
   at = (i + set.length) % set.length;
-  const a = set[at], thumb = $('img', a), [brand, ...rest] = a.dataset.label.split(' · ');
-  lbcap.textContent = ''; const b = d.createElement('b'); b.textContent = brand; lbcap.append(b, ' · ' + rest.join(' · '));
+  const a = set[at], thumb = $('img', a), [brand, ...rest] = a.dataset.label.split(': ');
+  lbcap.textContent = ''; const b = d.createElement('b'); b.textContent = brand; lbcap.append(b, ': ' + rest.join(': '));
   lbn.textContent = `${at + 1} / ${set.length}`;
   lbimg.width = +a.dataset.w; lbimg.height = +a.dataset.h; lbimg.alt = thumb ? thumb.alt : a.dataset.label;
   lbimg.src = thumb && thumb.currentSrc ? thumb.currentSrc : a.dataset.src;
